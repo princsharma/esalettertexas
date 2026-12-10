@@ -1,53 +1,53 @@
 
 :root {
   /*
-   * Color system (PawCare + Hulio Care synthesis tokens)
-   * Warm cream canvas (#FAF8F4) + Deep teal (#0E5C56) + Forest green (#234B1C / #1F3D16)
-   * + Leaf green (#65C449) + Charcoal pine CTA (#1B2521) + Warm coral (#F2733E).
+   * Color system anchored to the ESA Letter Texas logo (ESALetterLogo.jpg)
+   * Logo coral-orange (#F69052) + Logo obsidian charcoal (#141319)
+   * + Warm cream canvas (#FAF8F4) + Soft warm peach bands (#FFF3EB).
    */
 
-  /* Brand: Hulio mint/forest + PawCare deep teal */
-  --color-brand-50: #effae8; /* Hulio light-green-bg — airy mint bands */
-  --color-brand-100: #d9f0d0;
-  --color-brand-200: #c8e6bf; /* Hulio card hairline border */
-  --color-brand-300: #9fc2a8; /* PawCare soft sage doodle swirl */
-  --color-brand-400: #65c449; /* Hulio vibrant leaf green */
-  --color-brand-500: #3d8e63;
-  --color-brand-600: #0e5c56; /* PawCare signature deep teal */
-  --color-brand-700: #174b3a;
-  --color-brand-800: #1f3d16; /* Hulio deep forest green */
-  --color-brand-900: #1b2521; /* PawCare deep charcoal-pine CTA */
-  --color-brand-950: #142610; /* Deepest forest footer & scrim */
+  /* Brand: Warm Peach/Orange + Logo Charcoal */
+  --color-brand-50: #fff3eb; /* Soft logo-peach band background */
+  --color-brand-100: #ffe4d1;
+  --color-brand-200: #f9c8a8; /* Warm peach card hairline border */
+  --color-brand-300: #f9af82; /* Soft logo-orange doodle swirl */
+  --color-brand-400: #f69052; /* Exact logo coral-orange */
+  --color-brand-500: #e5712f;
+  --color-brand-600: #c24a12; /* Accessible burnt orange (4.9:1 on white, 4.62:1 on cream) */
+  --color-brand-700: #9f390c;
+  --color-brand-800: #1e1b24; /* Warm obsidian charcoal for dark bands & footer */
+  --color-brand-900: #141319; /* Exact logo obsidian charcoal ink */
+  --color-brand-950: #0d0c10; /* Deepest charcoal scrim */
 
-  /* Accent: PawCare warm coral-orange — highlights, service check badges, key emphasis */
-  --color-accent-50: #fce6d8;
-  --color-accent-100: #fed9c3;
-  --color-accent-200: #fbb893;
-  --color-accent-300: #f79563;
-  --color-accent-400: #f4834f;
-  --color-accent-500: #f2733e; /* PawCare warm coral accent */
-  --color-accent-600: #c84b18; /* Accessible contrast orange on cream/white */
-  --color-accent-700: #a63d12;
-  --color-accent-800: #85300e;
-  --color-accent-900: #66240a;
+  /* Accent: Logo Coral-Orange hierarchy */
+  --color-accent-50: #fff2ea;
+  --color-accent-100: #ffe0cc;
+  --color-accent-200: #fbc39e;
+  --color-accent-300: #f8a776;
+  --color-accent-400: #f69052; /* Exact logo orange */
+  --color-accent-500: #e06a26; /* High-saturation logo orange for icons & stars */
+  --color-accent-600: #c24a12;
+  --color-accent-700: #9f390c;
+  --color-accent-800: #7f2c09;
+  --color-accent-900: #602006;
 
-  /* Neutrals: PawCare warm cream + soft sage + high-contrast ink */
+  /* Neutrals: Warm cream + soft warm stone + logo charcoal ink */
   --color-neutral-0: #ffffff;
-  --color-neutral-50: #faf8f4; /* PawCare warm cream canvas */
-  --color-neutral-100: #eef4ef; /* PawCare soft sage tint */
-  --color-neutral-200: #dce5df; /* Crisp divider */
-  --color-neutral-300: #c3d0c8;
-  --color-neutral-400: #5a6258; /* Hulio secondary slate — >=5.5:1 on cream/white */
-  --color-neutral-500: #4c554c;
-  --color-neutral-600: #3a423b;
-  --color-neutral-700: #2b312c;
-  --color-neutral-800: #1f2420;
-  --color-neutral-900: #1a1a1a; /* PawCare primary dark ink */
-  --color-neutral-950: #141414; /* Hulio primary ink */
+  --color-neutral-50: #faf8f4; /* Warm cream canvas */
+  --color-neutral-100: #f5efe9; /* Soft warm alabaster tint */
+  --color-neutral-200: #e5ddd6; /* Crisp warm divider */
+  --color-neutral-300: #cfc4ba;
+  --color-neutral-400: #5c5752; /* Accessible warm slate (>=6.4:1 on cream/white) */
+  --color-neutral-500: #4c4743;
+  --color-neutral-600: #3a3633;
+  --color-neutral-700: #292624;
+  --color-neutral-800: #1d1b1e;
+  --color-neutral-900: #141319; /* Exact logo obsidian ink */
+  --color-neutral-950: #0d0c10;
 
   /* Semantic */
-  --color-success-500: #0e5c56;
-  --color-success-600: #174b3a;
+  --color-success-500: #c24a12;
+  --color-success-600: #9f390c;
   --color-warning-500: #c98a11;
   --color-warning-600: #a5700c;
   --color-danger-500: #b93832;
@@ -71,30 +71,30 @@
   --control-icon-badge: 18px;
   --control-badge-gap: 8px;
 
-  /* Shadows: PawCare crisp drop + Hulio soft ambient elevation */
-  --shadow-card: 0 2px 6px rgba(27, 37, 33, 0.04), 0 10px 24px -12px rgba(14, 92, 86, 0.12);
-  --shadow-card-hover: 0 4px 10px rgba(27, 37, 33, 0.06), 0 18px 36px -12px rgba(14, 92, 86, 0.2);
-  --shadow-card-brand: 0 24px 48px -16px rgba(20, 38, 16, 0.35);
-  --shadow-paw-btn: 0 3px 3px 0 rgba(0, 0, 0, 0.22);
-  --shadow-paw-shelf: 0 10px 28px -14px rgba(14, 92, 86, 0.22);
-  --shadow-photo: 0 24px 56px -16px rgba(20, 38, 16, 0.28);
-  --shadow-photo-deep: 0 25px 60px -15px rgba(20, 38, 16, 0.45);
-  --shadow-photo-dark: 0 20px 50px -15px rgba(20, 38, 16, 0.5);
-  --shadow-photo-dark-hover: 0 30px 65px -15px rgba(20, 38, 16, 0.65);
-  --shadow-letter: 0 25px 50px -12px rgba(20, 38, 16, 0.35);
-  --shadow-letter-hover: 0 35px 65px -12px rgba(20, 38, 16, 0.48);
+  /* Shadows: Crisp warm charcoal elevation + subtle burnt-orange shelf */
+  --shadow-card: 0 2px 6px rgba(20, 19, 25, 0.04), 0 10px 24px -12px rgba(194, 74, 18, 0.12);
+  --shadow-card-hover: 0 4px 10px rgba(20, 19, 25, 0.07), 0 18px 36px -12px rgba(194, 74, 18, 0.22);
+  --shadow-card-brand: 0 24px 48px -16px rgba(13, 12, 16, 0.42);
+  --shadow-paw-btn: 0 3px 4px 0 rgba(20, 19, 25, 0.16);
+  --shadow-paw-shelf: 0 10px 28px -14px rgba(194, 74, 18, 0.2);
+  --shadow-photo: 0 24px 56px -16px rgba(20, 19, 25, 0.24);
+  --shadow-photo-deep: 0 25px 60px -15px rgba(13, 12, 16, 0.42);
+  --shadow-photo-dark: 0 20px 50px -15px rgba(13, 12, 16, 0.48);
+  --shadow-photo-dark-hover: 0 30px 65px -15px rgba(13, 12, 16, 0.62);
+  --shadow-letter: 0 25px 50px -12px rgba(13, 12, 16, 0.35);
+  --shadow-letter-hover: 0 35px 65px -12px rgba(13, 12, 16, 0.48);
 
-  /* Gradients: Hulio deep forest + PawCare warm cream/mint */
-  --gradient-brand: linear-gradient(135deg, #234b1c 0%, #142610 100%);
-  --gradient-brand-soft: linear-gradient(135deg, #0e5c56 0%, #1f3d16 100%);
-  --gradient-accent: linear-gradient(135deg, #f4834f 0%, #c84b18 100%);
-  --gradient-hero: radial-gradient(60% 60% at 85% 5%, rgba(101, 196, 73, 0.2) 0%, transparent 60%),
-    radial-gradient(50% 50% at 0% 100%, #142610 0%, transparent 65%),
-    linear-gradient(145deg, #234b1c 0%, #173514 100%);
+  /* Gradients: Logo charcoal paired with warm logo-orange radial glow */
+  --gradient-brand: linear-gradient(135deg, #1e1b24 0%, #0d0c10 100%);
+  --gradient-brand-soft: linear-gradient(135deg, #f69052 0%, #c24a12 100%);
+  --gradient-accent: linear-gradient(135deg, #f69052 0%, #c24a12 100%);
+  --gradient-hero: radial-gradient(60% 60% at 85% 5%, rgba(246, 144, 82, 0.22) 0%, transparent 60%),
+    radial-gradient(50% 50% at 0% 100%, #0d0c10 0%, transparent 65%),
+    linear-gradient(145deg, #1e1b24 0%, #141319 100%);
 
-  --gradient-hero-mesh: radial-gradient(48% 55% at 85% 10%, rgba(242, 115, 62, 0.22) 0%, transparent 60%),
-    radial-gradient(55% 60% at 15% 15%, rgba(159, 194, 168, 0.22) 0%, transparent 55%),
-    linear-gradient(155deg, #1f3d16 0%, #142610 100%);
+  --gradient-hero-mesh: radial-gradient(48% 55% at 85% 10%, rgba(246, 144, 82, 0.24) 0%, transparent 60%),
+    radial-gradient(55% 60% at 15% 15%, rgba(249, 175, 130, 0.2) 0%, transparent 55%),
+    linear-gradient(155deg, #1e1b24 0%, #0d0c10 100%);
 
   --gradient-article: linear-gradient(
     160deg,

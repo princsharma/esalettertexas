@@ -65,8 +65,10 @@
   align-items: center;
   justify-content: center;
   border-radius: 8px;
-  color: #1a1a1a;
-  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+  color: #ffffff;
+  transition:
+    color 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .btn-pill {
@@ -99,11 +101,11 @@
   transform: translateY(1px) scale(0.99);
 }
 
-/* Primary — PawCare Dark (#1B2521) with expanding White Inner Sweep */
+/* Primary — Logo Orange (#F69052) + Charcoal (#141319) Inner Sweep */
 .btn-primary {
-  background-color: #1b2521;
-  border-color: #1a1a1a;
-  color: var(--color-neutral-0);
+  background-color: var(--color-brand-400);
+  border-color: #d96d30;
+  color: var(--color-brand-900);
   box-shadow: var(--shadow-paw-btn);
 }
 
@@ -111,7 +113,7 @@
   position: absolute;
   z-index: 0;
   pointer-events: none;
-  background-color: #ffffff;
+  background-color: var(--color-brand-900);
   border-radius: 8px;
   transition:
     top 0.42s cubic-bezier(0.22, 1, 0.36, 1),
@@ -149,7 +151,8 @@
 
 .btn-primary:hover:not(:disabled):not(.btn-disabled),
 .btn-primary:focus-visible:not(:disabled):not(.btn-disabled) {
-  color: #1a1a1a;
+  border-color: var(--color-brand-900);
+  color: var(--color-neutral-0);
 }
 
 .btn-primary:hover:not(:disabled):not(.btn-disabled) .btn-paw-bg--icon,
@@ -172,7 +175,7 @@
   outline-color: var(--color-brand-600);
 }
 
-/* Secondary — PawCare Deep Teal (#0E5C56) */
+/* Secondary — Accessible Burnt Logo Orange (#C24A12) */
 .btn-secondary {
   background-color: var(--color-brand-600);
   color: var(--color-neutral-0);
@@ -192,7 +195,7 @@
   outline-color: var(--color-brand-600);
 }
 
-/* Outline / Tertiary — PawCare White + Teal Border -> Sage Pill Flood + 360° Icon Spin */
+/* Outline / Tertiary — White + Burnt Orange Border -> Logo Orange Pill Flood + 360° Icon Spin */
 .btn-tertiary {
   background-color: var(--color-neutral-0);
   border-color: var(--color-brand-600);
@@ -209,7 +212,7 @@
   right: 25%;
   top: calc(100% + 4px);
   border-radius: 9999px;
-  background-color: var(--color-brand-600);
+  background-color: var(--color-brand-400);
   transition:
     top 0.34s cubic-bezier(0.22, 1, 0.36, 1),
     right 0.34s cubic-bezier(0.22, 1, 0.36, 1),
@@ -220,8 +223,8 @@
 
 .btn-tertiary:hover:not(:disabled):not(.btn-disabled),
 .btn-tertiary:focus-visible:not(:disabled):not(.btn-disabled) {
-  border-color: #9fc2a8;
-  color: #ffffff;
+  border-color: var(--color-brand-400);
+  color: var(--color-brand-900);
 }
 
 .btn-tertiary:hover:not(:disabled):not(.btn-disabled) .btn-paw-pill,
@@ -230,7 +233,7 @@
   right: -12px;
   bottom: -12px;
   left: -12px;
-  background-color: #9fc2a8;
+  background-color: var(--color-brand-400);
 }
 
 .btn-spin-icon {
@@ -246,17 +249,18 @@
   outline-color: var(--color-brand-600);
 }
 
-/* Light — Hulio Care white pill for dark forest surfaces */
+/* Light — Crisp white pill on dark charcoal CTA sections, illuminating in logo orange on hover */
 .btn-light {
   background-color: var(--color-neutral-0);
   border-color: var(--color-neutral-0);
-  color: var(--color-brand-950);
+  color: var(--color-brand-900);
   box-shadow: var(--shadow-card);
 }
 
 .btn-light:hover:not(:disabled):not(.btn-disabled) {
-  background-color: var(--color-brand-50);
-  border-color: var(--color-brand-50);
+  background-color: var(--color-brand-400);
+  border-color: var(--color-brand-400);
+  color: var(--color-brand-900);
   transform: translateY(-2px);
 }
 

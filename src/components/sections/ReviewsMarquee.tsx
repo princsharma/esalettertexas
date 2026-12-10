@@ -138,7 +138,7 @@ function ReviewCard({ review, duplicate = false }: { review: ReviewItem; duplica
 }
 
 /**
- * PawCare Testimonials / Reviews horizontal marquee section on Hulio soft mint (#EFFAE8),
+ * PawCare Testimonials / Reviews horizontal marquee section on warm logo-peach (#FFF3EB),
  * replacing duplicate clinical slides cleanly with verified Texas client feedback cards.
  */
 export function ReviewsMarquee() {
@@ -168,7 +168,7 @@ export function ReviewsMarquee() {
         </Reveal>
       </Container>
 
-      {/* Full-width PawCare continuous marquee strip with #EFFAE8 edge fades */}
+      {/* Full-width PawCare continuous marquee strip with logo-peach edge fades */}
       <Reveal delay={90}>
         <div
           className="marquee-wrapper relative mx-auto mt-10 w-full max-w-[1480px] overflow-hidden py-3 sm:mt-12"
@@ -181,11 +181,11 @@ export function ReviewsMarquee() {
         >
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-y-0 left-0 z-10 w-10 bg-gradient-to-r from-[#effae8] via-[#effae8]/80 to-transparent sm:w-20"
+            className="pointer-events-none absolute inset-y-0 left-0 z-10 w-10 bg-gradient-to-r from-[#fff3eb] via-[#fff3eb]/80 to-transparent sm:w-20"
           />
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-y-0 right-0 z-10 w-10 bg-gradient-to-l from-[#effae8] via-[#effae8]/80 to-transparent sm:w-20"
+            className="pointer-events-none absolute inset-y-0 right-0 z-10 w-10 bg-gradient-to-l from-[#fff3eb] via-[#fff3eb]/80 to-transparent sm:w-20"
           />
 
           <div className="animate-marquee-slow flex w-max gap-5 px-3">
