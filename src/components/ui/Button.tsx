@@ -4,11 +4,34 @@ import { buttonClassName, type ButtonSize, type ButtonVariant } from "@/componen
 
 export type { ButtonSize, ButtonVariant };
 
+function ButtonDecor({
+  variant,
+  hasIconBadge,
+}: {
+  variant: ButtonVariant;
+  hasIconBadge: boolean;
+}) {
+  if (variant === "primary") {
+    return (
+      <span
+        aria-hidden="true"
+        className={`btn-paw-bg ${hasIconBadge ? "btn-paw-bg--icon" : "btn-paw-bg--plain"}`}
+      />
+    );
+  }
+  if (variant === "tertiary") {
+    return <span aria-hidden="true" className="btn-paw-pill" />;
+  }
+  return null;
+}
+
 export function Button({
   href,
   children,
   variant = "primary",
   size = "lg",
+  pill = false,
+  iconBadge,
   className = "",
   disabled = false,
 }: {
@@ -16,23 +39,38 @@ export function Button({
   children: ReactNode;
   variant?: ButtonVariant;
   size?: ButtonSize;
+  pill?: boolean;
+  iconBadge?: ReactNode;
   className?: string;
-  /** Renders a non-interactive disabled style (link still navigates unless href is omitted). */
   disabled?: boolean;
 }) {
-  const classes = buttonClassName({ variant, size, className, disabled });
+  const hasIconBadge = Boolean(iconBadge);
+  const classes = buttonClassName({ variant, size, pill, hasIconBadge, className, disabled });
+  const content = (
+    <>
+      <ButtonDecor variant={variant} hasIconBadge={hasIconBadge} />
+      <span className="btn-paw-content">
+        {children}
+        {iconBadge && (
+          <span aria-hidden="true" className="btn-paw-icon-slot">
+            {iconBadge}
+          </span>
+        )}
+      </span>
+    </>
+  );
 
   if (disabled) {
     return (
       <span className={classes} aria-disabled="true">
-        {children}
+        {content}
       </span>
     );
   }
 
   return (
-    <Link href={href} className={classes}>
-      {children}
+    <Link href={href} className={`group ${classes}`.trim()}>
+      {content}
     </Link>
   );
 }
@@ -41,21 +79,24 @@ export function SubmitButton({
   children,
   variant = "primary",
   size = "lg",
+  pill = false,
   className = "",
   disabled = false,
   ...props
 }: ButtonHTMLAttributes<HTMLButtonElement> & {
   variant?: ButtonVariant;
   size?: ButtonSize;
+  pill?: boolean;
 }) {
   return (
     <button
       type="submit"
       disabled={disabled}
-      className={buttonClassName({ variant, size, className, disabled })}
+      className={`group ${buttonClassName({ variant, size, pill, className, disabled })}`.trim()}
       {...props}
     >
-      {children}
+      <ButtonDecor variant={variant} hasIconBadge={false} />
+      <span className="btn-paw-content">{children}</span>
     </button>
   );
 }

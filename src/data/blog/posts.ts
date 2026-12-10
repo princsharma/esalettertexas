@@ -12,7 +12,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
     publishedAt: "2026-09-02",
     publishedDisplay: "Sep 2, 2026",
     updatedDisplay: "Sep 15, 2026",
-    image: "/images/esa vs servic animal.webp",
+    image: "/images/hd/dog-portrait.jpg",
     siloLink: { label: "ESA vs. service animal guide", href: "/rights/esa-vs-service-animal/" },
     sections: [
       {
@@ -56,7 +56,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
     categorySlug: "rights-housing",
     publishedAt: "2026-08-26",
     publishedDisplay: "Aug 26, 2026",
-    image: "/images/Hb 4164 expla.webp",
+    image: "/images/your-rights-esa-bg.webp",
     siloLink: { label: "HB 4164 deep dive", href: "/rights/hb-4164-explained/" },
     sections: [
       {
@@ -84,7 +84,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
     categorySlug: "rights-housing",
     publishedAt: "2026-08-14",
     publishedDisplay: "Aug 14, 2026",
-    image: "/images/how to spot esa letter scam.webp",
+    image: "/images/hd/doc-sign.jpg",
     siloLink: { label: "Registry scam warning", href: "/rights/fake-registries-warning/" },
     sections: [
       {
@@ -104,7 +104,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
     categorySlug: "rights-housing",
     publishedAt: "2026-08-05",
     publishedDisplay: "Aug 5, 2026",
-    image: "/images/fair house act_1.webp",
+    image: "/images/fair house_act_2.webp",
     siloLink: { label: "Fair Housing Act guide", href: "/rights/fair-housing-act/" },
     sections: [
       {
@@ -144,7 +144,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
     categorySlug: "qualifying-conditions",
     publishedAt: "2026-09-03",
     publishedDisplay: "Sep 3, 2026",
-    image: "/images/Therapist Review.webp",
+    image: "/images/hd/cat-hug.jpg",
     siloLink: { label: "PTSD condition guide", href: "/conditions/ptsd/" },
     sections: [
       {
@@ -164,7 +164,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
     categorySlug: "qualifying-conditions",
     publishedAt: "2026-08-28",
     publishedDisplay: "Aug 28, 2026",
-    image: "/images/Take the Assessment.webp",
+    image: "/images/hd/cat-ginger.jpg",
     siloLink: { label: "ADHD & ESA guide", href: "/conditions/adhd/" },
     sections: [
       {
@@ -184,7 +184,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
     categorySlug: "qualifying-conditions",
     publishedAt: "2026-08-20",
     publishedDisplay: "Aug 20, 2026",
-    image: "/images/woman_document_rounded.webp",
+    image: "/images/hd/cat-bandana.jpg",
     siloLink: { label: "Autism spectrum guide", href: "/conditions/autism-spectrum/" },
     sections: [
       {
@@ -284,7 +284,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
     categorySlug: "news-policy-updates",
     publishedAt: "2026-06-22",
     publishedDisplay: "Jun 22, 2026",
-    image: "/images/Hb 4164 expla.webp",
+    image: "/images/your-rights-esa-bg.webp",
     siloLink: { label: "Texas HB 4164 explained", href: "/rights/hb-4164-explained/" },
     sections: [
       {

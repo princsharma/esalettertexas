@@ -65,7 +65,7 @@ export default function RenewalPage() {
         title="ESA Letter Renewal"
         subhead="Your ESA letter doesn't last forever. Here's when to renew, how the process works, and what it costs."
         ctaLabel="Renew Now"
-        ctaHref="/#apply"
+        ctaHref="/apply-now/"
         secondaryCtaLabel="Check the requirements"
         secondaryCtaHref="/requirements/"
         backgroundImage={PAGE_HERO.renewal}
@@ -73,7 +73,7 @@ export default function RenewalPage() {
 
       <ArticleLayout
         toc={TOC}
-        tocImage={{ src: "/images/Receive Your Letter.webp", alt: "Receiving a renewed ESA letter" }}
+        tocImage={{ src: "/images/hd/home-keys.jpg", alt: "Receiving a renewed ESA letter" }}
         related={RELATED}
         author={{
           name: "Gaurav Patel, MD",
@@ -98,7 +98,7 @@ export default function RenewalPage() {
           />
           <CalloutBox tone="info" title="Renew a few weeks early">
             Giving yourself a buffer before your lease renewal or move-in date avoids any gap
-            where you don't have current documentation on file.
+            where you don&apos;t have current documentation on file.
           </CalloutBox>
         </ArticleSection>
 
@@ -133,25 +133,25 @@ export default function RenewalPage() {
             title="Renew Before Your Letter Expires"
             subhead="A quick re-evaluation with a licensed Texas therapist keeps your documentation current."
             ctaLabel="Renew Now"
-            ctaHref="/#apply"
+            ctaHref="/apply-now/"
           />
         </div>
 
         <ArticleSection id="cost" index={3} title="Cost">
           <p>
-            Renewal is billed the same way as a first-time letter, at our standard one-time
-            assessment price , see the full{" "}
+            Annual ESA letter renewal is priced at a discounted flat <strong>$79</strong> one-time fee
+            (compared to $99 for a first-time evaluation). There is no recurring subscription — see
+            the full{" "}
             <Link href="/cost/" className="font-semibold text-brand-700 hover:underline">
               ESA Letter Cost{" "}
             </Link>
-            page for current pricing and what's included. There's no separate
-            renewal-only; discount tier and no recurring subscription.
+            page for complete pricing details and what&apos;s included.
           </p>
         </ArticleSection>
 
         <ArticleSection id="what-changes-on-reevaluation" index={4} title="What Changes on Re-Evaluation">
           <p>
-            A renewal isn't a rubber stamp. Your therapist will check in on a few things
+            A renewal isn&apos;t a rubber stamp. Your therapist will check in on a few things
             that may have shifted since your last letter:
           </p>
           <ArticleChecklist
@@ -172,7 +172,7 @@ export default function RenewalPage() {
         title="Get Your ESA Letter in as Little as 24 Hours"
         subhead="Licensed Texas therapists. HIPAA compliant. Moneyback guarantee."
         ctaLabel="Apply Now"
-        ctaHref="/#apply"
+        ctaHref="/apply-now/"
         showSteps
       />
     </>

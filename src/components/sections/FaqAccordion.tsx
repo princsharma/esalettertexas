@@ -1,12 +1,15 @@
 "use client";
 
+import Image from "next/image";
 import type { ReactNode } from "react";
 import { useState } from "react";
-import Image from "next/image";
+import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
+import { Reveal } from "@/components/ui/MotionPrimitives";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 
 export type FaqItem = { question: string; answer: string };
+
 export function FaqCard({
   item,
   isOpen,
@@ -25,12 +28,15 @@ export function FaqCard({
         onClick={onToggle}
       >
         <span className="conversion-faq-question">{item.question}</span>
-        <span className="conversion-faq-toggle" aria-hidden="true">
-          {isOpen ? "−" : "+"}
+        {/* Hulio Care signature + that rotates 45deg smoothly into × */}
+        <span
+          className={`conversion-faq-toggle ${isOpen ? "rotate-45" : "rotate-0"}`}
+          aria-hidden="true"
+        >
+          +
         </span>
       </button>
 
-      {/* Grid-rows trick animates height without measuring content */}
       <div
         className={`grid transition-all duration-300 ease-out ${
           isOpen ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
@@ -46,21 +52,24 @@ export function FaqCard({
   );
 }
 
-/** M5: FAQ accordion. Also emits FAQPage JSON-LD schema.
- *  `railGutter` is legacy: only use if extended sidebar must overlap (prefer ArticleLayout column sticky + `#faq`). */
+/**
+ * Combined Hulio Care + PawCare FAQ Accordion:
+ * - Default split view (`railGutter = false` & `splitLayout = true`): Hulio sticky left column + optional PawCare portrait + #C8E6BF accordion rows.
+ * - Subpage compact 2-col view when `railGutter` is true.
+ */
 export function FaqAccordion({
   items,
   title = "Frequently Asked Questions",
-  subhead,
+  subhead = "Find clear answers about Texas ESA evaluations, landlord verification, and Fair Housing Act protections.",
   railGutter = false,
+  showPhoto = false,
 }: {
   items: FaqItem[];
   title?: ReactNode;
   subhead?: string;
   railGutter?: boolean;
+  showPhoto?: boolean;
 }) {
-  // Each card's open/closed state is independent; opening a card in one
-  // column must never close a card in the other column.
   const [openIndexes, setOpenIndexes] = useState<Set<number>>(() => new Set([0]));
 
   function toggle(i: number) {
@@ -88,64 +97,85 @@ export function FaqAccordion({
     })),
   };
 
+  const useSplitLayout = !railGutter && showPhoto;
+
   return (
-     <div id="faq" className="scroll-mt-20">
-    <section className="relative overflow-hidden bg-background section-py">
-      {/* Dotted texture: keeps this section visually distinct from the mint
-          sections (locations, pricing) directly above and below it */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 opacity-[0.5] [background-image:radial-gradient(var(--color-neutral-200)_1px,transparent_1px)] [background-size:24px_24px] [mask-image:radial-gradient(ellipse_65%_65%_at_50%_0%,black_35%,transparent_100%)]"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -bottom-24 right-0 h-72 w-72 rounded-full bg-accent-100/40 blur-3xl"
-      />
+    <div id="faq" className="scroll-mt-24">
+      <section className="relative bg-white section-py">
+        <Container className={`relative ${railGutter ? "" : useSplitLayout ? "" : "max-w-5xl"}`}>
+          {useSplitLayout ? (
+            <div className="grid items-start gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:gap-14">
+              {/* Hulio sticky left header + PawCare action buttons + clinic portrait */}
+              <Reveal className="lg:sticky lg:top-28">
+                <SectionHeading eyebrow="FAQ" title={title} subhead={subhead} />
 
-      <Container className={`relative ${railGutter ? "" : "max-w-5xl"}`}>
-        <div className={railGutter ? "lg:grid lg:grid-cols-[1fr_18rem] lg:gap-12" : ""}>
-          <div className={railGutter ? "min-w-0 mx-auto max-w-5xl lg:mx-0 lg:max-w-none" : ""}>
-            <span
-              className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-brand-500 shadow-sm ring-1 ring-neutral-200"
-              aria-hidden="true"
-            >
-              <Image
-                src="/icons/fraquency asked quetion.webp"
-                alt="Frequently Asked Questions"
-                width={30}
-                height={30}
-                className="icon-decorative h-[30px] w-[30px] object-contain"
-              />
-            </span>
-            <SectionHeading title={title} subhead={subhead} align="center" />
-
-            <div className="card-grid-2 mt-10">
-              {[0, 1].map((column) => (
-                <div key={column} className="flex flex-col gap-4">
-                  {items
-                    .map((item, i) => ({ item, i }))
-                    .filter((_, idx) => idx % 2 === column)
-                    .map(({ item, i }) => (
-                      <FaqCard
-                        key={item.question}
-                        item={item}
-                        isOpen={openIndexes.has(i)}
-                        onToggle={() => toggle(i)}
-                      />
-                    ))}
+                <div className="mt-6 flex flex-wrap gap-3">
+                  <Button href="/apply-now/" size="md">
+                    Start Assessment
+                  </Button>
+                  <Button href="/faq/" size="md" variant="tertiary">
+                    All FAQs
+                  </Button>
                 </div>
-              ))}
-            </div>
-          </div>
 
-          {railGutter && <div aria-hidden="true" className="hidden lg:block" />}
-        </div>
-      </Container>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
-      />
-    </section>
+                <div className="mt-8 hidden overflow-hidden rounded-[20px] border border-brand-200 shadow-card lg:block">
+                  <div className="relative aspect-[4/3]">
+                    <Image
+                      src="/images/fair house_act_2.webp"
+                      alt="Texas couple welcoming their emotional support dog at home"
+                      fill
+                      quality={95}
+                      sizes="(max-width: 1024px) 100vw, 520px"
+                      className="object-cover"
+                    />
+                  </div>
+                </div>
+              </Reveal>
+
+              <Reveal delay={80} className="flex flex-col gap-3.5">
+                {items.map((item, i) => (
+                  <FaqCard
+                    key={item.question}
+                    item={item}
+                    isOpen={openIndexes.has(i)}
+                    onToggle={() => toggle(i)}
+                  />
+                ))}
+              </Reveal>
+            </div>
+          ) : (
+            <div className={railGutter ? "lg:grid lg:grid-cols-[1fr_18rem] lg:gap-12" : ""}>
+              <div className={railGutter ? "mx-auto min-w-0 max-w-5xl lg:mx-0 lg:max-w-none" : ""}>
+                <SectionHeading eyebrow="FAQ" title={title} subhead={subhead} align="center" />
+
+                <div className="card-grid-2 mt-10">
+                  {[0, 1].map((column) => (
+                    <div key={column} className="flex flex-col gap-4">
+                      {items
+                        .map((item, i) => ({ item, i }))
+                        .filter((_, idx) => idx % 2 === column)
+                        .map(({ item, i }) => (
+                          <FaqCard
+                            key={item.question}
+                            item={item}
+                            isOpen={openIndexes.has(i)}
+                            onToggle={() => toggle(i)}
+                          />
+                        ))}
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              {railGutter && <div aria-hidden="true" className="hidden lg:block" />}
+            </div>
+          )}
+        </Container>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+        />
+      </section>
     </div>
   );
 }

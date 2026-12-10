@@ -1,7 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
+import { HEADER_CTA_HREF, HEADER_CTA_LABEL } from "@/data/nav";
 
 type FooterLink = { label: string; href: string };
 
@@ -90,11 +92,11 @@ function FooterLinkItem({ link }: { link: FooterLink }) {
     <li>
       <Link
         href={link.href}
-        className="group inline-flex items-center gap-2 text-base text-brand-100 transition-colors duration-200 hover:text-white"
+        className="group inline-flex items-center gap-2 text-sm font-medium text-neutral-600 transition-colors duration-200 hover:text-brand-600 sm:text-[15px]"
       >
         <span
           aria-hidden="true"
-          className="h-1.5 w-1.5 flex-none rounded-full bg-white/20 transition-colors duration-200 group-hover:bg-accent-400"
+          className="h-1.5 w-1.5 flex-none rounded-full bg-brand-200 transition-colors duration-200 group-hover:bg-accent-500"
         />
         {link.label}
       </Link>
@@ -102,130 +104,144 @@ function FooterLinkItem({ link }: { link: FooterLink }) {
   );
 }
 
-/** Site footer: a concise 4-column link directory (Core, Your Rights, Qualifying
- *  Conditions, Company), on brand-950 so it matches the other dark surfaces, with
- *  a row of social icons below the columns. */
+/**
+ * Combined PawCare + Hulio Care Footer:
+ * Deep Hulio forest backdrop (#1F3D16) wrapping a PawCare rounded white shelf card
+ * (`1px` + `4px` bottom `#0E5C56` border) + Hulio's smooth repeating giant bottom ticker.
+ */
 export function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="relative bg-brand-950">
-      <Container className="pt-12 pb-[max(5rem,calc(3rem+env(safe-area-inset-bottom)))] md:py-14">
-        {/* Compact brand strip */}
-        <div className="flex flex-wrap items-center justify-between gap-4">
-          <Link href="/" className="relative -ml-1 flex items-center" aria-label="ESA Letter Texas, home">
-      
-            <div className="relative h-14 w-[190px] flex-none">
-              <Image
-                src="/hero/ESALetterLogo-dark.png"
-                alt="ESA Letter Texas"
-                fill
-                sizes="190px"
-                className="object-contain object-left"
-              />
-            </div>
-          </Link>
-          <p className="text-sm font-medium text-brand-200">
-            Licensed Texas therapists · HIPAA compliant · Confidential
-          </p>
-        </div>
-
-        {/* Link columns */}
-        <div className="grid gap-10 pt-10 sm:grid-cols-2 md:grid-cols-4 md:gap-8">
-          <nav aria-label="Core">
-            <p className="text-sm font-semibold uppercase tracking-wide text-brand-300">Core</p>
-            <ul className="mt-4 space-y-2.5">
-              {CORE_LINKS.map((link) => (
-                <FooterLinkItem key={link.label} link={link} />
-              ))}
-            </ul>
-          </nav>
-
-          <nav aria-label="Your Rights">
-            <p className="text-sm font-semibold uppercase tracking-wide text-brand-300">Your Rights</p>
-            <ul className="mt-4 space-y-2.5">
-              {RIGHTS_LINKS.map((link) => (
-                <FooterLinkItem key={link.label} link={link} />
-              ))}
-            </ul>
-          </nav>
-
-          <nav aria-label="Qualifying Conditions">
-            <p className="text-sm font-semibold uppercase tracking-wide text-brand-300">Qualifying Conditions</p>
-            <ul className="mt-4 space-y-2.5">
-              {CONDITION_LINKS.map((link) => (
-                <FooterLinkItem key={link.label} link={link} />
-              ))}
-              <li>
-                <Link
-                  href="/conditions/"
-                  className="group inline-flex items-center gap-1.5 text-base font-semibold text-accent-300 transition-colors duration-200 hover:text-accent-200"
-                >
-                  See all conditions
-                  <svg
-                    className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-1"
-                    viewBox="0 0 20 20"
-                    fill="currentColor"
-                    aria-hidden="true"
-                  >
-                    <path
-                      fillRule="evenodd"
-                      d="M10.293 3.293a1 1 0 011.414 0l5 5a1 1 0 010 1.414l-5 5a1 1 0 01-1.414-1.414L13.586 10H4a1 1 0 110-2h9.586l-3.293-3.293a1 1 0 010-1.414z"
-                      clipRule="evenodd"
+    <footer className="relative overflow-hidden bg-brand-800 pt-12 sm:pt-16">
+      <Container>
+        {/* PawCare signature rounded white shelf card */}
+        <div className="paw-shelf-card rounded-[20px] bg-white p-6 sm:p-10 lg:p-12">
+          <div className="grid gap-10 lg:grid-cols-[1.15fr_2fr] lg:gap-12">
+            {/* Brand + primary CTA + socials */}
+            <div className="flex flex-col justify-between gap-6">
+              <div>
+                <Link href="/" className="inline-flex items-center" aria-label="ESA Letter Texas, home">
+                  <div className="relative h-12 w-[165px] flex-none">
+                    <Image
+                      src="/hero/ESALetterLogo.jpg"
+                      alt="ESA Letter Texas"
+                      fill
+                      sizes="165px"
+                      className="object-contain object-left"
                     />
-                  </svg>
+                  </div>
                 </Link>
-              </li>
-            </ul>
-          </nav>
+                <p className="mt-4 max-w-sm text-sm leading-relaxed text-neutral-500 sm:text-base">
+                  Confidential Emotional Support Animal evaluations reviewed by licensed Texas
+                  therapists — HIPAA compliant and ready for Fair Housing Act verification.
+                </p>
 
-          <nav aria-label="Company">
-            <p className="text-sm font-semibold uppercase tracking-wide text-brand-300">Company</p>
-            <ul className="mt-4 space-y-2.5">
-              {COMPANY_LINKS.map((link) => (
-                <FooterLinkItem key={link.label} link={link} />
-              ))}
-            </ul>
-          </nav>
-        </div>
+                <div className="mt-6">
+                  <Button
+                    href={HEADER_CTA_HREF}
+                    size="md"
+                    iconBadge={
+                      <svg className="h-4 w-4" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+                        <rect x="3" y="4" width="14" height="13" rx="2.5" />
+                        <path d="M3 8h14M7 2.5v3M13 2.5v3" strokeLinecap="round" />
+                      </svg>
+                    }
+                  >
+                    {HEADER_CTA_LABEL}
+                  </Button>
+                </div>
+              </div>
 
-        {/* Social icons, below the link columns */}
-        <div className="mt-10 flex items-center justify-center gap-3.5 md:justify-start md:gap-4">
-          {SOCIAL_LINKS.map((social) => (
-            <a
-              key={social.label}
-              href={social.href}
-              aria-label={social.label}
-              className="group flex h-12 w-12 items-center justify-center rounded-full bg-white/15 text-white ring-1 ring-white/20 transition-all duration-300 hover:-translate-y-1 hover:scale-105 hover:bg-accent-500 hover:text-white hover:ring-accent-300 hover:shadow-lg hover:shadow-accent-900/35 sm:h-[3.25rem] sm:w-[3.25rem]"
-            >
-              <svg
-                className="h-6 w-6 transition-transform duration-300 group-hover:scale-110 sm:h-7 sm:w-7"
-                viewBox="0 0 20 20"
-                fill="currentColor"
-                aria-hidden="true"
-              >
-                {social.icon}
-              </svg>
-            </a>
-          ))}
-        </div>
+              <div className="flex items-center gap-2.5">
+                {SOCIAL_LINKS.map((social) => (
+                  <a
+                    key={social.label}
+                    href={social.href}
+                    aria-label={social.label}
+                    className="group flex h-11 w-11 items-center justify-center rounded-full border border-brand-200 bg-brand-50/70 text-brand-600 transition-all duration-300 hover:-translate-y-0.5 hover:border-brand-600 hover:bg-brand-600 hover:text-white"
+                  >
+                    <svg className="h-5 w-5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                      {social.icon}
+                    </svg>
+                  </a>
+                ))}
+              </div>
+            </div>
 
-        {/* Legal + copyright */}
-        <div className="mt-10 flex flex-col items-center gap-3 border-t border-white/10 pt-6 text-center text-sm text-brand-300 md:flex-row md:justify-between md:text-left">
-          <p className="max-w-2xl leading-relaxed">
-            <strong className="font-semibold text-brand-200">Medical &amp; legal disclaimer:</strong>{" "}
-            Content is educational only - not medical, psychiatric, or legal advice. ESA Letter Texas
-            does not provide legal counsel. Eligibility and letter validity are determined solely by
-            a licensed evaluating therapist after an individualized assessment. We do not sell ESA
-            “registration,” certification, or instant approval. See{" "}
-            <Link href="/disclaimer/" className="text-brand-100 underline hover:text-white">
-              Disclaimer
-            </Link>{" "}
-            and Terms §7.4.
-          </p>
-          <p className="flex-none">&copy; {year} ESA Letter Texas. All rights reserved.</p>
+            {/* 4-column link directory */}
+            <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+              <nav aria-label="Core">
+                <p className="font-ui text-sm font-bold text-brand-600">Core</p>
+                <ul className="mt-3.5 space-y-2.5">
+                  {CORE_LINKS.map((link) => (
+                    <FooterLinkItem key={link.label} link={link} />
+                  ))}
+                </ul>
+              </nav>
+
+              <nav aria-label="Your Rights">
+                <p className="font-ui text-sm font-bold text-brand-600">Your Rights</p>
+                <ul className="mt-3.5 space-y-2.5">
+                  {RIGHTS_LINKS.map((link) => (
+                    <FooterLinkItem key={link.label} link={link} />
+                  ))}
+                </ul>
+              </nav>
+
+              <nav aria-label="Qualifying Conditions">
+                <p className="font-ui text-sm font-bold text-brand-600">Conditions</p>
+                <ul className="mt-3.5 space-y-2.5">
+                  {CONDITION_LINKS.map((link) => (
+                    <FooterLinkItem key={link.label} link={link} />
+                  ))}
+                </ul>
+              </nav>
+
+              <nav aria-label="Company">
+                <p className="font-ui text-sm font-bold text-brand-600">Company</p>
+                <ul className="mt-3.5 space-y-2.5">
+                  {COMPANY_LINKS.map((link) => (
+                    <FooterLinkItem key={link.label} link={link} />
+                  ))}
+                </ul>
+              </nav>
+            </div>
+          </div>
+
+          <div className="mt-10 flex flex-col items-start justify-between gap-3 border-t border-brand-200/70 pt-6 text-xs text-neutral-500 md:flex-row md:items-center">
+            <p className="max-w-3xl leading-relaxed">
+              <strong className="font-semibold text-neutral-800">Medical &amp; legal disclaimer:</strong>{" "}
+              Content is educational only - not medical, psychiatric, or legal advice. ESA Letter Texas
+              does not provide legal counsel. Eligibility and letter validity are determined solely by
+              a licensed evaluating therapist after an individualized assessment. We do not sell ESA
+              &ldquo;registration,&rdquo; certification, or instant approval. See{" "}
+              <Link href="/disclaimer/" className="font-semibold text-brand-600 underline hover:text-brand-800">
+                Disclaimer
+              </Link>{" "}
+              and Terms §7.4.
+            </p>
+            <p className="flex-none font-semibold text-neutral-800">&copy; {year} ESA Letter Texas</p>
+          </div>
         </div>
       </Container>
+
+      {/* Hulio Care signature repeating oversized brand ticker */}
+      <div
+        aria-hidden="true"
+        className="marquee-wrapper mt-10 select-none overflow-hidden pb-[max(4.5rem,calc(1.5rem+env(safe-area-inset-bottom)))] md:pb-8"
+      >
+        <div className="animate-marquee-slow flex items-center gap-10 whitespace-nowrap font-ui text-[clamp(3.25rem,9vw,7.5rem)] font-bold leading-none tracking-tight text-white/90">
+          <span>ESA Letter Texas &mdash;</span>
+          <span className="text-brand-200/80">Licensed Care &mdash;</span>
+          <span>ESA Letter Texas &mdash;</span>
+          <span className="text-brand-200/80">Licensed Care &mdash;</span>
+          <span>ESA Letter Texas &mdash;</span>
+          <span className="text-brand-200/80">Licensed Care &mdash;</span>
+          <span>ESA Letter Texas &mdash;</span>
+          <span className="text-brand-200/80">Licensed Care &mdash;</span>
+        </div>
+      </div>
     </footer>
   );
 }

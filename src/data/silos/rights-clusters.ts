@@ -73,7 +73,7 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
       { id: "covered-vs-exempt", label: "Covered vs exempt housing" },
       { id: "enforcement", label: "Enforcement and HUD complaints" },
     ],
-    tocImage: { src: "/images/fair house act_1.webp", alt: "Fair Housing Act and emotional support animals" },
+    tocImage: { src: "/images/fair house_act_2.webp", alt: "Fair Housing Act and emotional support animals" },
     sections: [
       {
         id: "what-fha-covers",
@@ -144,7 +144,7 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
       { id: "valid-letters", label: "How it affects valid letters" },
       { id: "compliance-checklist", label: "Compliance checklist" },
     ],
-    tocImage: { src: "/images/Hb 4164 expla.webp", alt: "Texas HB 4164 explained" },
+    tocImage: { src: "/images/your-rights-esa-bg.webp", alt: "Texas HB 4164 explained" },
     sections: [
       {
         id: "what-the-law-says",
@@ -213,7 +213,7 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
       { id: "access-rights", label: "Access rights" },
       { id: "common-confusion", label: "Common confusion" },
     ],
-    tocImage: { src: "/images/esa vs servic animal.webp", alt: "ESA vs service animal" },
+    tocImage: { src: "/images/hd/dog-portrait.jpg", alt: "ESA vs service animal" },
     showComparison: true,
     sections: [
       {
@@ -675,7 +675,7 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
       { id: "what-is-required", label: "What is actually required" },
       { id: "verify-provider", label: "How to verify a provider" },
     ],
-    tocImage: { src: "/images/how to spot esa letter scam.webp", alt: "ESA registry scam warning" },
+    tocImage: { src: "/images/hd/doc-sign.jpg", alt: "ESA registry scam warning" },
     sections: [
       {
         id: "scam-warning",

@@ -31,9 +31,9 @@ const TOC: TocItem[] = [
 
 const FAQS: FaqItem[] = [
   {
-    question: "Is $149 a one-time cost or a subscription?",
+    question: "Is $99 a one-time cost or a subscription?",
     answer:
-      "It's a one-time cost for the assessment, therapist review, and your signed letter. There's no recurring subscription.",
+      "It's a one-time $99 fee for your initial assessment, therapist review, and signed letter ($79 for an annual renewal). There is no recurring subscription.",
   },
   {
     question: "Do you offer payment plans?",
@@ -71,7 +71,7 @@ export default function CostPage() {
         title="ESA Letter Cost in Texas"
         subhead="Transparent, one-time pricing, what it actually includes, and why bargain-bin letters tend to fall apart when it matters."
         ctaLabel="Apply Now"
-        ctaHref="/#apply"
+        ctaHref="/apply-now/"
         secondaryCtaLabel="See what's included"
         secondaryCtaHref="#whats-included"
         backgroundImage={PAGE_HERO.cost}
@@ -109,7 +109,7 @@ export default function CostPage() {
             title="See If You Qualify Before You Pay"
             subhead="Start your confidential assessment, reviewed by a licensed Texas therapist."
             ctaLabel="Start Your Assessment"
-            ctaHref="/#apply"
+            ctaHref="/apply-now/"
           />
         </div>
 
@@ -146,16 +146,17 @@ export default function CostPage() {
             ]}
           />
           <CalloutBox tone="danger" title="A rejected letter can cost more than the letter itself">
-            If a landlord rejects a cheap letter, you havee often back to square one, having
+            If a landlord rejects a cheap letter, you are often back to square one, having
             paid twice and lost the time you needed to secure your housing accommodation.
           </CalloutBox>
         </ArticleSection>
 
         <ArticleSection id="renewal-cost" index={5} title="Renewal Cost">
           <p>
-            ESA letters are typically valid for about a year. Renewing before yours expires
-            keeps you covered for lease renewals and re-verification requests, without a gap
-            in documentation.
+            ESA letters are typically valid for about a year. Annual renewals are offered at a
+            flat <strong>$79</strong> one-time fee (versus $99 for a first-time evaluation), keeping
+            you covered for lease renewals and re-verification requests without a gap in
+            documentation.
           </p>
           <p>
             See the full{" "}
@@ -174,7 +175,7 @@ export default function CostPage() {
         title="Ready to Get Your ESA Letter?"
         subhead="Start your confidential assessment today. Most clients qualify in minutes."
         ctaLabel="Apply Now"
-        ctaHref="/#apply"
+        ctaHref="/apply-now/"
         showLetter
       />
     </>

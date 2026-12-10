@@ -1,71 +1,69 @@
 
 :root {
   /*
-   * Color system (design tokens)
-   * Orange = primary action (accent scale in Tailwind).
-   * Forest green = trust, heroes, footer (brand scale).
-   * Warm neutrals = page surfaces and type.
+   * Color system (PawCare + Hulio Care synthesis tokens)
+   * Warm cream canvas (#FAF8F4) + Deep teal (#0E5C56) + Forest green (#234B1C / #1F3D16)
+   * + Leaf green (#65C449) + Charcoal pine CTA (#1B2521) + Warm coral (#F2733E).
    */
 
-  /* Brand: forest green — trust, headings on light, footer, dark heroes */
-  --color-brand-50: #e9f2ec; /* Pale green — success / informational washes */
-  --color-brand-100: #d4e6da;
-  --color-brand-200: #a9cdb5;
-  --color-brand-300: #7ab396;
-  --color-brand-400: #4d9478;
-  --color-brand-500: #357a61;
-  --color-brand-600: #245645; /* Accent / forest — secondary actions */
-  --color-brand-700: #1f4d3a;
-  --color-brand-800: #173e36; /* Deep forest — headings on light */
-  --color-brand-900: #122f28;
-  --color-brand-950: #0c211c;
+  /* Brand: Hulio mint/forest + PawCare deep teal */
+  --color-brand-50: #effae8; /* Hulio light-green-bg — airy mint bands */
+  --color-brand-100: #d9f0d0;
+  --color-brand-200: #c8e6bf; /* Hulio card hairline border */
+  --color-brand-300: #9fc2a8; /* PawCare soft sage doodle swirl */
+  --color-brand-400: #65c449; /* Hulio vibrant leaf green */
+  --color-brand-500: #3d8e63;
+  --color-brand-600: #0e5c56; /* PawCare signature deep teal */
+  --color-brand-700: #174b3a;
+  --color-brand-800: #1f3d16; /* Hulio deep forest green */
+  --color-brand-900: #1b2521; /* PawCare deep charcoal-pine CTA */
+  --color-brand-950: #142610; /* Deepest forest footer & scrim */
 
-  /* Accent: brand orange — primary CTA, links on dark */
-  --color-accent-50: #fff0e5; /* Pale orange — warm callouts */
-  --color-accent-100: #ffe2cc;
-  --color-accent-200: #ffc499;
-  --color-accent-300: #ffa366;
-  --color-accent-400: #f8833d;
-  --color-accent-500: #f27131; /* Brand orange — primary CTA */
-  --color-accent-600: #d96118;
-  --color-accent-700: #b54f12;
-  --color-accent-800: #8f3d0f;
-  --color-accent-900: #6e300c;
+  /* Accent: PawCare warm coral-orange — highlights, service check badges, key emphasis */
+  --color-accent-50: #fce6d8;
+  --color-accent-100: #fed9c3;
+  --color-accent-200: #fbb893;
+  --color-accent-300: #f79563;
+  --color-accent-400: #f4834f;
+  --color-accent-500: #f2733e; /* PawCare warm coral accent */
+  --color-accent-600: #c84b18; /* Accessible contrast orange on cream/white */
+  --color-accent-700: #a63d12;
+  --color-accent-800: #85300e;
+  --color-accent-900: #66240a;
 
-  /* Neutrals */
-  --color-neutral-0: #ffffff; /* Paper — cards, form surfaces */
-  --color-neutral-50: #fff8f1; /* Warm cream — main page background */
-  --color-neutral-100: #f3f7f4; /* Soft neutral — quiet panels, inputs */
-  --color-neutral-200: #e5e8e2; /* Border — dividers, outlines */
-  --color-neutral-300: #d4d8d2;
-  /* Muted text: ≥4.5:1 on paper/cream (WCAG AA body supporting copy) */
-  --color-neutral-400: #6a726c; /* Muted text — supporting copy */
-  --color-neutral-500: #555f59;
-  --color-neutral-600: #3d4540;
-  --color-neutral-700: #323832;
-  --color-neutral-800: #2b302c;
-  --color-neutral-900: #242a26; /* Text / ink — body, high contrast */
-  --color-neutral-950: #141816;
+  /* Neutrals: PawCare warm cream + soft sage + high-contrast ink */
+  --color-neutral-0: #ffffff;
+  --color-neutral-50: #faf8f4; /* PawCare warm cream canvas */
+  --color-neutral-100: #eef4ef; /* PawCare soft sage tint */
+  --color-neutral-200: #dce5df; /* Crisp divider */
+  --color-neutral-300: #c3d0c8;
+  --color-neutral-400: #5a6258; /* Hulio secondary slate — >=5.5:1 on cream/white */
+  --color-neutral-500: #4c554c;
+  --color-neutral-600: #3a423b;
+  --color-neutral-700: #2b312c;
+  --color-neutral-800: #1f2420;
+  --color-neutral-900: #1a1a1a; /* PawCare primary dark ink */
+  --color-neutral-950: #141414; /* Hulio primary ink */
 
   /* Semantic */
-  --color-success-500: #245a43;
-  --color-success-600: #1f4d3a;
+  --color-success-500: #0e5c56;
+  --color-success-600: #174b3a;
   --color-warning-500: #c98a11;
   --color-warning-600: #a5700c;
-  --color-danger-500: #b93832; /* Error — validation only */
+  --color-danger-500: #b93832;
   --color-danger-600: #9a2f2a;
 
   --background: var(--color-neutral-50);
   --foreground: var(--color-neutral-900);
 
-  /* Radius + control sizes (core components) */
+  /* Radii & control sizes */
   --radius-card: 1rem;
   --radius-control: 12px;
-  --control-height-button: 56px;
-  --control-height-button-compact: 48px; /* ≥44px touch target */
-  --btn-padding-inline: 24px;
-  --btn-hover-darken: 92%; /* mix with black = ~8% darker */
-  --btn-pressed-darken: 85%;
+  --control-height-button: 52px;
+  --control-height-button-compact: 46px;
+  --btn-padding-inline: 22px;
+  --btn-hover-darken: 90%;
+  --btn-pressed-darken: 82%;
   --control-height-field: 54px;
   --control-height-badge-min: 34px;
   --control-height-badge-max: 38px;
@@ -73,40 +71,39 @@
   --control-icon-badge: 18px;
   --control-badge-gap: 8px;
 
-  /* Shadow: tinted with deep forest so elevation stays on-brand */
-  --shadow-card: 0 1px 1px rgba(20, 24, 22, 0.05), 0 6px 16px -8px rgba(20, 24, 22, 0.14),
-    0 20px 40px -24px rgba(20, 24, 22, 0.1);
-  --shadow-card-hover: 0 2px 3px rgba(20, 24, 22, 0.07), 0 12px 28px -10px rgba(20, 24, 22, 0.18),
-    0 32px 56px -20px rgba(20, 24, 22, 0.16);
-  --shadow-card-brand: 0 25px 45px -15px rgba(23, 61, 52, 0.35);
-  --shadow-photo: 0 25px 60px -15px rgba(12, 33, 28, 0.35);
-  --shadow-photo-deep: 0 25px 60px -15px rgba(12, 33, 28, 0.5);
-  --shadow-photo-dark: 0 20px 50px -15px rgba(12, 33, 28, 0.55);
-  --shadow-photo-dark-hover: 0 30px 65px -15px rgba(12, 33, 28, 0.7);
-  --shadow-letter: 0 25px 50px -12px rgba(12, 33, 28, 0.4);
-  --shadow-letter-hover: 0 35px 65px -12px rgba(12, 33, 28, 0.5);
+  /* Shadows: PawCare crisp drop + Hulio soft ambient elevation */
+  --shadow-card: 0 2px 6px rgba(27, 37, 33, 0.04), 0 10px 24px -12px rgba(14, 92, 86, 0.12);
+  --shadow-card-hover: 0 4px 10px rgba(27, 37, 33, 0.06), 0 18px 36px -12px rgba(14, 92, 86, 0.2);
+  --shadow-card-brand: 0 24px 48px -16px rgba(20, 38, 16, 0.35);
+  --shadow-paw-btn: 0 3px 3px 0 rgba(0, 0, 0, 0.22);
+  --shadow-paw-shelf: 0 10px 28px -14px rgba(14, 92, 86, 0.22);
+  --shadow-photo: 0 24px 56px -16px rgba(20, 38, 16, 0.28);
+  --shadow-photo-deep: 0 25px 60px -15px rgba(20, 38, 16, 0.45);
+  --shadow-photo-dark: 0 20px 50px -15px rgba(20, 38, 16, 0.5);
+  --shadow-photo-dark-hover: 0 30px 65px -15px rgba(20, 38, 16, 0.65);
+  --shadow-letter: 0 25px 50px -12px rgba(20, 38, 16, 0.35);
+  --shadow-letter-hover: 0 35px 65px -12px rgba(20, 38, 16, 0.48);
 
-  /* Gradients: forest for trust surfaces; orange for primary CTAs */
-  --gradient-brand: linear-gradient(135deg, var(--color-brand-600) 0%, var(--color-brand-800) 100%);
-  --gradient-brand-soft: linear-gradient(135deg, var(--color-brand-500) 0%, var(--color-brand-700) 100%);
-  --gradient-accent: linear-gradient(135deg, var(--color-accent-400) 0%, var(--color-accent-600) 100%);
-  --gradient-hero: radial-gradient(60% 60% at 80% 0%, var(--color-brand-400) 0%, transparent 60%),
-    radial-gradient(50% 50% at 0% 100%, var(--color-brand-800) 0%, transparent 65%),
-    linear-gradient(135deg, var(--color-brand-600) 0%, var(--color-brand-800) 100%);
+  /* Gradients: Hulio deep forest + PawCare warm cream/mint */
+  --gradient-brand: linear-gradient(135deg, #234b1c 0%, #142610 100%);
+  --gradient-brand-soft: linear-gradient(135deg, #0e5c56 0%, #1f3d16 100%);
+  --gradient-accent: linear-gradient(135deg, #f4834f 0%, #c84b18 100%);
+  --gradient-hero: radial-gradient(60% 60% at 85% 5%, rgba(101, 196, 73, 0.2) 0%, transparent 60%),
+    radial-gradient(50% 50% at 0% 100%, #142610 0%, transparent 65%),
+    linear-gradient(145deg, #234b1c 0%, #173514 100%);
 
-  --gradient-hero-mesh: radial-gradient(45% 55% at 85% 10%, var(--color-accent-400) 0%, transparent 60%),
-    radial-gradient(55% 60% at 15% 15%, var(--color-brand-300) 0%, transparent 55%),
-    radial-gradient(70% 70% at 50% 100%, var(--color-brand-900) 0%, transparent 70%),
-    linear-gradient(160deg, var(--color-brand-700) 0%, var(--color-brand-950) 100%);
+  --gradient-hero-mesh: radial-gradient(48% 55% at 85% 10%, rgba(242, 115, 62, 0.22) 0%, transparent 60%),
+    radial-gradient(55% 60% at 15% 15%, rgba(159, 194, 168, 0.22) 0%, transparent 55%),
+    linear-gradient(155deg, #1f3d16 0%, #142610 100%);
 
   --gradient-article: linear-gradient(
     160deg,
     var(--color-brand-50) 0%,
-    var(--color-neutral-50) 50%,
-    var(--color-accent-50) 100%
+    var(--color-neutral-50) 55%,
+    var(--color-neutral-100) 100%
   );
 
-  /* 8-point spacing scale (space-4 … space-80) */
+  /* 8-point spacing scale */
   --space-4: 4px;
   --space-8: 8px;
   --space-12: 12px;
@@ -117,21 +114,21 @@
   --space-64: 64px;
   --space-80: 80px;
 
-  /* Type scale (desktop spec — fixed across breakpoints) */
-  --text-h1-size: 3.5rem; /* 56px */
-  --text-h1-line: 1.08;
+  /* Type scale (fluid editorial headers) */
+  --text-h1-size: clamp(2.25rem, 4.4vw, 3.625rem); /* 36px -> 58px */
+  --text-h1-line: 1.07;
   --text-h1-weight: 700;
-  --text-h2-size: 2.5rem; /* 40px */
-  --text-h2-line: 1.15;
+  --text-h2-size: clamp(1.85rem, 3.2vw, 2.55rem); /* 29.6px -> 40.8px */
+  --text-h2-line: 1.14;
   --text-h2-weight: 700;
-  --text-h3-size: 1.5rem; /* 24px */
-  --text-h3-line: 1.2;
+  --text-h3-size: 1.375rem; /* 22px */
+  --text-h3-line: 1.24;
   --text-h3-weight: 600;
-  --text-h4-size: 1.375rem; /* 22px */
+  --text-h4-size: 1.25rem; /* 20px */
   --text-h4-line: 1.3;
   --text-h4-weight: 700;
-  --text-body-lg-size: 1.25rem; /* 20px */
-  --text-body-lg-line: 1.55;
+  --text-body-lg-size: 1.125rem; /* 18px */
+  --text-body-lg-line: 1.6;
   --text-body-lg-weight: 400;
   --text-body-size: 1rem; /* 16px */
   --text-body-line: 1.6;
@@ -140,23 +137,23 @@
   --text-label-line: 1.45;
   --text-label-weight: 600;
 
-  /* Layout: centered container + responsive grid */
-  --layout-max-width: 75rem; /* 1200px content max */
-  --layout-frame-width: 90rem; /* 1440px design frame */
+  /* Layout */
+  --layout-max-width: 75rem;
+  --layout-frame-width: 90rem;
   --layout-margin-mobile: 20px;
   --layout-margin-tablet: 32px;
-  --layout-margin-desktop: 80px;
+  --layout-margin-desktop: 64px;
   --layout-column-gap: 24px;
   --layout-columns-mobile: 4;
   --layout-columns-tablet: 8;
   --layout-columns-desktop: 12;
 
-  /* Section vertical padding: mobile / tablet / desktop */
+  /* Section vertical padding */
   --space-section-y-mobile: var(--space-48);
   --space-section-y-tablet: var(--space-64);
   --space-section-y-desktop: var(--space-80);
 
-  /* Breakpoints (spec 08: mobile ≤767, tablet 768–1023, desktop ≥1024) */
+  /* Breakpoints */
   --bp-mobile-max: 767px;
   --bp-tablet-min: 768px;
   --bp-tablet-max: 1023px;
@@ -216,8 +213,9 @@
   --color-danger-500: var(--color-danger-500);
   --color-danger-600: var(--color-danger-600);
 
-  --font-sans: var(--font-dm-sans), system-ui, sans-serif;
+  --font-sans: var(--font-jakarta), system-ui, sans-serif;
   --font-display: var(--font-fraunces), ui-serif, Georgia, serif;
+  --font-ui: var(--font-bricolage), var(--font-jakarta), system-ui, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 
   --radius-card: var(--radius-card);
@@ -226,6 +224,8 @@
   --shadow-card: var(--shadow-card);
   --shadow-card-hover: var(--shadow-card-hover);
   --shadow-card-brand: var(--shadow-card-brand);
+  --shadow-paw-btn: var(--shadow-paw-btn);
+  --shadow-paw-shelf: var(--shadow-paw-shelf);
   --shadow-photo: var(--shadow-photo);
   --shadow-photo-deep: var(--shadow-photo-deep);
   --shadow-photo-dark: var(--shadow-photo-dark);

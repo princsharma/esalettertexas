@@ -1,116 +1,118 @@
+"use client";
+
+import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Container } from "@/components/ui/Container";
+import { Reveal } from "@/components/ui/MotionPrimitives";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { TEAM, type TeamMember } from "@/data/team";
 
-
-
-function FocusAreasTwoRows({ areas }: { areas: string[] }) {
-  const firstRowCount = Math.ceil(areas.length / 2);
-  const rows = [areas.slice(0, firstRowCount), areas.slice(firstRowCount)].filter(
-    (row) => row.length > 0,
-  );
+function SpotlightDoctorCard({
+  member,
+  position,
+  onSelect,
+}: {
+  member: TeamMember;
+  position: "prev" | "center" | "next";
+  onSelect?: () => void;
+}) {
+  const isCenter = position === "center";
+  const tiltClass =
+    position === "prev"
+      ? "-rotate-3 scale-[0.9] opacity-75 hover:opacity-90"
+      : position === "next"
+        ? "rotate-3 scale-[0.9] opacity-75 hover:opacity-90"
+        : "rotate-0 scale-100 z-20";
 
   return (
-    <div className="mt-2 flex flex-col items-center gap-1.5 sm:items-start">
-      {rows.map((row) => (
-        <ul
-          key={row.join("|")}
-          className="flex flex-wrap justify-center gap-1.5 sm:justify-start"
-        >
-          {row.map((area) => (
-            <li
-              key={area}
-              className="rounded-full bg-brand-50 px-2.5 py-1 text-xs font-semibold text-brand-700 transition-colors duration-300 group-hover:bg-brand-100"
-            >
-              {area}
-            </li>
-          ))}
-        </ul>
-      ))}
-    </div>
-  );
-}
-
-function TeamCard({ member }: { member: TeamMember }) {
-  return (
-     <div className="animate-fade-up group relative flex h-full flex-col rounded-card border border-neutral-200 bg-white p-4 shadow-card transition-all duration-300 hover:-translate-y-1.5 hover:border-brand-300 hover:shadow-card-hover sm:p-5">
-      {/* Photo: its own rounded div, inset within the card */}
-      <div className="relative mx-auto aspect-[5/6] w-full max-w-[11rem] flex-none overflow-hidden rounded-2xl border-2 border-neutral-100 bg-white sm:mx-0 sm:max-w-none">
+    <div
+      onClick={!isCenter ? onSelect : undefined}
+      role={!isCenter ? "button" : undefined}
+      tabIndex={!isCenter ? 0 : undefined}
+      onKeyDown={
+        !isCenter && onSelect
+          ? (e) => {
+              if (e.key === "Enter" || e.key === " ") {
+                e.preventDefault();
+                onSelect();
+              }
+            }
+          : undefined
+      }
+      aria-label={!isCenter ? `Focus profile for ${member.name}` : undefined}
+      className={`group relative overflow-hidden rounded-[20px] bg-white transition-all duration-500 ease-out ${tiltClass} ${
+        isCenter
+          ? "w-full max-w-[350px] border border-brand-600/35 shadow-[0_24px_54px_rgba(3,52,48,0.14)]"
+          : "hidden md:block w-[275px] lg:w-[305px] shrink-0 cursor-pointer border border-brand-200/70 shadow-card"
+      }`}
+    >
+      <div className={`relative w-full overflow-hidden bg-brand-50 ${isCenter ? "aspect-[4/4.65]" : "aspect-[4/4.5]"}`}>
         <Image
           src={member.image}
-          alt={member.name}
+          alt={`${member.name}, ${member.credential}`}
           fill
-          sizes="(max-width: 639px) 176px, (max-width: 1024px) 50vw, 33vw"
-          className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
+          quality={95}
+          sizes="(max-width: 767px) 90vw, 360px"
+          className="object-cover object-top transition-transform duration-500 group-hover:scale-105"
         />
-        <div className="absolute" />
-        <span className="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-[11px] font-bold uppercase tracking-wide text-brand-700 shadow-sm backdrop-blur-sm">
-          {member.credential}
-        </span>
-      </div>
 
-      <div className="mt-4 flex flex-1 flex-col text-center sm:mt-5 sm:text-left">
-        <h3 className="text-h3 text-brand-800">{member.name}</h3>
-        {member.taglineLines ? (
-          <p
-            className="mt-1 text-sm font-semibold leading-snug text-brand-600"
-            aria-label={member.tagline}
-          >
-            <span className="block">{member.taglineLines[0]}</span>
-            <span className="block">{member.taglineLines[1]}</span>
-          </p>
-        ) : (
-          <p className="mt-1 text-sm font-semibold text-brand-600">{member.tagline}</p>
-        )}
-        {member.bioLines ? (
-          <p
-            className="text-body mx-auto mt-2 max-w-prose text-neutral-600 sm:mx-0 sm:mt-3"
-            aria-label={member.bio}
-          >
-            {member.bioLines.map((line) => (
-              <span key={line} className="block">
-                {line}
-              </span>
-            ))}
-          </p>
-        ) : (
-          <p className="text-body mx-auto mt-2 max-w-prose text-neutral-600 sm:mx-0 sm:mt-3">
-            {member.bio}
-          </p>
+        {/* Cream spotlight wash over flanking cards so the active doctor stays in crisp focus */}
+        {!isCenter && (
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 bg-[#FAF8F4]/60 backdrop-blur-[0.5px] transition-opacity duration-300 group-hover:bg-[#FAF8F4]/40"
+          />
         )}
 
-        <div className="mt-4 flex flex-col items-center gap-2 border-t border-neutral-100 pt-4 sm:mt-5 sm:flex-row sm:items-start sm:gap-2.5 sm:text-left">
-          <span className="flex h-10 w-10 flex-none items-center justify-center rounded-full bg-brand-50 text-brand-600 sm:h-14 sm:w-14">
+        {/* Bottom gradient behind floating white clinician pill */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-black/45 via-black/15 to-transparent"
+        />
+
+        {/* Floating PawCare white clinician footer pill */}
+        <div
+          className={`absolute inset-x-3 bottom-3 flex items-center gap-3 rounded-[14px] border border-brand-100/80 bg-white/95 p-2.5 shadow-[0_10px_28px_rgba(3,52,48,0.14)] backdrop-blur-sm transition-all duration-300 ${
+            !isCenter ? "opacity-65" : "opacity-100"
+          }`}
+        >
+          <div className="relative h-12 w-12 shrink-0 overflow-hidden rounded-[10px] border border-brand-100 bg-brand-50">
             <Image
-              alt={`Licensed in ${member.licensedIn} icon`}
-              src="/icons/esa-location-icon.webp"
-              width={48}
-              height={48}
-              className="h-6 w-6 object-contain sm:h-9 sm:w-9"
+              src={member.image}
+              alt=""
+              fill
+              quality={90}
+              sizes="48px"
+              className="object-cover object-top"
             />
-          </span>
-          <div className="min-w-0 sm:text-left">
-            <p className="text-[11px] font-semibold uppercase tracking-wide text-neutral-500">Licensed In</p>
-            <p className="text-sm font-medium leading-snug text-neutral-700">{member.licensedIn}</p>
           </div>
-        </div>
 
-        <div className="mt-4">
-          <p className="text-[11px] font-semibold uppercase tracking-wide text-neutral-500">Focus Areas</p>
-          {member.focusAreas?.length ? (
-            <FocusAreasTwoRows areas={member.focusAreas} />
-          ) : null}
-        </div>
+          <div className="min-w-0 flex-1 text-left">
+            <p className="truncate font-heading text-sm font-bold text-neutral-900 sm:text-base">
+              {member.name}
+            </p>
+            <p className="truncate font-ui text-xs font-medium text-neutral-400">
+              {member.credential} · {member.roleTitle}
+            </p>
+          </div>
 
-        <div className="mt-auto pt-6">
           <Link
             href={`/about-our-therapists/${member.slug}/`}
-            className="flex w-full items-center justify-center gap-2 rounded-control bg-brand-700 px-4 py-3 text-center text-sm font-bold text-white shadow-sm transition-colors hover:bg-brand-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600"
+            aria-label={`View full profile for ${member.name}`}
+            onClick={(e) => e.stopPropagation()}
+            className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-[10px] bg-brand-600 text-white shadow-xs transition-all duration-200 hover:bg-brand-700 hover:scale-105 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600"
           >
-            View profile
-            <span aria-hidden="true">→</span>
+            <svg
+              className="h-4.5 w-4.5"
+              viewBox="0 0 20 20"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              aria-hidden="true"
+            >
+              <path d="M4.5 10h11M11 5.5L15.5 10 11 14.5" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
           </Link>
         </div>
       </div>
@@ -118,40 +120,115 @@ function TeamCard({ member }: { member: TeamMember }) {
   );
 }
 
-
+/**
+ * PawCare "Meet Our Doctors" tilted 3-card spotlight carousel.
+ * Renders the center active clinician upright and vibrant alongside tilted,
+ * cream-washed neighbor cards and square teal prev/next buttons underneath.
+ */
 export function TeamGrid({ members = TEAM }: { members?: TeamMember[] }) {
+  const [activeIndex, setActiveIndex] = useState(0);
+
+  if (members.length === 0) return null;
+
+  const count = members.length;
+  const activeMember = members[activeIndex % count];
+  const prevIndex = (activeIndex - 1 + count) % count;
+  const nextIndex = (activeIndex + 1) % count;
+
+  const goPrev = () => setActiveIndex((i) => (i - 1 + count) % count);
+  const goNext = () => setActiveIndex((i) => (i + 1) % count);
+
   return (
     <section className="relative overflow-hidden bg-background section-py">
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 opacity-[0.4] [background-image:radial-gradient(var(--color-neutral-200)_1px,transparent_1px)] [background-size:24px_24px] [mask-image:radial-gradient(ellipse_60%_60%_at_50%_0%,black_40%,transparent_100%)]"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -top-20 left-1/4 h-80 w-80 -translate-x-1/2 rounded-full bg-brand-100/60 blur-3xl"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -bottom-24 right-0 h-72 w-72 rounded-full bg-accent-100/50 blur-3xl"
-      />
-
       <Container className="relative">
-        <SectionHeading
-          eyebrow="Meet the Team"
-          title={
-            <>
-              Our Licensed{" "}
-              <span className="text-accent-600">Mental Health Professionals</span>
-            </>
-          }
-          subhead="We match you with licensed therapists and counselors who are ready to support your well-being with professional assessments and clinically sound recommendations."
-          align="center"
-        />
+        <Reveal>
+          <SectionHeading
+            eyebrow="Meet Our Therapists"
+            title={
+              <>
+                Licensed Texas{" "}
+                <span className="text-brand-600">Mental Health Professionals</span>
+              </>
+            }
+            subhead="Our clinicians specialize in compassionate, evidence-based emotional support evaluations and Texas housing compliance."
+            align="center"
+          />
+        </Reveal>
 
-        <div className="mt-8 grid items-stretch gap-5 sm:mt-12 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
-          {members.map((member) => (
-            <TeamCard key={member.name} member={member} />
-          ))}
+        {/* 3-card PawCare spotlight carousel stage */}
+        <div className="mt-10 flex items-center justify-center gap-6 sm:mt-12 lg:gap-10">
+          {count > 1 && (
+            <SpotlightDoctorCard
+              member={members[prevIndex]}
+              position="prev"
+              onSelect={goPrev}
+            />
+          )}
+
+          <SpotlightDoctorCard member={activeMember} position="center" />
+
+          {count > 1 && (
+            <SpotlightDoctorCard
+              member={members[nextIndex]}
+              position="next"
+              onSelect={goNext}
+            />
+          )}
+        </div>
+
+        {/* PawCare square #0E5C56 prev/next controls */}
+        {count > 1 && (
+          <div className="mt-7 flex items-center justify-center gap-3">
+            <button
+              type="button"
+              onClick={goPrev}
+              aria-label="Previous clinician"
+              className="inline-flex h-11 w-11 items-center justify-center rounded-[12px] bg-brand-600 text-white shadow-sm transition-all duration-200 hover:-translate-x-0.5 hover:bg-brand-700 active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600"
+            >
+              <svg className="h-5 w-5" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2.1" aria-hidden="true">
+                <path d="M15.5 10h-11M9 5.5L4.5 10 9 14.5" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
+            </button>
+            <button
+              type="button"
+              onClick={goNext}
+              aria-label="Next clinician"
+              className="inline-flex h-11 w-11 items-center justify-center rounded-[12px] bg-brand-600 text-white shadow-sm transition-all duration-200 hover:translate-x-0.5 hover:bg-brand-700 active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600"
+            >
+              <svg className="h-5 w-5" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2.1" aria-hidden="true">
+                <path d="M4.5 10h11M11 5.5L15.5 10 11 14.5" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
+            </button>
+          </div>
+        )}
+
+        {/* Active clinician clinical credentials & bio summary strip */}
+        <div className="mx-auto mt-7 max-w-2xl rounded-2xl border border-brand-200/80 bg-white px-5 py-4 text-center shadow-xs">
+          <div className="flex flex-wrap items-center justify-center gap-2 text-xs font-semibold text-brand-700">
+            <span className="rounded-full bg-brand-50 px-2.5 py-0.5 border border-brand-200">
+              {activeMember.licensedIn}
+            </span>
+            {activeMember.focusAreas?.slice(0, 3).map((area) => (
+              <span
+                key={area}
+                className="rounded-full bg-neutral-100 px-2.5 py-0.5 text-neutral-600"
+              >
+                {area}
+              </span>
+            ))}
+          </div>
+          <p className="mt-2.5 text-sm leading-relaxed text-neutral-600">
+            {activeMember.bio}
+          </p>
+          <p className="mt-2.5">
+            <Link
+              href={`/about-our-therapists/${activeMember.slug}/`}
+              className="inline-flex items-center gap-1.5 font-ui text-xs font-semibold text-brand-600 hover:text-brand-800 hover:underline"
+            >
+              <span>View {activeMember.name}&apos;s full license profile</span>
+              <span aria-hidden="true">→</span>
+            </Link>
+          </p>
         </div>
       </Container>
     </section>
