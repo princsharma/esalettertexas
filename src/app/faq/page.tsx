@@ -5,6 +5,7 @@ import { PAGE_HERO } from "@/data/page-heroes";
 import { FAQ_GROUPS } from "@/data/faq-groups";
 import { RIGHTS_REVIEWER } from "@/data/silos/rights";
 import { pageMetadata } from "@/lib/seo";
+import { TEXAS_SURVEY_URL } from "@/lib/survey-handoff";
 
 export const metadata = pageMetadata("/faq/");
 
@@ -25,7 +26,7 @@ export default function FaqPage() {
         title="Still have questions? Start your assessment."
         subhead="A licensed Texas therapist can determine whether an ESA letter is appropriate for you."
         ctaLabel="Apply Now"
-        ctaHref="/apply-now/"
+        ctaHref={TEXAS_SURVEY_URL}
       />
     </>
   );

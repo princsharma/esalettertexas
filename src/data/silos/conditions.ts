@@ -96,7 +96,7 @@ export const CONDITIONS_BLOG_POSTS: BlogPost[] = getPostsForPillarM7(CONDITIONS_
 const REQUIRED_CROSS_LINKS: RelatedLink[] = [
   { label: CONDITIONS_PILLAR_LABEL, href: CONDITIONS_PILLAR_PATH },
   { label: "Texas ESA Letter Requirements", href: "/requirements/" },
-  { label: "Apply for Your ESA Letter", href: "/apply-now/" },
+  { label: "Apply for Your ESA Letter", href: "/how-it-works/#assessment-form" },
 ];
 
 export function getConditionRelated(slugs: string[]): RelatedLink[] {

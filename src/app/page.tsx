@@ -19,6 +19,7 @@ import ESALetterIntro from "@/components/sections/ESALetterIntro";
 import ConditionsList from "@/components/sections/ConditionsList";
 import TexasRights from "@/components/sections/TexasRights";
 import { HERO_IMAGES } from "@/data/hero-images";
+import { TEXAS_SURVEY_URL } from "@/lib/survey-handoff";
 
 const CITY_ICONS: Record<string, string> = {
   Austin: "/icons/austin.webp",
@@ -38,7 +39,7 @@ export default function Home() {
         title="ESA Letter Texas"
         subhead="Get a legitimate Emotional Support Animal letter, reviewed by a licensed Texas therapist, online, confidential, and ready in as little as 24 hours."
         ctaLabel="Apply Now"
-        ctaHref="/apply-now/"
+        ctaHref={TEXAS_SURVEY_URL}
         secondaryCtaLabel="See how it works"
         secondaryCtaHref="#how-it-works"
         trustBadges={[
@@ -64,7 +65,7 @@ export default function Home() {
         <CtaBand
           title="Ready to Get Your ESA Letter?"
           subhead="Start your confidential assessment today. Most clients qualify in minutes."
-          ctaHref="/apply-now/"
+          ctaHref={TEXAS_SURVEY_URL}
           showLetter
         />
       </div>
@@ -103,7 +104,7 @@ export default function Home() {
         title="Get Your ESA Letter in as Little as 24 Hours"
         subhead="Licensed Texas therapists. HIPAA compliant. Moneyback guarantee."
         ctaLabel="Apply Now"
-        ctaHref="/apply-now/"
+        ctaHref={TEXAS_SURVEY_URL}
         showSteps
       />
     </>

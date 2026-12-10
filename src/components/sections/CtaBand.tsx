@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { Reveal } from "@/components/ui/MotionPrimitives";
 import { HERO_IMAGES } from "@/data/hero-images";
+import { TEXAS_SURVEY_URL } from "@/lib/survey-handoff";
 
 const DEFAULT_BULLETS = [
   "Signed by a licensed Texas therapist",
@@ -51,7 +52,7 @@ export function CtaBand({
   title,
   subhead,
   ctaLabel = "Apply Now",
-  ctaHref = "/apply-now/",
+  ctaHref = TEXAS_SURVEY_URL,
   showLetter = false,
   bullets = DEFAULT_BULLETS,
   showSteps = false,

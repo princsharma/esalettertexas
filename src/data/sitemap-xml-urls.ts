@@ -51,7 +51,6 @@ export const SITEMAP_XML_PATHS: readonly string[] = [
   "/faq/",
   "/how-it-works/",
   "/about-our-therapists/",
-  "/apply-now/",
   "/disclaimer/",
   "/contact/",
 ];

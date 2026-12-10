@@ -5,6 +5,7 @@ import { Container } from "@/components/ui/Container";
 import { Reveal } from "@/components/ui/MotionPrimitives";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ESA_LETTER_OFFER, ESA_RENEWAL_OFFER } from "@/data/pricing";
+import { TEXAS_SURVEY_URL } from "@/lib/survey-handoff";
 
 const ESA_PRICING = {
   title: ESA_LETTER_OFFER.name,
@@ -24,7 +25,7 @@ const ESA_PRICING = {
   refundPolicy:
     "Money-back guarantee if you do not qualify, subject to the terms of the service.",
   ctaLabel: "Start Your Assessment",
-  ctaHref: "/apply-now/",
+  ctaHref: TEXAS_SURVEY_URL,
 };
 
 const RENEWAL_PRICING = {
@@ -40,7 +41,7 @@ const RENEWAL_PRICING = {
     "Priority 24–48 hour digital delivery",
   ],
   ctaLabel: "Renew ESA Letter ($79)",
-  ctaHref: "/apply-now/",
+  ctaHref: TEXAS_SURVEY_URL,
 };
 
 const HIGHLIGHTS_MATRIX = [

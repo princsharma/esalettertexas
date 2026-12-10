@@ -13,6 +13,7 @@ import {
 } from "@/components/sections";
 import type { FaqItem, TocItem, RelatedLink } from "@/components/sections";
 import { PAGE_HERO } from "@/data/page-heroes";
+import { TEXAS_SURVEY_URL } from "@/lib/survey-handoff";
 
 export const metadata = pageMetadata("/requirements/");
 
@@ -66,7 +67,7 @@ export default function RequirementsPage() {
         title="Texas ESA Letter Requirements"
         subhead="What a letter legally has to include, who's allowed to write it, and the red flags that make a letter invalid in Texas."
         ctaLabel="Apply Now"
-        ctaHref="/#apply"
+        ctaHref={TEXAS_SURVEY_URL}
         secondaryCtaLabel="See a compliant sample"
         secondaryCtaHref="/sample-letter/"
         backgroundImage={PAGE_HERO.requirements}
@@ -120,7 +121,7 @@ export default function RequirementsPage() {
             title="Get a Letter That Meets Every Requirement"
             subhead="Reviewed and signed by a therapist licensed to practice in Texas."
             ctaLabel="Start Your Assessment"
-            ctaHref="/#apply"
+            ctaHref={TEXAS_SURVEY_URL}
           />
         </div>
 
@@ -182,7 +183,7 @@ export default function RequirementsPage() {
         title="Get Your ESA Letter in as Little as 24 Hours"
         subhead="Licensed Texas therapists. HIPAA compliant. Moneyback guarantee."
         ctaLabel="Apply Now"
-        ctaHref="/#apply"
+        ctaHref={TEXAS_SURVEY_URL}
         showSteps
       />
     </>

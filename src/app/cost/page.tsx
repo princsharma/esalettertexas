@@ -17,6 +17,7 @@ import type { FaqItem, TocItem, RelatedLink } from "@/components/sections";
 import { esaLetterProductSchema } from "@/lib/schema";
 import { PAGE_HERO } from "@/data/page-heroes";
 import { absoluteUrl, pageMetadata } from "@/lib/seo";
+import { TEXAS_SURVEY_URL } from "@/lib/survey-handoff";
 
 export const metadata = pageMetadata("/cost/");
 
@@ -71,7 +72,7 @@ export default function CostPage() {
         title="ESA Letter Cost in Texas"
         subhead="Transparent, one-time pricing, what it actually includes, and why bargain-bin letters tend to fall apart when it matters."
         ctaLabel="Apply Now"
-        ctaHref="/apply-now/"
+        ctaHref={TEXAS_SURVEY_URL}
         secondaryCtaLabel="See what's included"
         secondaryCtaHref="#whats-included"
         backgroundImage={PAGE_HERO.cost}
@@ -109,7 +110,7 @@ export default function CostPage() {
             title="See If You Qualify Before You Pay"
             subhead="Start your confidential assessment, reviewed by a licensed Texas therapist."
             ctaLabel="Start Your Assessment"
-            ctaHref="/apply-now/"
+            ctaHref={TEXAS_SURVEY_URL}
           />
         </div>
 
@@ -117,7 +118,7 @@ export default function CostPage() {
           <p>
             Not everyone who applies will meet the clinical criteria for an ESA letter, and
             that determination has to be genuine. If your reviewing therapist determines you
-            don't qualify, you receive a full refund under our moneyback guarantee,
+            don&apos;t qualify, you receive a full refund under our moneyback guarantee,
             subject to the terms of service.
           </p>
         </ArticleSection>
@@ -175,7 +176,7 @@ export default function CostPage() {
         title="Ready to Get Your ESA Letter?"
         subhead="Start your confidential assessment today. Most clients qualify in minutes."
         ctaLabel="Apply Now"
-        ctaHref="/apply-now/"
+        ctaHref={TEXAS_SURVEY_URL}
         showLetter
       />
     </>

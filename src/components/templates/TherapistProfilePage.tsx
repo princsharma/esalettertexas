@@ -3,6 +3,7 @@ import { Breadcrumbs, CtaBand } from "@/components/sections";
 import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import type { TeamMember } from "@/data/team";
+import { TEXAS_SURVEY_URL } from "@/lib/survey-handoff";
 
 function StatCard({ value, label }: { value: string; label: string }) {
   return (
@@ -119,7 +120,7 @@ export function TherapistProfilePage({ member }: { member: TeamMember }) {
 
             <div className="animate-hero-4 mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
               <Button
-                href="/apply-now/"
+                href={TEXAS_SURVEY_URL}
                 size="lg"
                 className="btn-mobile-full sm:w-auto"
                 iconBadge={
@@ -334,7 +335,7 @@ export function TherapistProfilePage({ member }: { member: TeamMember }) {
         title="Ready to work with a licensed clinician?"
         subhead="Confidential online assessment. HIPAA aligned. No registry shortcuts."
         ctaLabel="Apply Now"
-        ctaHref="/apply-now/"
+        ctaHref={TEXAS_SURVEY_URL}
       />
     </>
   );

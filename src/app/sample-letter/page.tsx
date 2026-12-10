@@ -12,6 +12,7 @@ import {
   AnnotatedLetterSample,
 } from "@/components/sections";
 import type { FaqItem, TocItem, RelatedLink } from "@/components/sections";
+import { TEXAS_SURVEY_URL } from "@/lib/survey-handoff";
 
 export const metadata = pageMetadata("/sample-letter/");
 
@@ -97,7 +98,7 @@ export default function SampleLetterPage() {
         title="ESA Letter Sample"
         subhead="An annotated example of a compliant ESA letter, broken down field by field, so you know exactly what to expect."
         ctaLabel="Apply Now"
-        ctaHref="/#apply"
+        ctaHref={TEXAS_SURVEY_URL}
         secondaryCtaLabel="Check requirements"
         secondaryCtaHref="/requirements/"
         backgroundImage={PAGE_HERO.sampleLetter}
@@ -154,7 +155,7 @@ export default function SampleLetterPage() {
             title="Get a Letter That Matches This Standard"
             subhead="Every field, reviewed and signed by a licensed Texas therapist."
             ctaLabel="Start Your Assessment"
-            ctaHref="/#apply"
+            ctaHref={TEXAS_SURVEY_URL}
           />
         </div>
 
@@ -195,7 +196,7 @@ export default function SampleLetterPage() {
         title="Get Your ESA Letter in as Little as 24 Hours"
         subhead="Licensed Texas therapists. HIPAA compliant. Moneyback guarantee."
         ctaLabel="Apply Now"
-        ctaHref="/#apply"
+        ctaHref={TEXAS_SURVEY_URL}
         showSteps
       />
     </>

@@ -68,6 +68,15 @@ export function Button({
     );
   }
 
+  const isExternal = /^https?:\/\//i.test(href);
+  if (isExternal) {
+    return (
+      <a href={href} className={`group ${classes}`.trim()}>
+        {content}
+      </a>
+    );
+  }
+
   return (
     <Link href={href} className={`group ${classes}`.trim()}>
       {content}

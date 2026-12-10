@@ -23,6 +23,7 @@ import {
   toBlogCard,
 } from "@/lib/blog";
 import { articleSchema } from "@/lib/schema";
+import { TEXAS_SURVEY_URL } from "@/lib/survey-handoff";
 import { absoluteUrl, buildBlogPostMetadata } from "@/lib/seo";
 
 type PageProps = { params: Promise<{ slug: string }> };
@@ -118,7 +119,7 @@ export default async function BlogPostPage({ params }: PageProps) {
               title="See If You Qualify for an ESA Letter"
               subhead="Confidential online assessment with a licensed Texas therapist."
               ctaLabel="Apply Now"
-              ctaHref="/apply-now/"
+              ctaHref={TEXAS_SURVEY_URL}
             />
           </div>
 
@@ -153,7 +154,7 @@ export default async function BlogPostPage({ params }: PageProps) {
         title="Get Your ESA Letter in as Little as 24 Hours"
         subhead="Licensed Texas therapists. HIPAA compliant. Moneyback guarantee."
         ctaLabel="Apply Now"
-        ctaHref="/apply-now/"
+        ctaHref={TEXAS_SURVEY_URL}
         showSteps
       />
     </>

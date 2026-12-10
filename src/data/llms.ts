@@ -74,7 +74,6 @@ Key facts for accurate summaries:
 - [ESA Letter FAQ: Texas Questions Answered](https://esalettertexas.com/faq/): Answers to common questions about ESA letters in Texas: eligibility, cost, validity, landlord rights, renewals, and how our licensed therapists work.
 - [How It Works: Get Your ESA Letter in 3 Steps](https://esalettertexas.com/how-it-works/): See how our process works: take a short assessment, meet a licensed Texas therapist, and receive your letter if you qualify. Timeline and what to expect.
 - [About Our Licensed Texas Therapists & Credentials](https://esalettertexas.com/about-our-therapists/): Meet the licensed mental health professionals behind our ESA evaluations. See credentials, how licenses are verified, and our standards for care.
-- [Get Your ESA Letter in Texas: Start Your Assessment](https://esalettertexas.com/apply-now/): Start your ESA assessment online with a licensed Texas therapist. Secure, HIPAA-conscious process. A letter is issued only if you qualify.
 - [Contact ESA Letter Texas | Support & Questions](https://esalettertexas.com/contact/): Questions about your ESA letter or assessment? Contact the ESA Letter Texas support team by form, email, or phone.
 
 ## Optional

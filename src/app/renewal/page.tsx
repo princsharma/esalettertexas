@@ -13,6 +13,7 @@ import {
   Breadcrumbs,
 } from "@/components/sections";
 import type { FaqItem, TocItem, RelatedLink } from "@/components/sections";
+import { TEXAS_SURVEY_URL } from "@/lib/survey-handoff";
 
 export const metadata = pageMetadata("/renewal/");
 
@@ -65,7 +66,7 @@ export default function RenewalPage() {
         title="ESA Letter Renewal"
         subhead="Your ESA letter doesn't last forever. Here's when to renew, how the process works, and what it costs."
         ctaLabel="Renew Now"
-        ctaHref="/apply-now/"
+        ctaHref={TEXAS_SURVEY_URL}
         secondaryCtaLabel="Check the requirements"
         secondaryCtaHref="/requirements/"
         backgroundImage={PAGE_HERO.renewal}
@@ -133,7 +134,7 @@ export default function RenewalPage() {
             title="Renew Before Your Letter Expires"
             subhead="A quick re-evaluation with a licensed Texas therapist keeps your documentation current."
             ctaLabel="Renew Now"
-            ctaHref="/apply-now/"
+            ctaHref={TEXAS_SURVEY_URL}
           />
         </div>
 
@@ -172,7 +173,7 @@ export default function RenewalPage() {
         title="Get Your ESA Letter in as Little as 24 Hours"
         subhead="Licensed Texas therapists. HIPAA compliant. Moneyback guarantee."
         ctaLabel="Apply Now"
-        ctaHref="/apply-now/"
+        ctaHref={TEXAS_SURVEY_URL}
         showSteps
       />
     </>

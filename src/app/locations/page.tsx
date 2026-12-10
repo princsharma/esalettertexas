@@ -17,13 +17,14 @@ import {
   LOCATIONS_PILLAR_TOC,
   LOCATIONS_REVIEWER,
 } from "@/data/silos/locations";
+import { TEXAS_SURVEY_URL } from "@/lib/survey-handoff";
 
 export const metadata = pageMetadata("/locations/");
 
 const PILLAR_RELATED = [
   { label: "Texas ESA Laws & Housing Rights", href: "/rights/" },
   { label: "Texas ESA Letter Requirements", href: "/requirements/" },
-  { label: "Apply for Your ESA Letter", href: "/apply-now/" },
+  { label: "Apply for Your ESA Letter", href: "/how-it-works/#assessment-form" },
 ];
 
 export default function LocationsPillarPage() {
@@ -39,7 +40,7 @@ export default function LocationsPillarPage() {
         title="ESA Letters in Texas — City Guide"
         subhead="Statewide rights plus local rental context for major Texas metros."
         ctaLabel="Apply Now"
-        ctaHref="/apply-now/"
+        ctaHref={TEXAS_SURVEY_URL}
         secondaryCtaLabel="Housing rights overview"
         secondaryCtaHref="/rights/"
         backgroundImage={PAGE_HERO.locations}
@@ -88,7 +89,7 @@ export default function LocationsPillarPage() {
             title="Need a Letter That Works Statewide?"
             subhead="Licensed Texas therapists familiar with landlord review."
             ctaLabel="Apply Now"
-            ctaHref="/apply-now/"
+            ctaHref={TEXAS_SURVEY_URL}
           />
         </div>
       </ArticleLayout>
@@ -115,7 +116,7 @@ export default function LocationsPillarPage() {
         title="Get Your ESA Letter in as Little as 24 Hours"
         subhead="Licensed Texas therapists. HIPAA compliant. Moneyback guarantee."
         ctaLabel="Apply Now"
-        ctaHref="/apply-now/"
+        ctaHref={TEXAS_SURVEY_URL}
         showSteps
       />
     </>

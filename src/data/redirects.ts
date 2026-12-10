@@ -5,8 +5,10 @@
 export type RedirectRule = { source: string; destination: string };
 
 export const REDIRECT_MAP: RedirectRule[] = [
-  { source: "/apply", destination: "/apply-now/" },
-  { source: "/apply/", destination: "/apply-now/" },
-  { source: "/get-started", destination: "/apply-now/" },
-  { source: "/get-started/", destination: "/apply-now/" },
+  { source: "/apply-now", destination: "/how-it-works/" },
+  { source: "/apply-now/", destination: "/how-it-works/" },
+  { source: "/apply", destination: "/how-it-works/" },
+  { source: "/apply/", destination: "/how-it-works/" },
+  { source: "/get-started", destination: "/how-it-works/" },
+  { source: "/get-started/", destination: "/how-it-works/" },
 ];

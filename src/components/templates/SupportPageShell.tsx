@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import { AuthorBox, Breadcrumbs, Hero } from "@/components/sections";
 import type { BreadcrumbItem } from "@/components/sections";
 import { Container } from "@/components/ui/Container";
+import { TEXAS_SURVEY_URL } from "@/lib/survey-handoff";
 
 /** T10 flexible support layout shared across FAQ, How It Works, legal, etc. */
 export function SupportPageShell({
@@ -12,6 +13,10 @@ export function SupportPageShell({
   narrow = true,
   reviewer,
   heroBackgroundImage,
+  heroCtaLabel = "Apply Now",
+  heroCtaHref = TEXAS_SURVEY_URL,
+  heroSecondaryCtaLabel = "How it works",
+  heroSecondaryCtaHref = "/how-it-works/",
 }: {
   breadcrumbs: BreadcrumbItem[];
   title: string;
@@ -19,6 +24,10 @@ export function SupportPageShell({
   children: ReactNode;
   narrow?: boolean;
   heroBackgroundImage?: string | null;
+  heroCtaLabel?: string;
+  heroCtaHref?: string;
+  heroSecondaryCtaLabel?: string;
+  heroSecondaryCtaHref?: string;
   reviewer?: {
     name: string;
     credentials: string;
@@ -35,10 +44,10 @@ export function SupportPageShell({
         eyebrow="ESA Letter Texas"
         title={title}
         subhead={subhead ?? ""}
-        ctaLabel="Apply Now"
-        ctaHref="/apply-now/"
-        secondaryCtaLabel="How it works"
-        secondaryCtaHref="/how-it-works/"
+        ctaLabel={heroCtaLabel}
+        ctaHref={heroCtaHref}
+        secondaryCtaLabel={heroSecondaryCtaLabel}
+        secondaryCtaHref={heroSecondaryCtaHref}
         backgroundImage={heroBackgroundImage ?? null}
       />
       <section className="section-py bg-white">

@@ -14,6 +14,7 @@ import {
   Breadcrumbs,
 } from "@/components/sections";
 import type { FaqItem, TocItem, RelatedLink, ComparisonRow } from "@/components/sections";
+import { TEXAS_SURVEY_URL } from "@/lib/survey-handoff";
 
 export const metadata = pageMetadata("/what-is-an-esa-letter/");
 
@@ -81,7 +82,7 @@ export default function WhatIsAnEsaLetterPage() {
         title="What Is an ESA Letter?"
         subhead="A plain-language guide to what an ESA letter actually is, the federal law protecting it, and who's legally allowed to write one for you."
         ctaLabel="Apply Now"
-        ctaHref="/#apply"
+        ctaHref={TEXAS_SURVEY_URL}
         secondaryCtaLabel="See a sample letter"
         secondaryCtaHref="/sample-letter/"
         backgroundImage={PAGE_HERO.whatIsEsa}
@@ -149,7 +150,7 @@ export default function WhatIsAnEsaLetterPage() {
             title="Ready to Find Out If You Qualify?"
             subhead="Complete a short, confidential assessment reviewed by a licensed Texas therapist."
             ctaLabel="Start Your Assessment"
-            ctaHref="/#apply"
+            ctaHref={TEXAS_SURVEY_URL}
           />
         </div>
 
@@ -225,7 +226,7 @@ export default function WhatIsAnEsaLetterPage() {
         title="Get Your ESA Letter in as Little as 24 Hours"
         subhead="Licensed Texas therapists. HIPAA compliant. Moneyback guarantee."
         ctaLabel="Apply Now"
-        ctaHref="/#apply"
+        ctaHref={TEXAS_SURVEY_URL}
         showSteps
       />
     </>

@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { Reveal } from "@/components/ui/MotionPrimitives";
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import { TEXAS_SURVEY_URL } from "@/lib/survey-handoff";
 
 export type FaqItem = { question: string; answer: string };
 
@@ -110,7 +111,7 @@ export function FaqAccordion({
                 <SectionHeading eyebrow="FAQ" title={title} subhead={subhead} />
 
                 <div className="mt-6 flex flex-wrap gap-3">
-                  <Button href="/apply-now/" size="md">
+                  <Button href={TEXAS_SURVEY_URL} size="md">
                     Start Assessment
                   </Button>
                   <Button href="/faq/" size="md" variant="tertiary">
