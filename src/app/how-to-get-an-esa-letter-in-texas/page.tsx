@@ -17,6 +17,7 @@ import { STATIC_PAGE_SEO } from "@/data/seo/static-pages";
 import { howToSchema } from "@/lib/schema";
 import { PAGE_HERO } from "@/data/page-heroes";
 import { absoluteUrl, pageMetadata } from "@/lib/seo";
+import { TEXAS_SURVEY_URL } from "@/lib/survey-handoff";
 
 const HOW_TO_PATH = "/how-to-get-an-esa-letter-in-texas/";
 const HOW_TO_SEO = STATIC_PAGE_SEO[HOW_TO_PATH];
@@ -81,7 +82,7 @@ export default function HowToGetAnEsaLetterPage() {
         title="How to Get an ESA Letter in Texas"
         subhead="From eligibility to a signed letter in your inbox: exactly what the process looks like, start to finish."
         ctaLabel="Apply Now"
-        ctaHref="/#apply"
+        ctaHref={TEXAS_SURVEY_URL}
         secondaryCtaLabel="Check requirements first"
         secondaryCtaHref="/requirements/"
         backgroundImage={PAGE_HERO.howToGet}
@@ -157,7 +158,7 @@ export default function HowToGetAnEsaLetterPage() {
             title="Start Your Assessment Today"
             subhead="Most clients qualify in minutes and hear back from a licensed therapist within a day."
             ctaLabel="Apply Now"
-            ctaHref="/#apply"
+            ctaHref={TEXAS_SURVEY_URL}
           />
         </div>
 
@@ -214,7 +215,7 @@ export default function HowToGetAnEsaLetterPage() {
         title="Ready to Get Your ESA Letter?"
         subhead="Start your confidential assessment today. Most clients qualify in minutes."
         ctaLabel="Apply Now"
-        ctaHref="/#apply"
+        ctaHref={TEXAS_SURVEY_URL}
         showLetter
       />
     </>

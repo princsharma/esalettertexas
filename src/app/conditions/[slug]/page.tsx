@@ -11,6 +11,7 @@ import {
 } from "@/data/silos/conditions-clusters";
 import { getConditionClusterHeroBackground } from "@/data/page-heroes";
 import { pageMetadata } from "@/lib/seo";
+import { TEXAS_SURVEY_URL } from "@/lib/survey-handoff";
 
 type PageProps = { params: Promise<{ slug: string }> };
 
@@ -54,7 +55,7 @@ export default async function ConditionClusterPage({ params }: PageProps) {
         title: "See If You Qualify for an ESA Letter",
         subhead: "Confidential online assessment with a licensed Texas therapist.",
         ctaLabel: "Apply Now",
-        ctaHref: "/apply-now/",
+        ctaHref: TEXAS_SURVEY_URL,
       }}
       heroBackgroundImage={getConditionClusterHeroBackground(slug)}
     />

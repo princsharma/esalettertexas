@@ -6,7 +6,7 @@ export function isAnalyticsEnabled(): boolean {
   return Boolean(GA_MEASUREMENT_ID || GTM_CONTAINER_ID);
 }
 
-/** Safe conversion events for /apply-now/ (no form fields, no query params). */
+/** Safe conversion events for the assessment form on /how-it-works/ (no form fields, no query params). */
 export const APPLY_CONVERSION_EVENTS = {
   pageView: "apply_now_page_view",
   formStart: "apply_assessment_start",

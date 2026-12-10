@@ -48,7 +48,6 @@ const LEGAL_PATHS: SitemapUrl[] = [
   { path: "/privacy-policy/", label: "Privacy Policy" },
   { path: "/terms/", label: "Terms of Service" },
   { path: "/disclaimer/", label: "Disclaimer" },
-  { path: "/apply-now/", label: "Apply Now" },
 ];
 
 function categoryUrls(slugs: string[]): SitemapUrl[] {

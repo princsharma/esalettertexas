@@ -18,7 +18,7 @@ export default function ContactPage() {
       <div className="prose prose-neutral max-w-none">
         <p>
           For the fastest path to a letter, start the{" "}
-          <Link href="/apply-now/">online assessment</Link>. Use this form for billing, privacy,
+          <Link href="/how-it-works/#assessment-form">online assessment</Link>. Use this form for billing, privacy,
           or technical issues.
         </p>
       </div>

@@ -18,6 +18,7 @@ import {
   RIGHTS_PILLAR_TOC,
   RIGHTS_REVIEWER,
 } from "@/data/silos/rights";
+import { TEXAS_SURVEY_URL } from "@/lib/survey-handoff";
 
 export const metadata = pageMetadata("/rights/");
 
@@ -34,7 +35,7 @@ export default function RightsPillarPage() {
         title="Texas ESA Laws & Housing Rights"
         subhead="Federal fair housing rules and Texas HB 4164—what they mean for renters, HOAs, and college housing."
         ctaLabel="Apply Now"
-        ctaHref="/#apply"
+        ctaHref={TEXAS_SURVEY_URL}
         secondaryCtaLabel="Letter requirements"
         secondaryCtaHref="/requirements/"
         backgroundImage={PAGE_HERO.rights}
@@ -86,7 +87,7 @@ export default function RightsPillarPage() {
             title="Secure Housing With a Compliant Letter"
             subhead="Signed by a licensed Texas therapist—built for landlord review."
             ctaLabel="Start Your Assessment"
-            ctaHref="/#apply"
+            ctaHref={TEXAS_SURVEY_URL}
           />
         </div>
 
@@ -148,7 +149,7 @@ export default function RightsPillarPage() {
         title="Get Your ESA Letter in as Little as 24 Hours"
         subhead="Licensed Texas therapists. HIPAA compliant. Moneyback guarantee."
         ctaLabel="Apply Now"
-        ctaHref="/#apply"
+        ctaHref={TEXAS_SURVEY_URL}
         showSteps
       />
     </>

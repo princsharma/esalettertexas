@@ -1,6 +1,7 @@
 import { CONDITION_CLUSTER_CARDS } from "@/data/silos/conditions";
 import { LOCATION_CITY_CARDS } from "@/data/silos/locations";
 import { RIGHTS_CLUSTER_CARDS } from "@/data/silos/rights";
+import { TEXAS_SURVEY_URL } from "@/lib/survey-handoff";
 
 export type NavLink = { label: string; href: string };
 
@@ -62,4 +63,4 @@ export const RESOURCE_LINKS: NavLink[] = [
 ];
 
 export const HEADER_CTA_LABEL = "Get Your ESA Letter";
-export const HEADER_CTA_HREF = "/apply-now/";
+export const HEADER_CTA_HREF = TEXAS_SURVEY_URL;

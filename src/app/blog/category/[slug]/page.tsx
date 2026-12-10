@@ -13,6 +13,7 @@ import {
   toBlogCard,
 } from "@/lib/blog";
 import { buildBlogCategoryMetadata } from "@/lib/seo";
+import { TEXAS_SURVEY_URL } from "@/lib/survey-handoff";
 
 type PageProps = {
   params: Promise<{ slug: string }>;
@@ -74,7 +75,7 @@ export default async function BlogCategoryPage({ params, searchParams }: PagePro
         title="Get Your ESA Letter in as Little as 24 Hours"
         subhead="Licensed Texas therapists. HIPAA compliant."
         ctaLabel="Apply Now"
-        ctaHref="/apply-now/"
+        ctaHref={TEXAS_SURVEY_URL}
       />
     </>
   );

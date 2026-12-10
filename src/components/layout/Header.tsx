@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
@@ -14,8 +13,6 @@ import {
   type NavDropdown,
   type NavItem,
 } from "@/data/nav";
-
-const CONVERSION_NAV = [{ label: "How It Works", href: "/how-it-works/" }];
 
 const NAV_LINK_CLASS =
   "whitespace-nowrap px-2 py-2 font-ui text-xs font-semibold leading-snug text-neutral-700 transition-colors hover:text-brand-600 lg:px-2.5 lg:text-sm xl:px-3";
@@ -234,9 +231,6 @@ function renderDesktopItem(
  * combined with Hulio Care's frosted dropdown popovers.
  */
 export function Header() {
-  const pathname = usePathname();
-  const isConversion = pathname === "/apply-now" || pathname === "/apply-now/";
-
   const [open, setOpen] = useState(false);
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
   const [resourcesOpen, setResourcesOpen] = useState(false);
@@ -259,8 +253,6 @@ export function Header() {
     };
   }, [open]);
 
-  const navItems = isConversion ? null : MAIN_NAV;
-
   return (
     <div className="sticky top-0 z-50 px-3 pt-3 sm:px-5 sm:pt-4 pointer-events-none">
       <header className="pointer-events-auto mx-auto max-w-[82rem] rounded-[12px] border border-brand-600 border-b-[4px] bg-white/95 shadow-paw-shelf backdrop-blur-md transition-shadow duration-300">
@@ -273,35 +265,27 @@ export function Header() {
               aria-label="Primary"
             >
               <div className="flex flex-nowrap items-center justify-center">
-                {isConversion ? (
-                  CONVERSION_NAV.map((link) => (
-                    <DesktopNavLink key={link.href} href={link.href} label={link.label} />
-                  ))
-                ) : (
-                  <>
-                    {navItems?.map((item) =>
-                      renderDesktopItem(item, openDropdown, (id) => {
-                        setOpenDropdown(id);
-                        if (id) setResourcesOpen(false);
-                      }),
-                    )}
-                    <DesktopResourcesDropdown
-                      isOpen={resourcesOpen}
-                      onToggle={() => {
-                        setResourcesOpen((v) => !v);
-                        setOpenDropdown(null);
-                      }}
-                      onClose={() => setResourcesOpen(false)}
-                    />
-                  </>
+                {MAIN_NAV.map((item) =>
+                  renderDesktopItem(item, openDropdown, (id) => {
+                    setOpenDropdown(id);
+                    if (id) setResourcesOpen(false);
+                  }),
                 )}
+                <DesktopResourcesDropdown
+                  isOpen={resourcesOpen}
+                  onToggle={() => {
+                    setResourcesOpen((v) => !v);
+                    setOpenDropdown(null);
+                  }}
+                  onClose={() => setResourcesOpen(false)}
+                />
               </div>
             </nav>
 
             <div className="ml-auto flex shrink-0 items-center gap-2">
               <div className="hidden sm:block">
                 <Button
-                  href={isConversion ? "#assessment-form" : HEADER_CTA_HREF}
+                  href={HEADER_CTA_HREF}
                   size="md"
                   iconBadge={<CalendarBadgeIcon />}
                   className="!min-h-[42px] !py-1 !text-sm lg:!min-h-[44px]"
@@ -335,98 +319,80 @@ export function Header() {
         >
           <div className="flex max-h-[75vh] flex-col overflow-hidden">
             <Container className="flex-1 overflow-y-auto py-4">
-              {!isConversion && navItems && (
-                <nav className="flex flex-col gap-1">
-                  {navItems.map((item, i) => {
-                    if (item.type === "link") {
-                      return (
+              <nav className="flex flex-col gap-1">
+                {MAIN_NAV.map((item, i) => {
+                  if (item.type === "link") {
+                    return (
+                      <Link
+                        key={item.href}
+                        href={item.href}
+                        onClick={() => setOpen(false)}
+                        style={{ transitionDelay: open ? `${i * 25}ms` : "0ms" }}
+                        className={`rounded-xl px-3.5 py-2.5 font-ui text-base font-semibold text-neutral-800 transition-all hover:bg-brand-50 hover:text-brand-600 ${open ? "translate-x-0 opacity-100" : "-translate-x-2 opacity-0"}`}
+                      >
+                        {item.label}
+                      </Link>
+                    );
+                  }
+
+                  const expanded = mobileExpanded === item.id;
+                  return (
+                    <div key={item.id}>
+                      <div className="flex items-center gap-1">
                         <Link
-                          key={item.href}
                           href={item.href}
                           onClick={() => setOpen(false)}
-                          style={{ transitionDelay: open ? `${i * 25}ms` : "0ms" }}
-                          className={`rounded-xl px-3.5 py-2.5 font-ui text-base font-semibold text-neutral-800 transition-all hover:bg-brand-50 hover:text-brand-600 ${open ? "translate-x-0 opacity-100" : "-translate-x-2 opacity-0"}`}
+                          className="flex-1 rounded-xl px-3.5 py-2.5 font-ui text-base font-semibold text-neutral-800 hover:bg-brand-50 hover:text-brand-600"
                         >
                           {item.label}
                         </Link>
-                      );
-                    }
-
-                    const expanded = mobileExpanded === item.id;
-                    return (
-                      <div key={item.id}>
-                        <div className="flex items-center gap-1">
-                          <Link
-                            href={item.href}
-                            onClick={() => setOpen(false)}
-                            className="flex-1 rounded-xl px-3.5 py-2.5 font-ui text-base font-semibold text-neutral-800 hover:bg-brand-50 hover:text-brand-600"
-                          >
-                            {item.label}
-                          </Link>
-                          <button
-                            type="button"
-                            aria-expanded={expanded}
-                            aria-label={`${expanded ? "Collapse" : "Expand"} ${item.label} menu`}
-                            onClick={() => setMobileExpanded(expanded ? null : item.id)}
-                            className="rounded-xl p-2.5 text-neutral-500 hover:bg-brand-50"
-                          >
-                            <Chevron open={expanded} />
-                          </button>
-                        </div>
-                        {expanded && (
-                          <div className="ml-3 border-l border-brand-200 pl-3">
-                            {item.items.map((link) => (
-                              <Link
-                                key={link.href}
-                                href={link.href}
-                                onClick={() => setOpen(false)}
-                                className="block rounded-xl px-3 py-2 text-sm font-medium text-neutral-600 hover:bg-brand-50 hover:text-brand-600"
-                              >
-                                {link.label}
-                              </Link>
-                            ))}
-                          </div>
-                        )}
+                        <button
+                          type="button"
+                          aria-expanded={expanded}
+                          aria-label={`${expanded ? "Collapse" : "Expand"} ${item.label} menu`}
+                          onClick={() => setMobileExpanded(expanded ? null : item.id)}
+                          className="rounded-xl p-2.5 text-neutral-500 hover:bg-brand-50"
+                        >
+                          <Chevron open={expanded} />
+                        </button>
                       </div>
-                    );
-                  })}
-                </nav>
-              )}
+                      {expanded && (
+                        <div className="ml-3 border-l border-brand-200 pl-3">
+                          {item.items.map((link) => (
+                            <Link
+                              key={link.href}
+                              href={link.href}
+                              onClick={() => setOpen(false)}
+                              className="block rounded-xl px-3 py-2 text-sm font-medium text-neutral-600 hover:bg-brand-50 hover:text-brand-600"
+                            >
+                              {link.label}
+                            </Link>
+                          ))}
+                        </div>
+                      )}
+                    </div>
+                  );
+                })}
+              </nav>
 
-              {!isConversion && (
-                <>
-                  <p className="mt-4 px-3.5 text-caption text-neutral-400">Resources</p>
-                  <nav className="mt-1 flex flex-col gap-1">
-                    {RESOURCE_LINKS.map((link) => (
-                      <Link
-                        key={link.href}
-                        href={link.href}
-                        onClick={() => setOpen(false)}
-                        className="rounded-xl px-3.5 py-2.5 text-sm font-semibold text-neutral-600 hover:bg-brand-50 hover:text-brand-600"
-                      >
-                        {link.label}
-                      </Link>
-                    ))}
-                  </nav>
-                </>
-              )}
-
-              {isConversion &&
-                CONVERSION_NAV.map((link) => (
+              <p className="mt-4 px-3.5 text-caption text-neutral-400">Resources</p>
+              <nav className="mt-1 flex flex-col gap-1">
+                {RESOURCE_LINKS.map((link) => (
                   <Link
                     key={link.href}
                     href={link.href}
                     onClick={() => setOpen(false)}
-                    className="rounded-xl px-3.5 py-2.5 font-ui text-base font-semibold text-neutral-800 hover:bg-brand-50"
+                    className="rounded-xl px-3.5 py-2.5 text-sm font-semibold text-neutral-600 hover:bg-brand-50 hover:text-brand-600"
                   >
                     {link.label}
                   </Link>
                 ))}
+              </nav>
             </Container>
 
             <div className="border-t border-brand-100 bg-white px-4 py-3">
               <Button
-                href={isConversion ? "#assessment-form" : HEADER_CTA_HREF}
+                href={HEADER_CTA_HREF}
                 size="md"
                 iconBadge={<CalendarBadgeIcon />}
                 className="w-full justify-between"

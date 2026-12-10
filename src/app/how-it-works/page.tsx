@@ -1,5 +1,8 @@
+import { ApplyConversionTracking } from "@/components/analytics/ApplyConversionTracking";
+import { AssessmentForm } from "@/components/apply/AssessmentForm";
 import { CtaBand, ProcessSteps, TrustBar } from "@/components/sections";
 import { SupportPageShell } from "@/components/templates/SupportPageShell";
+import { Container } from "@/components/ui/Container";
 import { PAGE_HERO } from "@/data/page-heroes";
 import { DEFAULT_PROCESS_STEPS } from "@/data/process-steps";
 import { RIGHTS_REVIEWER } from "@/data/silos/rights";
@@ -10,6 +13,7 @@ export const metadata = pageMetadata("/how-it-works/");
 export default function HowItWorksPage() {
   return (
     <>
+      <ApplyConversionTracking />
       <SupportPageShell
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "How It Works" }]}
         title="How Our ESA Evaluation Works"
@@ -17,6 +21,10 @@ export default function HowItWorksPage() {
         narrow={false}
         reviewer={RIGHTS_REVIEWER}
         heroBackgroundImage={PAGE_HERO.howItWorks}
+        heroCtaLabel="Apply Now"
+        heroCtaHref="#assessment-form"
+        heroSecondaryCtaLabel="See process steps"
+        heroSecondaryCtaHref="#how-it-works"
       >
         <div className="prose prose-neutral max-w-none">
           <p>
@@ -49,12 +57,28 @@ export default function HowItWorksPage() {
         </div>
       </SupportPageShell>
       <TrustBar />
+      <section
+        id="assessment-form"
+        className="scroll-mt-24 bg-background section-py"
+      >
+        <Container className="max-w-xl">
+          <div className="mb-6 text-center">
+            <h2 className="font-display text-h2 text-neutral-900">
+              Start Your Texas ESA Assessment
+            </h2>
+            <p className="mt-2 font-sans text-body text-neutral-600">
+              Complete the intake below to continue directly to our secure clinical questionnaire.
+            </p>
+          </div>
+          <AssessmentForm />
+        </Container>
+      </section>
       <ProcessSteps steps={DEFAULT_PROCESS_STEPS} />
       <CtaBand
         title="Start Your Confidential Assessment"
         subhead="Licensed Texas therapists. HIPAA compliant."
         ctaLabel="Apply Now"
-        ctaHref="/apply-now/"
+        ctaHref="#assessment-form"
         showSteps
       />
     </>

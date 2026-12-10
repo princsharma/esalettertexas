@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { Reveal } from "@/components/ui/MotionPrimitives";
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import { TEXAS_SURVEY_URL } from "@/lib/survey-handoff";
 
 type WhyItem = {
   title: string;
@@ -137,7 +138,7 @@ export function WhyChooseUs() {
 
         <Reveal delay={160} className="mt-10 flex justify-center">
           <Button
-            href="/apply-now/"
+            href={TEXAS_SURVEY_URL}
             size="lg"
             iconBadge={
               <svg className="h-4 w-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">

@@ -1,20 +1,15 @@
 "use client";
 
-import Link from "next/link";
-import { usePathname } from "next/navigation";
 import { HEADER_CTA_HREF, HEADER_CTA_LABEL } from "@/data/nav";
 
-/** Mobile-first sticky CTA - hidden on large screens and on the conversion route. */
+/** Mobile-first sticky CTA - hidden on large screens. */
 export function MobileStickyCta() {
-  const pathname = usePathname();
-  if (pathname === "/apply-now" || pathname === "/apply-now/") return null;
-
   return (
     <div
       className="pointer-events-none fixed inset-x-0 bottom-0 z-40 border-t-2 border-brand-600 bg-white/95 p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] shadow-[0_-6px_24px_rgba(14,92,86,0.14)] backdrop-blur-md md:hidden"
       aria-hidden={false}
     >
-      <Link
+      <a
         href={HEADER_CTA_HREF}
         className="btn btn-primary btn-has-icon pointer-events-auto w-full"
       >
@@ -31,7 +26,7 @@ export function MobileStickyCta() {
             </svg>
           </span>
         </span>
-      </Link>
+      </a>
     </div>
   );
 }

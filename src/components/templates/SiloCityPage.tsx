@@ -14,6 +14,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { LOCATIONS_REVIEWER } from "@/data/silos/locations";
 import { cityServiceSchema } from "@/lib/schema";
 import { absoluteUrl } from "@/lib/seo";
+import { TEXAS_SURVEY_URL } from "@/lib/survey-handoff";
 
 /** T6 city cluster: M1 → quick answer → M14 → TOC → body → inline CTA → FAQ → final CTA (M8 in sidebar). */
 export function SiloCityPage({
@@ -65,7 +66,7 @@ export function SiloCityPage({
         title={heroTitle}
         subhead={heroSubhead}
         ctaLabel="Apply Now"
-        ctaHref="/apply-now/"
+        ctaHref={TEXAS_SURVEY_URL}
         secondaryCtaLabel="All Texas cities"
         secondaryCtaHref="/locations/"
         backgroundImage={heroBackgroundImage ?? null}
@@ -100,7 +101,7 @@ export function SiloCityPage({
             title={`Get an ESA Letter for Your ${cityName} Rental`}
             subhead="Signed by a therapist licensed to practice in Texas."
             ctaLabel="Start Your Assessment"
-            ctaHref="/apply-now/"
+            ctaHref={TEXAS_SURVEY_URL}
           />
         </div>
       </ArticleLayout>
@@ -112,7 +113,7 @@ export function SiloCityPage({
         title="Get Your ESA Letter in as Little as 24 Hours"
         subhead="Licensed Texas therapists. HIPAA compliant. Moneyback guarantee."
         ctaLabel="Apply Now"
-        ctaHref="/apply-now/"
+        ctaHref={TEXAS_SURVEY_URL}
         showSteps
       />
     </>

@@ -10,6 +10,7 @@ import {
   Breadcrumbs,
 } from "@/components/sections";
 import type { FaqItem, RelatedLink, TocItem, TocImage } from "@/components/sections";
+import { TEXAS_SURVEY_URL } from "@/lib/survey-handoff";
 
 export type ClusterSection = {
   id: string;
@@ -55,7 +56,7 @@ export function SiloClusterPage({
     title: "Need a Letter Landlords Accept?",
     subhead: "Reviewed and signed by a therapist licensed to practice in Texas.",
     ctaLabel: "Start Your Assessment",
-    ctaHref: "/apply-now/",
+    ctaHref: TEXAS_SURVEY_URL,
   },
 }: {
   breadcrumbs: BreadcrumbItem[];
@@ -94,7 +95,7 @@ export function SiloClusterPage({
         title={heroTitle}
         subhead={heroSubhead}
         ctaLabel="Apply Now"
-        ctaHref="/apply-now/"
+        ctaHref={TEXAS_SURVEY_URL}
         secondaryCtaLabel={heroSecondaryLabel}
         secondaryCtaHref={heroSecondaryHref}
         backgroundImage={heroBackgroundImage ?? null}
@@ -140,7 +141,7 @@ export function SiloClusterPage({
         title="Get Your ESA Letter in as Little as 24 Hours"
         subhead="Licensed Texas therapists. HIPAA compliant. Moneyback guarantee."
         ctaLabel="Apply Now"
-        ctaHref="/apply-now/"
+        ctaHref={TEXAS_SURVEY_URL}
         showSteps
       />
     </>

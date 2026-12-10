@@ -18,12 +18,13 @@ import {
   CONDITIONS_PILLAR_TOC,
   CONDITIONS_REVIEWER,
 } from "@/data/silos/conditions";
+import { TEXAS_SURVEY_URL } from "@/lib/survey-handoff";
 
 export const metadata = pageMetadata("/conditions/");
 
 const PILLAR_RELATED = [
   { label: "Texas ESA Letter Requirements", href: "/requirements/" },
-  { label: "Apply for Your ESA Letter", href: "/apply-now/" },
+  { label: "Apply for Your ESA Letter", href: "/how-it-works/#assessment-form" },
   { label: "Texas ESA Laws & Housing Rights", href: "/rights/" },
 ];
 
@@ -40,7 +41,7 @@ export default function ConditionsPillarPage() {
         title="Who Qualifies for an Emotional Support Animal in Texas?"
         subhead="Individual clinical evaluation—not a diagnosis list—determines whether an ESA letter is appropriate."
         ctaLabel="Apply Now"
-        ctaHref="/apply-now/"
+        ctaHref={TEXAS_SURVEY_URL}
         secondaryCtaLabel="Letter requirements"
         secondaryCtaHref="/requirements/"
         backgroundImage={PAGE_HERO.conditions}
@@ -101,7 +102,7 @@ export default function ConditionsPillarPage() {
             title="Start Your Confidential Assessment"
             subhead="Most clients complete the first step in minutes."
             ctaLabel="Apply Now"
-            ctaHref="/apply-now/"
+            ctaHref={TEXAS_SURVEY_URL}
           />
         </div>
       </ArticleLayout>
@@ -130,7 +131,7 @@ export default function ConditionsPillarPage() {
         title="Get Your ESA Letter in as Little as 24 Hours"
         subhead="Licensed Texas therapists. HIPAA compliant. Moneyback guarantee."
         ctaLabel="Apply Now"
-        ctaHref="/apply-now/"
+        ctaHref={TEXAS_SURVEY_URL}
         showSteps
       />
     </>

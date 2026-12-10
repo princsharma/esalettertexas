@@ -2,6 +2,7 @@ import { PAGE_HERO } from "@/data/page-heroes";
 import { pageMetadata } from "@/lib/seo";
 import { CtaBand, TeamGrid, TrustBar } from "@/components/sections";
 import { SupportPageShell } from "@/components/templates/SupportPageShell";
+import { TEXAS_SURVEY_URL } from "@/lib/survey-handoff";
 
 export const metadata = pageMetadata("/about-our-therapists/");
 
@@ -35,7 +36,7 @@ export default function AboutTherapistsPage() {
         title="Work With a Licensed Texas Therapist"
         subhead="Confidential assessment. HIPAA compliant."
         ctaLabel="Apply Now"
-        ctaHref="/apply-now/"
+        ctaHref={TEXAS_SURVEY_URL}
       />
     </>
   );

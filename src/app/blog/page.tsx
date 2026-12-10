@@ -15,6 +15,7 @@ import {
   postHref,
   toBlogCard,
 } from "@/lib/blog";
+import { TEXAS_SURVEY_URL } from "@/lib/survey-handoff";
 
 export const metadata = pageMetadata("/blog/");
 
@@ -37,7 +38,7 @@ export default async function BlogHubPage({ searchParams }: PageProps) {
         title="ESA Letter Texas Blog"
         subhead="Qualifying conditions, Texas housing rights, city guides, and practical tips from licensed clinicians—not registry hype."
         ctaLabel="Apply Now"
-        ctaHref="/apply-now/"
+        ctaHref={TEXAS_SURVEY_URL}
         secondaryCtaLabel="How it works"
         secondaryCtaHref="/how-it-works/"
         backgroundImage={PAGE_HERO.blog}
@@ -105,7 +106,7 @@ export default async function BlogHubPage({ searchParams }: PageProps) {
         title="Ready for a Texas ESA Letter?"
         subhead="Confidential assessment with a licensed therapist. Most clients start in minutes."
         ctaLabel="Apply Now"
-        ctaHref="/apply-now/"
+        ctaHref={TEXAS_SURVEY_URL}
         showSteps
       />
     </>
