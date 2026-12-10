@@ -19,18 +19,22 @@ export function SectionHeading({
     <div className={align === "center" ? "text-center mx-auto max-w-2xl" : ""}>
       {eyebrow && (
         <p
-          className={`text-label mb-4 inline-flex items-center rounded-full border px-3.5 py-1.5 ${
+          className={`mb-4 inline-flex items-center gap-2 rounded-lg border px-3.5 py-1.5 font-ui text-xs font-semibold tracking-wide shadow-xs ${
             isLight
-              ? "border-white/15 bg-white/10 text-brand-100 backdrop-blur-sm"
-              : "border-brand-100 bg-brand-50 text-brand-700"
+              ? "border-white/25 bg-white/10 text-white backdrop-blur-sm"
+              : "border-brand-600/35 bg-white text-brand-600"
           }`}
         >
+          <span
+            aria-hidden="true"
+            className={`h-1.5 w-1.5 rounded-full ${isLight ? "bg-brand-400" : "bg-brand-600"}`}
+          />
           {eyebrow}
         </p>
       )}
       <h2
         className={`text-h2 [text-wrap:balance] ${
-          isLight ? "text-white" : "text-brand-800"
+          isLight ? "text-white" : "text-neutral-900"
         }`}
       >
         {title}
@@ -38,7 +42,7 @@ export function SectionHeading({
       {subhead && (
         <p
           className={`mt-3 text-body-lg sm:mt-4 ${
-            isLight ? "text-brand-100" : "text-neutral-500"
+            isLight ? "text-brand-100" : "text-neutral-400"
           }`}
         >
           {subhead}

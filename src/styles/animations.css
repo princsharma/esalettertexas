@@ -1,64 +1,123 @@
 /* ============================================================
-   Animations: ambient hero glow drift, scroll-in fade-up used
-   for section content as it enters the viewport, and the small
-   flip-card avatar used on a couple of therapist photos.
+   Animations: Smooth GPU-accelerated entrances, PawCare blur-up
+   scroll reveals, floating hero doodles, and Hulio/PawCare marquees.
    ============================================================ */
 
 @keyframes fade-up {
   from {
     opacity: 0;
-    transform: translateY(16px);
+    transform: translate3d(0, 18px, 0);
+    filter: blur(4px);
   }
   to {
     opacity: 1;
-    transform: none;
+    transform: translate3d(0, 0, 0);
+    filter: blur(0);
   }
 }
-
 
 .animate-fade-up {
-  animation: fade-up 0.6s ease-out both;
-  animation-timeline: view();
-  animation-range: entry 0% cover 30%;
+  animation: fade-up 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .animate-fade-up {
-    animation: none;
+/* Above-the-fold Hero stagger entrances (crisp, fast, never blurred) */
+@keyframes hero-enter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
   }
 }
 
-/* Slow ambient drift for the hero's glow orbs, gives the hero a living,
-   premium feel that the static glow blobs elsewhere on the page don't have. */
+.animate-hero-1 {
+  animation: hero-enter 0.36s cubic-bezier(0.22, 1, 0.36, 1) 0ms both;
+}
+
+.animate-hero-2 {
+  animation: hero-enter 0.4s cubic-bezier(0.22, 1, 0.36, 1) 50ms both;
+}
+
+.animate-hero-3 {
+  animation: hero-enter 0.42s cubic-bezier(0.22, 1, 0.36, 1) 90ms both;
+}
+
+.animate-hero-4 {
+  animation: hero-enter 0.44s cubic-bezier(0.22, 1, 0.36, 1) 130ms both;
+}
+
+/* IntersectionObserver scroll-reveal primitive */
+.reveal-item {
+  transition:
+    opacity 0.48s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.48s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.reveal-hidden {
+  opacity: 0;
+  transform: translate3d(0, 14px, 0);
+}
+
+.reveal-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Infinite smooth horizontal marquee (PawCare testimonials + Hulio footer ticker) */
+@keyframes marquee-scroll {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 34s linear infinite;
+  will-change: transform;
+}
+
+.animate-marquee-slow {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 46s linear infinite;
+  will-change: transform;
+}
+
+.marquee-wrapper:hover .animate-marquee,
+.marquee-wrapper:hover .animate-marquee-slow,
+.marquee-wrapper:focus-within .animate-marquee,
+.marquee-wrapper:focus-within .animate-marquee-slow {
+  animation-play-state: paused;
+}
+
+/* Subtle organic sway for PawCare hero doodle flourishes */
 @keyframes float-slow {
   0%,
   100% {
-    transform: translate(0, 0) scale(1);
+    transform: translate3d(0, 0, 0) scale(1);
   }
   50% {
-    transform: translate(2%, -4%) scale(1.05);
+    transform: translate3d(2%, -4%, 0) scale(1.04);
   }
 }
 
 .animate-float-slow {
-  animation: float-slow 10s ease-in-out infinite;
+  animation: float-slow 9s ease-in-out infinite;
 }
 
 .animate-float-slow-delayed {
-  animation: float-slow 12s ease-in-out infinite;
-  animation-delay: -4s;
+  animation: float-slow 11s ease-in-out infinite;
+  animation-delay: -3.5s;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .animate-float-slow,
-  .animate-float-slow-delayed {
-    animation: none;
-  }
-}
-
-/* Small flip-card avatar (e.g. the reviewing therapist's photo on the CTA
-   band and the "What Is an ESA Letter?" letter card), flips on hover/focus
-   to reveal a second face. */
+/* Flip-card avatar */
 .flip-card {
   perspective: 800px;
 }
@@ -87,4 +146,26 @@
   position: absolute;
   inset: 0;
   transform: rotateY(180deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up,
+  .animate-hero-1,
+  .animate-hero-2,
+  .animate-hero-3,
+  .animate-hero-4,
+  .animate-marquee,
+  .animate-marquee-slow,
+  .animate-float-slow,
+  .animate-float-slow-delayed {
+    animation: none !important;
+  }
+
+  .reveal-item,
+  .reveal-hidden {
+    opacity: 1 !important;
+    transform: none !important;
+    filter: none !important;
+    transition: none !important;
+  }
 }

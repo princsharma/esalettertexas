@@ -12,7 +12,7 @@ export function BlogPillarBanner({ category }: { category: BlogCategory }) {
       <div className="mt-4 flex flex-wrap items-center gap-3">
         <Link
           href={category.pillarHref}
-          className="inline-flex items-center gap-1.5 rounded-full bg-gradient-brand px-4 py-2 text-sm font-bold text-white shadow-sm transition-transform hover:-translate-y-0.5"
+          className="inline-flex items-center gap-1.5 rounded-[12px] bg-gradient-brand px-4 py-2 text-sm font-bold text-white shadow-sm transition-transform hover:-translate-y-0.5"
         >
           {category.pillarLabel}
           <svg className="h-4 w-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">

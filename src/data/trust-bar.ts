@@ -16,5 +16,5 @@ export const TRUST_ITEM_ICONS: Record<string, string> = {
   "Licensed TX therapists": "/icons/Licensed TX therapists_1.webp",
   "HIPAA compliant": "/icons/HIPAA compliant_1.webp",
   "Moneyback guarantee": "/icons/Moneyback guarantee_1.webp",
-  "24-48 hr turnaround": "/icons/Flat-Rate, All-Inclusive Pricing.webp",
+  "24-48 hr turnaround": "/icons/turnaround-24-48hr.webp",
 };

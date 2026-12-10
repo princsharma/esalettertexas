@@ -1,6 +1,19 @@
+/* —— Signature PawCare + Hulio Care Surface Utilities —— */
+.paw-shelf-card {
+  border: 1px solid var(--color-brand-600);
+  border-bottom-width: 4px;
+  box-shadow: var(--shadow-paw-shelf);
+}
 
-/* —— Buttons: 56px · 12px radius · 24px padding (spec 06) —— */
+.hulio-mint-card {
+  border: 1px solid var(--color-brand-200);
+  background-color: var(--color-neutral-0);
+}
+
+/* —— Buttons: PawCare Signature Hover Sweep & Spin Icon —— */
 .btn {
+  position: relative;
+  overflow: hidden;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -9,19 +22,55 @@
   padding-inline: var(--btn-padding-inline);
   border-radius: var(--radius-control);
   border: 1px solid transparent;
-  font-family: var(--font-sans);
+  font-family: var(--font-ui);
   font-size: var(--text-body-size);
-  font-weight: 700;
+  font-weight: 600;
   line-height: 1.2;
   text-decoration: none;
   white-space: nowrap;
   cursor: pointer;
   transition:
-    background-color 0.2s ease,
-    border-color 0.2s ease,
-    color 0.2s ease,
-    transform 0.15s ease,
-    box-shadow 0.2s ease;
+    background-color 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    color 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.2s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.25s ease;
+}
+
+.btn-has-icon {
+  padding-left: 20px;
+  padding-right: 7px;
+}
+
+.btn-paw-content {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  transition: color 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn-has-icon .btn-paw-content {
+  justify-content: space-between;
+}
+
+.btn-paw-icon-slot {
+  display: inline-flex;
+  width: 34px;
+  height: 34px;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  color: #1a1a1a;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn-pill {
+  border-radius: 9999px;
 }
 
 .btn-md {
@@ -30,96 +79,211 @@
   font-size: 0.875rem;
 }
 
+.btn-md.btn-has-icon {
+  padding-left: 16px;
+  padding-right: 6px;
+}
+
+.btn-md .btn-paw-icon-slot {
+  width: 30px;
+  height: 30px;
+  border-radius: 7px;
+}
+
 .btn:focus-visible {
   outline: var(--a11y-focus-width) solid var(--a11y-focus-color);
   outline-offset: var(--a11y-focus-offset);
 }
 
 .btn:active:not(:disabled):not(.btn-disabled) {
-  transform: translateY(1px);
+  transform: translateY(1px) scale(0.99);
 }
 
-/* Primary — brand orange fill */
+/* Primary — PawCare Dark (#1B2521) with expanding White Inner Sweep */
 .btn-primary {
-  background-color: var(--color-accent-500);
+  background-color: #1b2521;
+  border-color: #1a1a1a;
   color: var(--color-neutral-0);
-  box-shadow: 0 1px 2px rgb(20 24 22 / 0.08);
+  box-shadow: var(--shadow-paw-btn);
 }
 
-.btn-primary:hover:not(:disabled):not(.btn-disabled) {
-  background-color: color-mix(in srgb, var(--color-accent-500) var(--btn-hover-darken), black);
+.btn-paw-bg {
+  position: absolute;
+  z-index: 0;
+  pointer-events: none;
+  background-color: #ffffff;
+  border-radius: 8px;
+  transition:
+    top 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+    right 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+    bottom 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+    left 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.3s ease,
+    border-radius 0.42s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.btn-primary:active:not(:disabled):not(.btn-disabled) {
-  background-color: color-mix(in srgb, var(--color-accent-500) var(--btn-pressed-darken), black);
+.btn-paw-bg--icon {
+  top: calc(50% - 17px);
+  bottom: calc(50% - 17px);
+  right: 7px;
+  left: calc(100% - 41px);
+  border-radius: 8px;
+}
+
+.btn-md .btn-paw-bg--icon {
+  top: calc(50% - 15px);
+  bottom: calc(50% - 15px);
+  right: 6px;
+  left: calc(100% - 36px);
+  border-radius: 7px;
+}
+
+.btn-paw-bg--plain {
+  top: 50%;
+  bottom: 50%;
+  left: 50%;
+  right: 50%;
+  border-radius: 9999px;
+  opacity: 0;
+}
+
+.btn-primary:hover:not(:disabled):not(.btn-disabled),
+.btn-primary:focus-visible:not(:disabled):not(.btn-disabled) {
+  color: #1a1a1a;
+}
+
+.btn-primary:hover:not(:disabled):not(.btn-disabled) .btn-paw-bg--icon,
+.btn-primary:focus-visible:not(:disabled):not(.btn-disabled) .btn-paw-bg--icon,
+.btn-primary:hover:not(:disabled):not(.btn-disabled) .btn-paw-bg--plain,
+.btn-primary:focus-visible:not(:disabled):not(.btn-disabled) .btn-paw-bg--plain {
+  top: 4px;
+  right: 4px;
+  bottom: 4px;
+  left: 4px;
+  border-radius: 8px;
+  opacity: 1;
+}
+
+.btn-primary:hover:not(:disabled):not(.btn-disabled) .btn-paw-icon-slot {
+  transform: translateX(1px);
 }
 
 .btn-primary:focus-visible {
-  outline-color: var(--color-accent-600);
+  outline-color: var(--color-brand-600);
 }
 
-/* Secondary — forest green fill */
+/* Secondary — PawCare Deep Teal (#0E5C56) */
 .btn-secondary {
   background-color: var(--color-brand-600);
   color: var(--color-neutral-0);
-  box-shadow: 0 1px 2px rgb(20 24 22 / 0.08);
+  box-shadow: var(--shadow-paw-btn);
 }
 
 .btn-secondary:hover:not(:disabled):not(.btn-disabled) {
-  background-color: color-mix(in srgb, var(--color-brand-600) var(--btn-hover-darken), black);
+  background-color: var(--color-brand-700);
+  transform: translateY(-2px);
 }
 
 .btn-secondary:active:not(:disabled):not(.btn-disabled) {
-  background-color: color-mix(in srgb, var(--color-brand-600) var(--btn-pressed-darken), black);
+  background-color: var(--color-brand-800);
 }
 
 .btn-secondary:focus-visible {
   outline-color: var(--color-brand-600);
 }
 
-/* Outline — white fill, green stroke (Learn more) */
+/* Outline / Tertiary — PawCare White + Teal Border -> Sage Pill Flood + 360° Icon Spin */
 .btn-tertiary {
   background-color: var(--color-neutral-0);
   border-color: var(--color-brand-600);
-  color: var(--color-brand-800);
-  box-shadow: none;
+  color: var(--color-brand-600);
+  box-shadow: var(--shadow-paw-btn);
 }
 
-.btn-tertiary:hover:not(:disabled):not(.btn-disabled) {
-  background-color: var(--color-brand-50);
-  border-color: color-mix(in srgb, var(--color-brand-600) var(--btn-hover-darken), black);
+.btn-paw-pill {
+  position: absolute;
+  z-index: 0;
+  pointer-events: none;
+  bottom: -26px;
+  left: 25%;
+  right: 25%;
+  top: calc(100% + 4px);
+  border-radius: 9999px;
+  background-color: var(--color-brand-600);
+  transition:
+    top 0.34s cubic-bezier(0.22, 1, 0.36, 1),
+    right 0.34s cubic-bezier(0.22, 1, 0.36, 1),
+    bottom 0.34s cubic-bezier(0.22, 1, 0.36, 1),
+    left 0.34s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.34s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.btn-tertiary:active:not(:disabled):not(.btn-disabled) {
-  background-color: var(--color-brand-100);
+.btn-tertiary:hover:not(:disabled):not(.btn-disabled),
+.btn-tertiary:focus-visible:not(:disabled):not(.btn-disabled) {
+  border-color: #9fc2a8;
+  color: #ffffff;
+}
+
+.btn-tertiary:hover:not(:disabled):not(.btn-disabled) .btn-paw-pill,
+.btn-tertiary:focus-visible:not(:disabled):not(.btn-disabled) .btn-paw-pill {
+  top: -12px;
+  right: -12px;
+  bottom: -12px;
+  left: -12px;
+  background-color: #9fc2a8;
+}
+
+.btn-spin-icon {
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn:hover .btn-spin-icon,
+.btn:focus-visible .btn-spin-icon {
+  transform: rotate(360deg);
 }
 
 .btn-tertiary:focus-visible {
   outline-color: var(--color-brand-600);
 }
 
-/* Ghost — on dark heroes */
+/* Light — Hulio Care white pill for dark forest surfaces */
+.btn-light {
+  background-color: var(--color-neutral-0);
+  border-color: var(--color-neutral-0);
+  color: var(--color-brand-950);
+  box-shadow: var(--shadow-card);
+}
+
+.btn-light:hover:not(:disabled):not(.btn-disabled) {
+  background-color: var(--color-brand-50);
+  border-color: var(--color-brand-50);
+  transform: translateY(-2px);
+}
+
+/* Ghost — Hulio Care white outlined pill on dark forest/photo surfaces */
 .btn-ghost {
-  background-color: transparent;
-  border-color: rgb(255 255 255 / 0.25);
+  background-color: rgb(255 255 255 / 0.08);
+  border-color: rgb(255 255 255 / 0.55);
   color: var(--color-neutral-0);
+  backdrop-filter: blur(8px);
 }
 
 .btn-ghost:hover:not(:disabled):not(.btn-disabled) {
-  background-color: rgb(255 255 255 / 0.1);
-  border-color: rgb(255 255 255 / 0.4);
+  background-color: rgb(255 255 255 / 0.2);
+  border-color: rgb(255 255 255 / 0.85);
+  transform: translateY(-2px);
 }
 
 .btn-ghost:focus-visible {
   outline-color: var(--a11y-focus-color-on-dark);
 }
 
-/* Disabled — pale wash, muted label */
+/* Disabled */
 .btn:disabled,
 .btn-disabled {
-  background-color: var(--color-accent-50);
+  background-color: var(--color-neutral-100);
   border-color: transparent;
-  color: var(--color-accent-300);
+  color: var(--color-neutral-400);
   cursor: not-allowed;
   box-shadow: none;
   transform: none;
@@ -152,9 +316,9 @@
 .field-label {
   display: block;
   margin-bottom: var(--space-8);
-  font-family: var(--font-sans);
+  font-family: var(--font-ui);
   font-size: var(--text-label-size);
-  font-weight: 700;
+  font-weight: 600;
   line-height: var(--text-label-line);
   color: var(--color-neutral-900);
 }
@@ -171,7 +335,7 @@
   min-height: var(--control-height-field);
   padding-inline: var(--space-16);
   border-radius: var(--radius-control);
-  border: 1px solid var(--color-neutral-200);
+  border: 1px solid var(--color-brand-200);
   background-color: var(--color-neutral-0);
   color: var(--color-neutral-900);
   font-family: var(--font-sans);
@@ -200,12 +364,12 @@
 
 .field-input:hover:not(:disabled):not(:focus-visible),
 .field-textarea:hover:not(:disabled):not(:focus-visible) {
-  border-color: var(--color-neutral-300);
+  border-color: var(--color-brand-600);
 }
 
 .field-input:focus-visible,
 .field-textarea:focus-visible {
-  outline: 3px solid var(--color-brand-600);
+  outline: 3px solid color-mix(in srgb, var(--color-brand-600) 25%, transparent);
   outline-offset: 0;
   border-color: var(--color-brand-600);
   background-color: var(--color-neutral-0);
@@ -232,7 +396,6 @@
   color: var(--color-neutral-400);
 }
 
-/* Error copy in rounded panel (spec form controls) */
 .field-error {
   margin-top: var(--space-8);
   padding: var(--space-12) var(--space-16);
@@ -246,7 +409,7 @@
   color: var(--color-danger-600);
 }
 
-/* —— Trust badges: 34–38px · 18px icon · 8px gap —— */
+/* —— Trust badges: PawCare clean white + teal outline —— */
 .trust-badge {
   display: inline-flex;
   align-items: center;
@@ -256,9 +419,9 @@
   padding-block: 7px;
   padding-inline: var(--space-16);
   border-radius: 9999px;
-  font-family: var(--font-sans);
+  font-family: var(--font-ui);
   font-size: var(--text-label-size);
-  font-weight: 700;
+  font-weight: 600;
   line-height: 1.2;
   white-space: nowrap;
 }
@@ -276,51 +439,53 @@
 
 .trust-badge-licensed {
   background-color: var(--color-brand-50);
+  border: 1px solid var(--color-brand-200);
   color: var(--color-brand-800);
 }
 
 .trust-badge-private {
-  background-color: var(--color-neutral-100);
-  color: var(--color-neutral-900);
+  background-color: var(--color-neutral-0);
+  border: 1px solid var(--color-brand-600);
+  color: var(--color-brand-600);
 }
 
 .trust-badge-texas {
   background-color: var(--color-accent-50);
+  border: 1px solid var(--color-accent-200);
   color: var(--color-neutral-900);
 }
 
-/* Content card typography only (layout/structure unchanged in sections) */
+/* Content card typography */
 .content-card-eyebrow {
-  font-family: var(--font-sans);
+  font-family: var(--font-ui);
   font-size: 0.75rem;
   font-weight: 600;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.12em;
   line-height: 1.2;
   text-transform: uppercase;
-  color: var(--color-neutral-400);
+  color: var(--color-brand-600);
 }
 
-/* Card titles — H3 token */
 h3.content-card-title {
-  font-family: var(--font-display);
+  font-family: var(--font-ui);
   font-size: var(--text-h3-size);
   font-weight: var(--text-h3-weight);
   line-height: var(--text-h3-line);
   letter-spacing: -0.015em;
-  color: var(--color-brand-800);
+  color: var(--color-brand-900);
 }
 
 h4.content-card-title {
-  font-family: var(--font-sans);
+  font-family: var(--font-ui);
   font-size: var(--text-h4-size);
   font-weight: var(--text-h4-weight);
   line-height: var(--text-h4-line);
   letter-spacing: -0.01em;
-  color: var(--color-brand-800);
+  color: var(--color-brand-900);
 }
 
 h3.content-card-title-light {
-  font-family: var(--font-display);
+  font-family: var(--font-ui);
   font-size: var(--text-h3-size);
   font-weight: var(--text-h3-weight);
   line-height: var(--text-h3-line);
@@ -353,11 +518,11 @@ h3.content-card-title-light {
 }
 
 .content-card-link {
-  font-family: var(--font-sans);
+  font-family: var(--font-ui);
   font-size: 0.875rem;
-  font-weight: 700;
+  font-weight: 600;
   line-height: 1.4;
-  color: var(--color-brand-800);
+  color: var(--color-brand-600);
   transition: color 0.2s ease;
 }
 
@@ -368,10 +533,10 @@ h3.content-card-title-light {
 }
 
 .content-card-link:hover {
-  color: var(--color-brand-600);
+  color: var(--color-brand-800);
 }
 
-/* Inline CTA band (compact card between article sections) */
+/* Inline CTA band */
 .cta-band-inline-title {
   font-family: var(--font-display);
   font-size: var(--text-h2-size);
@@ -387,29 +552,30 @@ h3.content-card-title-light {
   font-weight: var(--text-body-lg-weight);
 }
 
-/* —— Conversion components (06): pricing, FAQ, sample letter —— */
+/* —— Conversion components: pricing, FAQ, sample letter —— */
 .conversion-card {
-  border-radius: var(--radius-card);
-  border: 1px solid var(--color-neutral-200);
+  border-radius: 1.125rem;
+  border: 1px solid var(--color-brand-600);
+  border-bottom-width: 4px;
   background-color: var(--color-neutral-0);
 }
 
 .conversion-pricing-title {
-  font-family: var(--font-display);
+  font-family: var(--font-ui);
   font-size: var(--text-h3-size);
   font-weight: var(--text-h3-weight);
   line-height: var(--text-h3-line);
   letter-spacing: -0.015em;
-  color: var(--color-brand-800);
+  color: var(--color-brand-900);
 }
 
 .conversion-price {
   font-family: var(--font-display);
-  font-size: clamp(2.5rem, 5vw, 3.25rem);
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
   font-weight: 700;
   line-height: 1;
   letter-spacing: -0.03em;
-  color: var(--color-brand-800);
+  color: var(--color-brand-600);
 }
 
 .conversion-checklist {
@@ -425,7 +591,7 @@ h3.content-card-title-light {
   font-size: 0.9375rem;
   line-height: 1.5;
   font-weight: 500;
-  color: var(--color-brand-800);
+  color: var(--color-neutral-800);
 }
 
 .conversion-check-icon {
@@ -441,18 +607,24 @@ h3.content-card-title-light {
   color: var(--color-neutral-400);
 }
 
+/* Hulio Care green-bordered FAQ item + PawCare crisp white row */
 .conversion-faq-item {
   overflow: hidden;
-  border-radius: var(--radius-card);
-  border: 1px solid var(--color-neutral-200);
+  border-radius: 0.875rem;
+  border: 1px solid var(--color-brand-200);
   background-color: var(--color-neutral-0);
   transition:
-    border-color 0.2s ease,
-    box-shadow 0.2s ease;
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    transform 0.2s ease;
+}
+
+.conversion-faq-item:hover {
+  border-color: var(--color-brand-400);
 }
 
 .conversion-faq-item[data-open="true"] {
-  border-color: var(--color-neutral-300);
+  border-color: var(--color-brand-600);
   box-shadow: var(--shadow-card);
 }
 
@@ -475,16 +647,15 @@ h3.content-card-title-light {
   outline-offset: -3px;
 }
 
-/* FAQ question — body large (20px DM Sans), emphasis via weight/color only */
 .conversion-faq-question {
   flex: 1;
   min-width: 0;
   text-align: left;
-  font-family: var(--font-sans);
-  font-size: var(--text-body-lg-size);
-  line-height: var(--text-body-lg-line);
-  font-weight: var(--text-label-weight);
-  color: var(--color-brand-800);
+  font-family: var(--font-ui);
+  font-size: 1.0625rem;
+  line-height: 1.45;
+  font-weight: 600;
+  color: var(--color-neutral-950);
 }
 
 .conversion-faq-toggle {
@@ -492,17 +663,23 @@ h3.content-card-title-light {
   flex: none;
   align-items: center;
   justify-content: center;
-  width: 1.25rem;
-  height: 1.25rem;
-  font-size: 1.25rem;
-  font-weight: 400;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 9999px;
+  font-size: 1.35rem;
+  font-weight: 500;
   line-height: 1;
-  color: var(--color-brand-800);
+  color: var(--color-brand-400);
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), color 0.2s ease;
+}
+
+.conversion-faq-item[data-open="true"] .conversion-faq-toggle {
+  color: var(--color-brand-600);
 }
 
 .conversion-faq-answer-wrap {
-  border-top: 1px solid var(--color-neutral-200);
-  background-color: var(--color-neutral-100);
+  border-top: 1px solid var(--color-brand-100);
+  background-color: color-mix(in srgb, var(--color-brand-50) 55%, var(--color-neutral-0));
 }
 
 .conversion-faq-answer {
@@ -516,26 +693,27 @@ h3.content-card-title-light {
 
 .conversion-letter-shell {
   border-radius: var(--radius-card);
-  border: 1px solid var(--color-neutral-200);
+  border: 1px solid var(--color-brand-600);
+  border-bottom-width: 4px;
   background-color: var(--color-neutral-0);
   padding: var(--space-24);
 }
 
 .conversion-letter-preview {
   border-radius: 12px;
-  border: 1px solid var(--color-neutral-200);
-  background-color: var(--color-neutral-100);
+  border: 1px solid var(--color-brand-200);
+  background-color: var(--color-neutral-50);
   padding: var(--space-24);
 }
 
 .conversion-letter-kicker {
-  font-family: var(--font-sans);
+  font-family: var(--font-ui);
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.12em;
   line-height: 1.2;
   text-transform: uppercase;
-  color: var(--color-brand-800);
+  color: var(--color-brand-600);
 }
 
 .conversion-sample-badge {
@@ -543,11 +721,11 @@ h3.content-card-title-light {
   align-items: center;
   border-radius: 9999px;
   padding: 0.35rem 0.75rem;
-  font-family: var(--font-sans);
+  font-family: var(--font-ui);
   font-size: 0.6875rem;
   font-weight: 600;
   line-height: 1.2;
   color: var(--color-brand-800);
-  background-color: color-mix(in srgb, var(--color-accent-200) 55%, var(--color-neutral-0));
-  border: 1px solid color-mix(in srgb, var(--color-accent-300) 40%, transparent);
+  background-color: var(--color-accent-50);
+  border: 1px solid var(--color-accent-200);
 }

@@ -1,104 +1,143 @@
-import Link from "next/link"
-import { SectionHeading } from "../ui/SectionHeading"
-import { Container } from "../ui/Container"
-import Image from "next/image"
+"use client";
 
-export default function TexasRights (){
-    return (
-      <section id="rights" className="scroll-mt-20 relative overflow-hidden bg-gradient-hero section-py">
-        {/* Right-side background photo, faded into the gradient so the line-grid overlay below still reads on top */}
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-y-0 right-0 w-full lg:w-1/2 opacity-40 mix-blend-luminosity [mask-image:linear-gradient(to_right,transparent_0%,black_45%)]"
-        >
-          <Image
-            src="/images/your-rights-esa-bg.webp"
-            alt="Texas renter with an emotional support animal at home, decorative background"
-            fill
-            className="object-cover"
-          />
-        </div>
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute -top-24 -left-20 h-80 w-80 rounded-full bg-accent-400/25 blur-3xl"
-        />
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute -bottom-32 right-0 h-96 w-96 rounded-full bg-brand-300/20 blur-3xl"
-        />
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-0 opacity-[0.06] [background-image:linear-gradient(to_right,white_1px,transparent_1px),linear-gradient(to_bottom,white_1px,transparent_1px)] [background-size:44px_44px]"
-        />
-    
+import Image from "next/image";
+import Link from "next/link";
+import { useState } from "react";
+import { Container } from "@/components/ui/Container";
+import { Reveal } from "@/components/ui/MotionPrimitives";
+import { SectionHeading } from "@/components/ui/SectionHeading";
 
-        <Container className="relative max-w-5xl text-center">
+const RIGHTS_CARDS = [
+  {
+    href: "/rights/",
+    label: "Your Rights Overview",
+    eyebrow: "Texas Renter Protections",
+    description:
+      "A plain-language summary of what federal and Texas law protect for renters with emotional support animals.",
+    image: "/images/your-rights-esa-bg.webp",
+  },
+  {
+    href: "/rights/fair-housing-act/",
+    label: "Fair Housing Act",
+    eyebrow: "Federal Accommodation",
+    description:
+      "Federal protections requiring landlords and HOAs to make reasonable ESA accommodations without pet deposits or pet rent.",
+    image: "/images/fair house_act_2.webp",
+  },
+  {
+    href: "/rights/hb-4164-explained/",
+    label: "HB 4164 Explained",
+    eyebrow: "Texas State Law",
+    description:
+      "Texas's own statute defining legitimate clinical evaluations and protecting tenants and landlords against fraudulent certificates.",
+    image: "/images/residential_lease_keys.webp",
+  },
+];
+
+/**
+ * Hulio Care signature deep forest (#1F3D16) section featuring
+ * an interactive 3-card horizontal expanding accordion on desktop and responsive cards on mobile.
+ */
+export default function TexasRights() {
+  const [activeIndex, setActiveIndex] = useState(0);
+
+  return (
+    <section id="rights" className="scroll-mt-24 relative overflow-hidden bg-brand-800 section-py">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -top-24 right-0 h-80 w-80 rounded-full bg-brand-400/15 blur-3xl"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -bottom-24 left-0 h-80 w-80 rounded-full bg-brand-950/60 blur-3xl"
+      />
+
+      <Container className="relative">
+        <Reveal>
           <SectionHeading
-            eyebrow="Know your rights"
-            title="Your Rights in Texas"
-            subhead="Texas ESA owners are protected under the federal Fair Housing Act and the state's HB 4164, which limits what landlords can ask for and penalizes fraudulent ESA letters."
+            eyebrow="Know Your Rights"
+            title="Your ESA Housing Rights in Texas"
+            subhead="Texas ESA owners are protected under the federal Fair Housing Act and Texas HB 4164. Select a guide below to explore your protections."
             align="center"
             tone="light"
           />
-          <div className="mt-10 grid gap-7 sm:grid-cols-3">
-            {[
-              {
-                href: "/rights/",
-                label: "Your Rights Overview",
-                description: "A plain-language summary of what Texas law protects for ESA owners.",
-                tilt: "hover:-rotate-1",
-                icon: "/icons/your right overview.webp",
-              },
-              {
-                href: "/rights/fair-housing-act/",
-                label: "Fair Housing Act",
-                description: "The federal law requiring landlords to make reasonable ESA accommodations.",
-                tilt: "hover:rotate-1",
-                icon: "/icons/fair house act.webp",
-              },
-              {
-                href: "/rights/hb-4164-explained/",
-                label: "HB 4164 Explained",
-                description: "Texas's own law limiting what landlords can ask for and penalizing fake letters.",
-                tilt: "hover:-rotate-1",
-                icon: "/icons/hb 4146.webp",
-              },
-            ].map((item) => (
-              <Link
-                key={item.label}
-                href={item.href}
-                className={`group relative flex flex-col items-center gap-3 rounded-card border border-white/15 bg-white/10 p-7 text-center shadow-photo-dark backdrop-blur-md transition-all duration-300 hover:z-10 hover:scale-110 hover:border-white/30 hover:bg-white/15 hover:shadow-photo-dark-hover ${item.tilt}`}
-              >
-                <span className="flex h-14 w-14 items-center justify-center rounded-full  shadow-lg transition-transform duration-300 group-hover:scale-110">
-                  <Image
-                    src={item.icon}
-                    alt={`${item.label} icon`}
-                    width={232}
-                    height={232}
-                    className="object-contain"
+        </Reveal>
+
+        {/* Hulio Care horizontal expanding 3-card accordion on desktop */}
+        <Reveal delay={100}>
+          <div className="mt-10 flex flex-col gap-4 lg:mt-12 lg:h-[440px] lg:flex-row lg:gap-4">
+            {RIGHTS_CARDS.map((card, index) => {
+              const isActive = activeIndex === index;
+
+              return (
+                <div
+                  key={card.label}
+                  onMouseEnter={() => setActiveIndex(index)}
+                  className={`group relative overflow-hidden rounded-[20px] border border-white/15 bg-brand-950 transition-[flex-grow] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${
+                    isActive ? "lg:flex-[2.2]" : "lg:flex-[0.9]"
+                  }`}
+                >
+                  <button
+                    type="button"
+                    onClick={() => setActiveIndex(index)}
+                    aria-expanded={isActive}
+                    className="absolute inset-0 z-10 hidden cursor-pointer lg:block"
+                    aria-label={`Expand ${card.label}`}
                   />
-                </span>
-                <h3 className="content-card-title-light">{item.label}</h3>
-                <p className="text-sm leading-relaxed text-brand-100">{item.description}</p>
-                <span className="mt-1 inline-flex items-center gap-1.5 text-xs font-semibold text-neutral-200">
-                  Learn more
-                  <svg
-                    className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-1"
-                    viewBox="0 0 20 20"
-                    fill="currentColor"
-                    aria-hidden="true"
-                  >
-                    <path
-                      fillRule="evenodd"
-                      d="M10.293 3.293a1 1 0 011.414 0l5 5a1 1 0 010 1.414l-5 5a1 1 0 01-1.414-1.414L13.586 10H4a1 1 0 110-2h9.586l-3.293-3.293a1 1 0 010-1.414z"
-                      clipRule="evenodd"
+
+                  <div className="relative h-64 w-full lg:h-full">
+                    <Image
+                      src={card.image}
+                      alt={card.label}
+                      fill
+                      sizes="(max-width: 1024px) 100vw, 45vw"
+                      className={`object-cover transition-transform duration-700 ease-out ${
+                        isActive ? "scale-100" : "scale-105 group-hover:scale-100"
+                      }`}
                     />
-                  </svg>
-                </span>
-              </Link>
-            ))}
+                    <div
+                      className={`absolute inset-0 transition-opacity duration-500 ${
+                        isActive
+                          ? "bg-gradient-to-t from-brand-950/90 via-brand-950/40 to-brand-950/10"
+                          : "bg-gradient-to-t from-brand-950/90 via-brand-950/55 to-brand-950/30"
+                      }`}
+                    />
+                  </div>
+
+                  {/* Card content overlay */}
+                  <div className="absolute inset-x-0 bottom-0 z-20 p-6 sm:p-7">
+                    <span className="inline-flex items-center rounded-full border border-white/25 bg-white/10 px-3 py-1 font-ui text-[11px] font-semibold text-brand-100 backdrop-blur-md">
+                      {card.eyebrow}
+                    </span>
+                    <h3 className="mt-2.5 font-ui text-xl font-bold text-white sm:text-2xl">
+                      {card.label}
+                    </h3>
+
+                    <div
+                      className={`transition-all duration-300 ${
+                        isActive
+                          ? "mt-2 max-h-48 opacity-100"
+                          : "mt-2 max-h-48 opacity-100 lg:mt-0 lg:max-h-0 lg:overflow-hidden lg:opacity-0"
+                      }`}
+                    >
+                      <p className="max-w-md text-sm leading-relaxed text-brand-100">
+                        {card.description}
+                      </p>
+                      <Link
+                        href={card.href}
+                        className="relative z-30 mt-4 inline-flex items-center gap-2 rounded-[12px] bg-white px-4 py-2 font-ui text-xs font-semibold text-brand-950 shadow-sm transition-transform duration-200 hover:-translate-y-0.5 hover:bg-brand-50 sm:text-sm"
+                      >
+                        <span>Learn More</span>
+                        <span aria-hidden="true">→</span>
+                      </Link>
+                    </div>
+                  </div>
+                </div>
+              );
+            })}
           </div>
-        </Container>
-      </section>
-    )
+        </Reveal>
+      </Container>
+    </section>
+  );
 }
