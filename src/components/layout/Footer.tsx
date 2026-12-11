@@ -17,10 +17,10 @@ const CORE_LINKS: FooterLink[] = [
 ];
 
 const RIGHTS_LINKS: FooterLink[] = [
-  { label: "Housing Rights Overview", href: "/rights/" },
   { label: "Fair Housing Act", href: "/rights/fair-housing-act/" },
   { label: "HB 4164", href: "/rights/hb-4164-explained/" },
   { label: "ESA vs Service Animal", href: "/rights/esa-vs-service-animal/" },
+  { label: "No-Pet Apartments", href: "/rights/no-pet-apartments/" },
   { label: "Landlord Denials", href: "/rights/landlord-denials/" },
 ];
 
@@ -29,7 +29,8 @@ const CONDITION_LINKS: FooterLink[] = [
   { label: "Depression", href: "/conditions/depression/" },
   { label: "PTSD", href: "/conditions/ptsd/" },
   { label: "ADHD", href: "/conditions/adhd/" },
-  { label: "All Conditions", href: "/conditions/" },
+  { label: "Autism", href: "/conditions/autism-spectrum/" },
+  { label: "See all conditions", href: "/conditions/" },
 ];
 
 const COMPANY_LINKS: FooterLink[] = [

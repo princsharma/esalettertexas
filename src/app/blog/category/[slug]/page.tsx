@@ -4,7 +4,6 @@ import { BlogPillarBanner } from "@/components/blog/BlogPillarBanner";
 import { BlogPostCard } from "@/components/blog/BlogPostCard";
 import { Breadcrumbs, CtaBand } from "@/components/sections";
 import { Container } from "@/components/ui/Container";
-import { SectionHeading } from "@/components/ui/SectionHeading";
 import { BLOG_CATEGORIES } from "@/data/blog/categories";
 import {
   categoryArchiveHref,
@@ -53,7 +52,10 @@ export default async function BlogCategoryPage({ params, searchParams }: PagePro
 
       <section className="section-py bg-white">
         <Container className="max-w-3xl">
-          <SectionHeading title={category.name} subhead={category.intro} align="center" />
+          <header>
+            <h1 className="text-h1 text-center text-neutral-900 [text-wrap:balance]">{category.name}</h1>
+            <p className="mt-4 text-base leading-relaxed text-neutral-600 sm:text-lg">{category.intro}</p>
+          </header>
           <div className="mt-8">
             <BlogPillarBanner category={category} />
           </div>
