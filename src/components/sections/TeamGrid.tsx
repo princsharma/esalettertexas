@@ -43,7 +43,7 @@ function SpotlightDoctorCard({
       aria-label={!isCenter ? `Focus profile for ${member.name}` : undefined}
       className={`group relative overflow-hidden rounded-[20px] bg-white transition-all duration-500 ease-out ${tiltClass} ${
         isCenter
-          ? "w-full max-w-[350px] border border-brand-600/35 shadow-[0_24px_54px_rgba(3,52,48,0.14)]"
+          ? "w-full max-w-[350px] border border-brand-600/35 shadow-[0_24px_54px_rgba(20,19,25,0.14)]"
           : "hidden md:block w-[275px] lg:w-[305px] shrink-0 cursor-pointer border border-brand-200/70 shadow-card"
       }`}
     >
@@ -73,7 +73,7 @@ function SpotlightDoctorCard({
 
         {/* Floating PawCare white clinician footer pill */}
         <div
-          className={`absolute inset-x-3 bottom-3 flex items-center gap-3 rounded-[14px] border border-brand-100/80 bg-white/95 p-2.5 shadow-[0_10px_28px_rgba(3,52,48,0.14)] backdrop-blur-sm transition-all duration-300 ${
+          className={`absolute inset-x-3 bottom-3 flex items-center gap-3 rounded-[14px] border border-brand-100/80 bg-white/95 p-2.5 shadow-[0_10px_28px_rgba(20,19,25,0.14)] backdrop-blur-sm transition-all duration-300 ${
             !isCenter ? "opacity-65" : "opacity-100"
           }`}
         >

@@ -186,7 +186,7 @@ export function Hero({
                   />
                 </svg>
 
-                <div className="group relative overflow-hidden rounded-[24px] border border-brand-200 bg-white p-2 shadow-[0_22px_50px_rgba(3,52,48,0.12)]">
+                <div className="group relative overflow-hidden rounded-[24px] border border-brand-200 bg-white p-2 shadow-[0_22px_50px_rgba(20,19,25,0.12)]">
                   <div className="relative aspect-[16/11] overflow-hidden rounded-[18px] bg-brand-50 lg:aspect-[4/3.3]">
                     <Image
                       src={heroPhoto}

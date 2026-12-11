@@ -22,7 +22,7 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     pillarHref: "/rights/",
     pillarLabel: "Texas ESA Laws & Housing Rights",
     intro:
-      "Fair housing rules, landlord requests, and Texas-specific statutes shape how emotional support animal letters work in rental housing. These articles explain what landlords may ask for, how HB 4164 fits in, and how to document a disability-related need without oversharing clinical details. Whether you are submitting your first accommodation letter or responding to a denial, start with the rights pillar for the full legal context, then dive into the guides below.",
+      "Fair housing rules, landlord requests, and Texas statutes shape how emotional support animal letters work in rental housing. These articles explain what a property manager may ask for, how House Bill 4164 sits next to the federal Fair Housing Act, and how to document a disability-related need without handing over a full medical chart. You will also find plain-language walkthroughs of no-pet policies, fees, denials, and the difference between an ESA and a task-trained service animal. Nothing here is legal advice. If a dispute is already underway, pair these guides with the rights overview and, when you need advice on your lease, a fair housing agency or housing attorney. Start with the Texas ESA laws pillar for the full map, then use the posts below for the detail you can take into a leasing office.",
   },
   {
     slug: "qualifying-conditions",
@@ -30,7 +30,7 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     pillarHref: "/conditions/",
     pillarLabel: "Who Qualifies for an ESA in Texas",
     intro:
-      "Eligibility for an ESA letter depends on a licensed clinician’s evaluation - not a fixed diagnosis list. These posts walk through how common mental health conditions are assessed in Texas, what therapists look for during interviews, and how housing law interacts with valid documentation. Use the who-qualifies pillar for evaluation criteria and condition-specific cluster guides, then explore recent articles for practical answers.",
+      "Eligibility for an ESA letter depends on a licensed clinician’s evaluation, not a fixed diagnosis list or an online quiz. These posts walk through how common mental health conditions are assessed in Texas, what therapists listen for during an interview, and how housing law interacts with documentation that actually comes from that visit. A diagnosis alone does not guarantee a letter, and the absence of a familiar label does not automatically end the conversation. Use the who-qualifies pillar for evaluation criteria and the condition guides, then read the articles here for practical questions people ask before they book an assessment. This archive is educational. It is not a promise that you will qualify.",
   },
   {
     slug: "texas-cities",
@@ -38,7 +38,7 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     pillarHref: "/locations/",
     pillarLabel: "ESA Letters by Texas City",
     intro:
-      "Major Texas metros each have different rental markets, student housing, and local resources - but fair housing protections apply statewide when you have legitimate documentation. City guides cover what to expect when you rent in Houston, Austin, Dallas, and beyond, including how to present your letter and where to get help if a landlord pushes back. Visit the locations pillar for every city page, then read local tips here.",
+      "Houston, Dallas, Austin, San Antonio, and Fort Worth do not share one rental market. Lease timing, student housing, HOA communities, and how property managers review paperwork all differ by city. Fair housing protections still apply statewide when you have legitimate documentation from a licensed provider. These articles cover what renters actually run into locally: competitive leasing seasons, campus-adjacent buildings, and how to present a letter without treating a city ordinance as a substitute for federal housing rules. Visit the locations pillar for every city page and its local detail, then use the posts here for renter-level tips. City differences never replace an individualized clinical evaluation.",
   },
   {
     slug: "esa-lifestyle-care",
@@ -49,7 +49,7 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
       { label: "Texas ESA Laws & Housing Rights", href: "/rights/" },
     ],
     intro:
-      "Daily life with an emotional support animal touches wellness, routines, travel planning, and honest conversations with landlords or roommates. Lifestyle and care articles focus on practical support - not shortcuts around clinical or legal requirements. For medical eligibility, see the who-qualifies pillar; for housing disputes or letter validity, see your rights resources as supporting context.",
+      "Daily life with an emotional support animal touches routines, shared housing, travel planning, and honest conversations with landlords or roommates. These articles stay practical: how to build a calm home rhythm, what to say when someone asks about your animal, and how care for the animal fits next to therapy rather than replacing it. Lifestyle writing is not a shortcut around clinical or legal requirements. An ESA is not a service animal, and a routine does not create housing rights by itself. For eligibility, start with the who-qualifies pillar. For disputes, fees, or whether a letter is valid, use the housing rights guides as supporting context. Read these posts as day-to-day support, then follow the pillar links when the question turns clinical or legal.",
   },
   {
     slug: "landlord-tenant-guides",
@@ -57,7 +57,7 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     pillarHref: "/rights/",
     pillarLabel: "Texas ESA Laws & Housing Rights",
     intro:
-      "Landlords and tenants both need clear, lawful processes for reasonable accommodation requests. These guides translate FHA expectations and Texas practice into checklists: what to include in a letter, reasonable response timelines, and when a denial may or may not be lawful. The housing rights pillar is the authoritative starting point; use this category for scenario-based walkthroughs and documentation tips.",
+      "Landlords and tenants both need a clear process for reasonable accommodation requests. These guides turn Fair Housing Act expectations and Texas practice into checklists: what a letter should show, how to answer a request for more paperwork, and when a denial may or may not be lawful. They are written for the email you send on a Tuesday, not as a substitute for the full rights overview. The housing rights pillar is the starting point for statutes, exemptions, and complaint paths. Use this category when you already have a letter and need a scenario: a follow-up form, a pet-fee charge, or a manager who wants your entire chart. Document dates, keep copies, and get individualized legal help if the dispute escalates.",
   },
   {
     slug: "news-policy-updates",
@@ -65,7 +65,7 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     pillarHref: "/rights/",
     pillarLabel: "Texas ESA Laws & Housing Rights",
     intro:
-      "Legislative changes, HUD guidance, and Texas enforcement trends can affect how ESA letters are reviewed in housing. We summarize policy updates in plain language and link back to the rights pillar for full legal context. Articles here are informational - not legal advice - and pair best with a current letter from a licensed evaluating therapist.",
+      "Legislative changes, HUD guidance, and Texas enforcement trends change how leasing offices review emotional support animal letters. This category summarizes those shifts in plain language and points back to the rights pillar for the full legal context. Expect notes on documentation standards, fraud enforcement, and what a current letter from a licensed provider still needs to show. Articles here are informational. They are not legal advice, and they are not a forecast that any particular bill will pass. Pair a policy update with your own paperwork: license details on the letter, a real evaluation, and a renewal when the date gets stale. When a headline conflicts with your lease dispute, read the rights guide and talk with a qualified advisor before you rely on a news summary.",
   },
 ];
 
