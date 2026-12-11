@@ -165,14 +165,16 @@ export function buildBlogCategoryMetadata(category: BlogCategory): Metadata {
   });
 }
 
+/** Google Search Console HTML-tag verification. Env overrides the checked-in token. */
+const GOOGLE_SITE_VERIFICATION = "rSWkeB1HBTzV59Sb4SiVBwiLk0jgqZnc-7kQJiKEgZ8";
+
 /** Root layout defaults — individual routes override via `pageMetadata` or `buildPageMetadata`. */
 export function rootLayoutMetadata(): Metadata {
-  const googleVerification = process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION?.trim();
+  const googleVerification =
+    process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION?.trim() || GOOGLE_SITE_VERIFICATION;
   return {
     metadataBase: new URL(siteOrigin()),
     ...buildPageMetadata(STATIC_PAGE_SEO["/"]),
-    ...(googleVerification
-      ? { verification: { google: googleVerification } }
-      : {}),
+    verification: { google: googleVerification },
   };
 }

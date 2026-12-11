@@ -150,6 +150,22 @@ export const CONDITION_CLUSTERS: Record<ConditionClusterSlug, ConditionCluster> 
         question: "Will my therapist need my full psychiatric history?",
         answer: "They need enough information to make a clinical decision, but the ESA letter itself does not disclose your full records to landlords.",
       },
+      {
+        question: "Does generalized anxiety automatically qualify?",
+        answer: "No. The clinician looks at how anxiety limits sleep, work, or daily functioning, and whether an animal belongs in that plan.",
+      },
+      {
+        question: "Can my landlord demand the specific anxiety diagnosis?",
+        answer: "They may ask for reliable documentation of a disability-related need. A compliant letter does that without handing over your diagnosis list or session notes.",
+      },
+      {
+        question: "Will an ESA letter let my animal into stores when I am anxious?",
+        answer: "No. Public places follow service-animal rules. An anxiety ESA letter is for housing, not restaurants, shops, or flights.",
+      },
+      {
+        question: "How often should an anxiety letter be updated?",
+        answer: "Many Texas landlords expect a letter from about the last year, especially at renewal. Your clinician decides whether the need still stands.",
+      },
     ],
     ["depression", "panic-disorder", "social-anxiety"],
   ),
@@ -172,6 +188,22 @@ export const CONDITION_CLUSTERS: Record<ConditionClusterSlug, ConditionCluster> 
       {
         question: "Can an ESA replace antidepressants?",
         answer: "No. An ESA is an adjunct to your overall plan, not a substitute for medication or therapy.",
+      },
+      {
+        question: "Is a depression diagnosis enough for a letter?",
+        answer: "No. The therapist looks at functional impact, such as isolation, sleep, and whether you can manage daily tasks, plus whether an animal helps.",
+      },
+      {
+        question: "What if I have never been formally diagnosed?",
+        answer: "You can still be evaluated. The visit is where a clinician decides whether depression limits major life activities. Old paperwork is helpful, not mandatory.",
+      },
+      {
+        question: "Do I have to tell my landlord I have depression?",
+        answer: "No. The request and letter confirm a disability-related need. You do not owe the leasing office your diagnosis or treatment notes.",
+      },
+      {
+        question: "Can caring for an animal make depression worse?",
+        answer: "It can, if care becomes another burden you cannot meet. A careful evaluation asks about that before anyone writes a letter.",
       },
     ],
     ["anxiety", "ptsd", "adhd"],
@@ -196,6 +228,22 @@ export const CONDITION_CLUSTERS: Record<ConditionClusterSlug, ConditionCluster> 
         question: "Is PTSD treated differently from anxiety for ESAs?",
         answer: "The same individualized clinical and housing framework applies; diagnosis labels matter less than functional impact and provider judgment.",
       },
+      {
+        question: "Do I have to be a veteran to qualify?",
+        answer: "No. Civilian trauma can meet clinical criteria. Military service is not a requirement for a housing letter.",
+      },
+      {
+        question: "Do I have to describe the traumatic event to my landlord?",
+        answer: "No. The landlord gets the letter, not your trauma narrative, discharge papers, or disability rating.",
+      },
+      {
+        question: "Is a psychiatric service dog the same document?",
+        answer: "No. A service dog is task-trained and can have public-access rights. An ESA letter does not document task training.",
+      },
+      {
+        question: "Can a property deny me because PTSD is 'not obvious'?",
+        answer: "They can ask for reliable documentation when the need is not obvious. They cannot dismiss PTSD as unreal once a licensed clinician has documented the need.",
+      },
     ],
     ["anxiety", "depression", "panic-disorder"],
   ),
@@ -218,6 +266,22 @@ export const CONDITION_CLUSTERS: Record<ConditionClusterSlug, ConditionCluster> 
       {
         question: "Can an ESA come everywhere with me for panic attacks?",
         answer: "ESAs do not have public access rights like service dogs; housing is the primary protected context under the FHA.",
+      },
+      {
+        question: "Does panic disorder qualify automatically?",
+        answer: "No. The clinician looks at how often attacks happen, how they limit daily life, and whether an animal at home is an appropriate support.",
+      },
+      {
+        question: "Will the letter list my panic triggers?",
+        answer: "It should not. Housing providers need confirmation of disability-related need, not a map of your triggers.",
+      },
+      {
+        question: "Can I use the letter on a plane during a panic episode?",
+        answer: "Airlines are not required to accept ESA letters as service-animal documentation. Ask the airline about its current pet and service-animal rules.",
+      },
+      {
+        question: "What if I already have a therapist treating the panic?",
+        answer: "Say so. Coordination with existing care is useful. It does not force that therapist to be the one who writes the housing letter.",
       },
     ],
     ["anxiety", "social-anxiety", "ptsd"],
@@ -242,6 +306,22 @@ export const CONDITION_CLUSTERS: Record<ConditionClusterSlug, ConditionCluster> 
         question: "Will an ESA cure social anxiety?",
         answer: "No. It is one support tool the therapist may recommend alongside therapy or other treatment.",
       },
+      {
+        question: "Does social anxiety count if I can still go to work?",
+        answer: "It can. Clinicians look at substantial limits, which can include isolation at home even when you still work. They can also find that you do not qualify.",
+      },
+      {
+        question: "Will the animal have to attend social events with me?",
+        answer: "No. An ESA recommendation is about support at home. It does not create a right to bring the animal into public gatherings.",
+      },
+      {
+        question: "Can roommates demand to know my diagnosis?",
+        answer: "A roommate is not your housing provider. You can say the animal is an assistance animal with paperwork on file and stop there.",
+      },
+      {
+        question: "Should I request the accommodation before I move in?",
+        answer: "Yes, when you can. Send the letter with a short written request so the animal is part of the application, not a surprise after you sign.",
+      },
     ],
     ["anxiety", "panic-disorder", "depression"],
   ),
@@ -265,6 +345,22 @@ export const CONDITION_CLUSTERS: Record<ConditionClusterSlug, ConditionCluster> 
         question: "Is ADHD widely accepted for ESAs?",
         answer: "It is evaluated case by case based on functional impact and clinical judgment, not automatic approval.",
       },
+      {
+        question: "Does a school 504 plan count as an ESA letter?",
+        answer: "No. Academic accommodations and housing letters are different documents. A landlord needs a current letter from a licensed clinician.",
+      },
+      {
+        question: "Can my landlord demand a neuropsych report?",
+        answer: "A compliant letter should be enough to show disability-related need. You should not have to upload a full testing report to start the request.",
+      },
+      {
+        question: "What if I cannot keep a care routine?",
+        answer: "Tell the clinician. An animal you cannot feed or walk on a hard week may not be appropriate support, and the evaluation should include that.",
+      },
+      {
+        question: "Does ADHD qualify a child in a family rental?",
+        answer: "Only if a licensed professional evaluates that child's disability-related need. A letter about a parent does not document the child.",
+      },
     ],
     ["anxiety", "depression", "ptsd"],
   ),
@@ -287,6 +383,22 @@ export const CONDITION_CLUSTERS: Record<ConditionClusterSlug, ConditionCluster> 
       {
         question: "Will mania concerns disqualify me?",
         answer: "Safety matters; your clinician assesses whether an ESA is appropriate for your current stability and housing setup.",
+      },
+      {
+        question: "Does bipolar disorder qualify automatically between episodes?",
+        answer: "No. The clinician looks at disability-related limits and whether an animal is safe and useful in your current plan, including during mood shifts.",
+      },
+      {
+        question: "Should the letter describe my mood episodes?",
+        answer: "No. Landlords do not need episode details, medications, or hospital dates. The letter confirms need without your chart.",
+      },
+      {
+        question: "Can I be evaluated if I already have a psychiatrist?",
+        answer: "Yes. Mention that care. The housing evaluation can still be done by a licensed clinician who is allowed to say an animal is not appropriate.",
+      },
+      {
+        question: "What if pet care feels impossible during a low period?",
+        answer: "Say that before a letter is written. A backup plan for feeding and walks is part of deciding whether an animal belongs in the home.",
       },
     ],
     ["depression", "anxiety", "ptsd"],
@@ -319,6 +431,22 @@ export const CONDITION_CLUSTERS: Record<ConditionClusterSlug, ConditionCluster> 
         question: "Can landlords ask about my compulsions?",
         answer: "They cannot demand detailed symptom lists beyond a compliant provider letter confirming need.",
       },
+      {
+        question: "Does OCD qualify if rituals are mostly at home?",
+        answer: "It can. Home is where an ESA is meant to help. The clinician still has to find a disability-related need and decide the animal helps rather than feeds the rituals.",
+      },
+      {
+        question: "Will an ESA interfere with exposure therapy?",
+        answer: "It might. Tell the evaluating clinician about ERP or other treatment so the animal is not recommended against your care plan.",
+      },
+      {
+        question: "Can a landlord require me to use their form?",
+        answer: "If your letter already shows a licensed evaluation and a disability-related need, you can ask what fact they believe is missing instead of retyping your history.",
+      },
+      {
+        question: "Is a registry card proof of OCD-related need?",
+        answer: "No. Registries do not document a clinical evaluation, and Texas landlords are not required to accept them in place of a licensed letter.",
+      },
     ],
     ["anxiety", "depression", "panic-disorder"],
     SHARED_QUALIFY,
@@ -347,6 +475,22 @@ export const CONDITION_CLUSTERS: Record<ConditionClusterSlug, ConditionCluster> 
         question: "Is autism automatically approved?",
         answer: "No - functional impact and clinical judgment determine eligibility.",
       },
+      {
+        question: "Can I share notes instead of a long spoken interview?",
+        answer: "Ask. A useful evaluation allows a communication method you can actually use. You should not have to perform a stereotype to be assessed.",
+      },
+      {
+        question: "Does the letter cover classrooms and dining halls?",
+        answer: "No. Campus housing can be a fair housing request. Classrooms and most campus programs are a service-animal question if you need the animal there.",
+      },
+      {
+        question: "Can a parent request this for a child?",
+        answer: "The letter must document the child's disability-related need, from a licensed professional who evaluated that need. A letter about the parent is not enough.",
+      },
+      {
+        question: "Do I have to explain autism to the leasing agent?",
+        answer: "No. Submit the written request and the letter. You can ask that disability details stay in the accommodation file.",
+      },
     ],
     ["adhd", "anxiety", "social-anxiety"],
     SHARED_QUALIFY,
@@ -374,6 +518,22 @@ export const CONDITION_CLUSTERS: Record<ConditionClusterSlug, ConditionCluster> 
       {
         question: "Will my therapist consult my treatment team?",
         answer: "They may consider medical stability; be transparent about inpatient or intensive outpatient care.",
+      },
+      {
+        question: "Can I get a letter during active medical instability?",
+        answer: "Often no. If eating-disorder care is acute, a clinician may wait until your treatment team agrees an animal is safe.",
+      },
+      {
+        question: "Will the landlord see my weight or treatment level?",
+        answer: "They should not. The housing letter confirms disability-related need. Medical details stay with your clinicians.",
+      },
+      {
+        question: "Does any eating disorder label qualify?",
+        answer: "No. Eligibility depends on functional limits, clinical stability, and whether an animal supports care rather than complicating it.",
+      },
+      {
+        question: "What if pet care feels like too much during recovery?",
+        answer: "Say that in the evaluation. A letter should not add a responsibility your team believes you cannot carry right now.",
       },
     ],
     ["depression", "anxiety", "ptsd"],

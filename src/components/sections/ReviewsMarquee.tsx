@@ -162,7 +162,7 @@ export function ReviewsMarquee() {
               <FiveStars />
               <span>4.9 / 5 Average Rating</span>
               <span className="text-neutral-300" aria-hidden="true">|</span>
-              <span className="text-brand-600">10,000+ Texas ESA Letters Delivered</span>
+              <span className="text-brand-600">7,564+ ESA Evaluations Conducted</span>
             </div>
           </div>
         </Reveal>

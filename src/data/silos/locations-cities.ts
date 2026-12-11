@@ -114,6 +114,22 @@ export const LOCATION_CITIES: Record<LocationCitySlug, CityCmsRecord> = {
         question: "Does Harris County charge pet fees for ESAs?",
         answer: "Assistance animals are not pets under the FHA; pet rent and deposits should be waived with approved accommodation.",
       },
+      {
+        question: "Does Houston issue an ESA permit?",
+        answer: "No. There is no city license that replaces a clinician's letter. Rabies vaccination and leash rules still apply to dogs and cats.",
+      },
+      {
+        question: "Do I send the letter to the HOA and the landlord?",
+        answer: "Yes, when both can enforce a pet rule, which is common in master-planned communities around Katy, Sugar Land, Pearland, and The Woodlands.",
+      },
+      {
+        question: "What if a portal asks for my therapy notes?",
+        answer: "Do not upload them. Send the signed letter to the manager by email and ask what fact the letter is missing.",
+      },
+      {
+        question: "Will a Medical Center work schedule affect the request?",
+        answer: "Not legally. It does affect whether you can care for the animal. Tell your clinician about long shifts before you rely on the letter.",
+      },
     ],
     relatedRights: [
       { label: "ESAs in No-Pet Apartments", href: "/rights/no-pet-apartments/" },
@@ -189,6 +205,22 @@ export const LOCATION_CITIES: Record<LocationCitySlug, CityCmsRecord> = {
         question: "Are ESAs allowed in downtown Dallas high-rises?",
         answer: "Most professionally managed towers are FHA-covered; submit accommodation before move-in.",
       },
+      {
+        question: "Does Dallas have its own ESA registry?",
+        answer: "No. Dallas landlords verify a licensed clinician's letter under the Fair Housing Act and Texas HB 4164, not a city database.",
+      },
+      {
+        question: "Can a Uptown or downtown building keep a weight limit?",
+        answer: "A pet weight cap is one of the rules an accommodation asks them to waive. It is not a separate ban on assistance animals.",
+      },
+      {
+        question: "Should I email the regional office and the leasing agent?",
+        answer: "Yes. Large Dallas portfolios often review files off-site. Put the property name in the subject line and keep both copies.",
+      },
+      {
+        question: "Do breed rules in a Dallas pet addendum decide the request?",
+        answer: "No. Breed alone is not a direct-threat finding. Ask for a written decision about the animal you actually have.",
+      },
     ],
     relatedRights: [
       { label: "Breed and Size Restrictions", href: "/rights/breed-and-size-restrictions/" },
@@ -263,6 +295,22 @@ export const LOCATION_CITIES: Record<LocationCitySlug, CityCmsRecord> = {
         question: "Does UT Austin housing accept ESAs?",
         answer: "University housing processes reasonable accommodation requests; private West Campus leases follow FHA with your letter.",
       },
+      {
+        question: "Does a dorm approval cover a West Campus apartment?",
+        answer: "No. Send a new request and the current letter to the private landlord. Campus approval stays in the university file.",
+      },
+      {
+        question: "When should I renew before August move-in?",
+        answer: "If the letter is close to a year old, renew before you tour. Student leasing season fills clinician calendars and leasing inboxes at the same time.",
+      },
+      {
+        question: "Can I bring an ESA to class with a housing letter?",
+        answer: "No. Classrooms are a service-animal question. Tell the disability office if you need the animal outside your room.",
+      },
+      {
+        question: "What if the building says it is full?",
+        answer: "Ask whether the denial is about availability or about the animal, in writing. A full building is not the same thing as a ban on assistance animals.",
+      },
     ],
     relatedRights: [
       { label: "College Dorm ESAs", href: "/rights/college-dorm-esa/" },
@@ -336,6 +384,22 @@ export const LOCATION_CITIES: Record<LocationCitySlug, CityCmsRecord> = {
         question: "Does Lackland housing use ESA letters?",
         answer: "On-base and privatized military housing have distinct offices - ask housing services; civilian San Antonio leases use standard ESA letters.",
       },
+      {
+        question: "Do civilian landlords in San Antonio follow a different ESA law?",
+        answer: "No. Covered housing still uses the Fair Housing Act and Texas documentation rules. Military housing offices are the exception to ask directly.",
+      },
+      {
+        question: "Can an HOA in a San Antonio suburb ignore the letter?",
+        answer: "If the association enforces pet rules, send the request to the HOA as well as the landlord. An unanswered email is not an approval.",
+      },
+      {
+        question: "Do I need a city permit in addition to the letter?",
+        answer: "No ESA permit replaces the clinician's letter. Keep rabies records for a dog or cat so a health rule is not confused with a demand for medical notes.",
+      },
+      {
+        question: "Should I renew before a PCS or a new civilian lease?",
+        answer: "Yes if the letter is stale. A current Texas-licensed letter travels more cleanly than a document dated several years ago.",
+      },
     ],
     relatedRights: [
       { label: "Moving With an ESA", href: "/rights/moving-with-an-esa/" },
@@ -408,6 +472,22 @@ export const LOCATION_CITIES: Record<LocationCitySlug, CityCmsRecord> = {
       {
         question: "Is Fort Worth different from Dallas for ESAs?",
         answer: "State and federal rules align; rental markets and municipal animal codes differ - use city-specific accommodation records.",
+      },
+      {
+        question: "Does a Dallas approval work in Fort Worth?",
+        answer: "The letter can be reused if it is still current. The Fort Worth landlord or HOA still needs its own written request.",
+      },
+      {
+        question: "Are Fort Worth HOAs allowed to ban ESAs?",
+        answer: "A pet ban is the rule you ask them to adjust. Covered associations still have to consider a documented disability-related need.",
+      },
+      {
+        question: "Can they charge a Fort Worth pet fee after approval?",
+        answer: "Pet rent and pet deposits should not remain on an approved assistance animal. Actual damage can still be charged.",
+      },
+      {
+        question: "Who do I call if the request is denied?",
+        answer: "Get the reason in writing, then look at HUD and the Texas Workforce Commission Civil Rights Division. City hall does not replace those complaint paths.",
       },
     ],
     relatedRights: [

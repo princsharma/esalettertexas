@@ -13,7 +13,7 @@ type Stat = {
 };
 
 const DEFAULT_STATS: Stat[] = [
-  { value: 10000, suffix: "+", label: "ESA Letters Delivered", icon: "users" },
+  { value: 7564, suffix: "+", label: "ESA Evaluations Conducted", icon: "users" },
   { value: 4.9, suffix: "/5", decimals: 1, label: "Verified Client Rating", icon: "star" },
   { value: 6, suffix: "+ Yrs", label: "Supporting Texas Renters", icon: "clock" },
   { value: 99, prefix: "$", label: "Flat-Rate, All-Inclusive Pricing", icon: "tag" },
