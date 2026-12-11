@@ -57,6 +57,26 @@ export const LOCATIONS_PILLAR_FAQS: FaqItem[] = [
     answer:
       "A Texas-licensed provider is the strongest choice anywhere in the state when landlords verify licensure.",
   },
+  {
+    question: "Does each city issue its own ESA license?",
+    answer:
+      "No. Houston, Dallas, Austin, San Antonio, and Fort Worth do not replace a clinician's letter with a municipal permit. Local animal rules, such as rabies vaccination, still apply.",
+  },
+  {
+    question: "Do I need a new letter when I move between Texas cities?",
+    answer:
+      "You need a new accommodation request for the new housing provider. You can use the same letter if it is still current and still accurate.",
+  },
+  {
+    question: "Are dorms and private apartments handled the same way?",
+    answer:
+      "No. University housing has its own process. A private lease needs a written request to that landlord if the Fair Housing Act covers the property.",
+  },
+  {
+    question: "What if a landlord says ESAs are illegal in my city?",
+    answer:
+      "Ask them to point to that rule in writing. Fair housing protections and HB 4164 apply statewide. A no-pet policy is not a citywide ban.",
+  },
 ];
 
 export const LOCATIONS_BLOG_POSTS: BlogPost[] = getPostsForPillarM7(LOCATIONS_PILLAR_PATH, 4);

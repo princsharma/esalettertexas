@@ -124,6 +124,26 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
         answer:
           "They can request reliable documentation of disability-related need. They should not demand detailed diagnosis or full medical records when a compliant provider letter is supplied.",
       },
+      {
+        question: "Which Texas housing is covered by the FHA?",
+        answer:
+          "Most apartments and many rentals handled by a broker or property manager are covered. Some small owner-occupied buildings can be exempt. Ask for any exemption claim in writing instead of guessing from a lobby conversation.",
+      },
+      {
+        question: "How long do I have to file a complaint?",
+        answer:
+          "HUD housing discrimination complaints are generally due within one year of the discriminatory act. Confirm the current deadline on HUD's site, and ask the Texas Workforce Commission how its fair housing process works.",
+      },
+      {
+        question: "Can I be charged for damage my ESA causes?",
+        answer:
+          "Yes. An accommodation waives pet fees. It does not waive charges for actual damage beyond ordinary wear.",
+      },
+      {
+        question: "Does the FHA apply if I already live in the unit?",
+        answer:
+          "Yes. You can request a reasonable accommodation after move-in when the need arises. Sending it before you bring the animal in is still the cleaner timeline.",
+      },
     ],
     relatedSlugs: ["hb-4164-explained", "no-pet-apartments", "landlord-denials"],
   },
@@ -192,6 +212,22 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
       {
         question: "Do I need a Texas-only therapist?",
         answer: "A Texas-licensed provider is the strongest choice for Texas housing. The evaluating clinician must be licensed in the jurisdiction where the assessment occurs.",
+      },
+      {
+        question: "Does HB 4164 require a state registry?",
+        answer: "No. There is no official Texas ESA registry. The law is about documentation and fraud, not a card you buy.",
+      },
+      {
+        question: "What penalties does the bill create?",
+        answer: "Knowingly using fraudulent assistance-animal documentation can lead to state penalties, including fines. A real evaluation is not fraud. A template that pretends a clinician saw you can be.",
+      },
+      {
+        question: "Can a landlord reject every letter that is not on their form?",
+        answer: "If your letter already shows licensure and a disability-related need, ask what element is missing. HB 4164 limits how far a documentation demand should go.",
+      },
+      {
+        question: "Does a telehealth visit violate HB 4164?",
+        answer: "No. A remote visit can be a real evaluation. A download that is generated before any licensed clinician reviews you is the problem the statute targets.",
       },
     ],
     relatedSlugs: ["fair-housing-act", "fake-registries-warning", "landlord-denials"],
@@ -263,6 +299,22 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
         answer:
           "A psychiatric service dog is task-trained and protected under the ADA in public places. An ESA is not task-trained and relies on FHA housing protections.",
       },
+      {
+        question: "Can I call my ESA a service dog at a store?",
+        answer: "No. Mislabeling the animal does not create task training, and it is the kind of misrepresentation Texas fraud rules are aimed at.",
+      },
+      {
+        question: "Do service dogs need a letter to enter a business?",
+        answer: "No. In public places, staff may ask only whether the dog is a service animal required because of a disability and what task it has been trained to perform, if that is not obvious.",
+      },
+      {
+        question: "Are ESAs limited to dogs?",
+        answer: "In housing, no. Cats and other common household animals can be assistance animals when a clinician documents the need. Unusual species get a closer look.",
+      },
+      {
+        question: "Does a vest make an ESA a service animal?",
+        answer: "No. Gear is optional and does not create training, a disability, or a housing right.",
+      },
     ],
     relatedSlugs: ["fair-housing-act", "no-pet-apartments", "fake-registries-warning"],
   },
@@ -321,6 +373,22 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
         question: "Can they meet me in person to 'verify' the ESA?",
         answer: "They cannot require you to disclose medical details in person beyond reliable documentation. Focus on written, compliant letters.",
       },
+      {
+        question: "Does a no-pet clause void my request?",
+        answer: "No. The clause is the rule you are asking them to adjust. Covered housing still has to consider a documented disability-related need.",
+      },
+      {
+        question: "When should I send the letter?",
+        answer: "With the application when you can, and always in writing. Keep the email. A verbal promise on a tour is easy to lose.",
+      },
+      {
+        question: "Can they charge pet rent until they approve the request?",
+        answer: "If you pay a fee while the request is pending, label it in writing as paid under protest. An approved assistance animal should not keep a pet fee on the ledger.",
+      },
+      {
+        question: "What if the building says insurance bans all dogs?",
+        answer: "Ask them to put that in writing and to say whether they asked the insurer about an assistance animal. An insurance preference is not automatically a lawful denial.",
+      },
     ],
     relatedSlugs: ["fair-housing-act", "landlord-denials", "pet-deposits-and-fees"],
   },
@@ -374,6 +442,22 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
       {
         question: "Does the HOA need to approve my ESA before my landlord?",
         answer: "If both govern your dwelling, notify each party that must enforce pet rules. Many renters only deal with the landlord, but condo owners often need HOA approval too.",
+      },
+      {
+        question: "Can an HOA enforce its breed or weight rule against an ESA?",
+        answer: "Pet-policy limits generally should not decide a valid assistance-animal request. Conduct of the specific animal can still matter.",
+      },
+      {
+        question: "What if the HOA never answers?",
+        answer: "Send one dated follow-up to the association and the landlord. Ask for a written decision. Silence after a complete file is part of the record.",
+      },
+      {
+        question: "Can the HOA charge a pet deposit to the owner?",
+        answer: "Pet deposits and pet fees generally should not be charged for an approved assistance animal. Actual damage can still be billed.",
+      },
+      {
+        question: "Do I have to attend an HOA hearing about my diagnosis?",
+        answer: "You can ask for a written process. You do not have to present medical details to the board if a compliant letter is already in the file.",
       },
     ],
     relatedSlugs: ["breed-and-size-restrictions", "landlord-denials", "fair-housing-act"],
@@ -429,6 +513,22 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
         question: "Can insurance excuses deny my ESA?",
         answer:
           "Increased insurance cost alone is rarely a successful undue-burden defense. Landlords must explore reasonable alternatives before denying.",
+      },
+      {
+        question: "Can they deny my dog because of breed alone?",
+        answer: "A breed label copied from a pet addendum is not a finding that this animal is a direct threat. Ask them to evaluate the animal you actually have.",
+      },
+      {
+        question: "Do weight limits still apply?",
+        answer: "Weight caps in a pet policy usually cannot be the whole answer for an assistance animal. The request is to waive that pet rule.",
+      },
+      {
+        question: "When can they refuse a specific animal?",
+        answer: "When that animal poses a direct threat or would cause substantial physical damage that cannot be reduced by another reasonable accommodation.",
+      },
+      {
+        question: "Should I send vaccine records with the breed discussion?",
+        answer: "Yes if they ask for rabies documentation that applies to dogs and cats generally. That is a health rule, not permission to demand your diagnosis.",
       },
     ],
     relatedSlugs: ["no-pet-apartments", "landlord-denials", "hoa-rules"],
@@ -494,6 +594,22 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
         answer:
           "Retaliatory eviction after a good-faith accommodation request may itself violate the FHA. Seek legal advice quickly if an eviction is filed.",
       },
+      {
+        question: "What should a denial include?",
+        answer: "A written reason. Missing paperwork, a claimed exemption, a breed ban, a refused fee waiver, and a conduct claim are different problems and need different replies.",
+      },
+      {
+        question: "Should I send a second letter from a registry?",
+        answer: "No. Replace a weak document with a real evaluation if the letter was the problem. Two purchased certificates are not stronger than one.",
+      },
+      {
+        question: "Who do I contact in Texas?",
+        answer: "HUD's fair housing office, and the Texas Workforce Commission Civil Rights Division. File while the deadline is still open, and keep your request, letter, and denial together.",
+      },
+      {
+        question: "Can I stop paying rent to protest the denial?",
+        answer: "No. Nonpayment is a lease default. A discrimination complaint is a separate track. Keep paying lawful rent while you dispute the accommodation decision.",
+      },
     ],
     relatedSlugs: ["fair-housing-act", "pet-deposits-and-fees", "hb-4164-explained"],
   },
@@ -547,6 +663,22 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
       {
         question: "Can they charge a one-time sanitation fee?",
         answer: "Flat pet sanitation fees tied to animal status - not proven damage - are generally inconsistent with FHA treatment of assistance animals.",
+      },
+      {
+        question: "What fees should come off after approval?",
+        answer: "Pet rent, pet deposits, and one-time pet fees. Ordinary rent and deposits charged to every resident are different. Ask the approval email to name which animal charges stop.",
+      },
+      {
+        question: "Can they keep my pet deposit from before the letter?",
+        answer: "Ask in writing for a pet deposit tied only to animal status to be returned once the accommodation is approved. Keep the ledger and the approval together.",
+      },
+      {
+        question: "Are monthly 'animal amenity' fees allowed?",
+        answer: "If the fee exists only because the animal lives there, it is still a pet fee under another name. A fee for actual damage is different.",
+      },
+      {
+        question: "Who pays if the animal ruins the carpet?",
+        answer: "You do, if the damage is beyond ordinary wear. Photograph the unit at move-in so a later deduction can be compared with a real invoice.",
       },
     ],
     relatedSlugs: ["no-pet-apartments", "landlord-denials", "moving-with-an-esa"],
@@ -602,6 +734,22 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
         question: "Do I need a new letter for every apartment?",
         answer: "You need a new accommodation request each time, but you can reuse the same letter if it is still valid and accurate.",
       },
+      {
+        question: "Does my old approval transfer to the new building?",
+        answer: "No. Each housing provider makes its own decision. Carry the current letter and send a new written request.",
+      },
+      {
+        question: "When should I renew before a move?",
+        answer: "If the letter is older than about a year, renew before you tour. A stale PDF is a common reason Texas applications stall.",
+      },
+      {
+        question: "Do I tell the new HOA and the new landlord?",
+        answer: "Yes, if both can enforce a pet rule. Say in each email that the other party received the same letter.",
+      },
+      {
+        question: "Can my roommate keep the animal using my letter after I move out?",
+        answer: "No. Your letter documents your disability-related need. It does not transfer to the next tenant.",
+      },
     ],
     relatedSlugs: ["no-pet-apartments", "college-dorm-esa", "pet-deposits-and-fees"],
   },
@@ -655,6 +803,22 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
       {
         question: "Can a dorm ban all animals including ESAs?",
         answer: "Blanket bans conflicting with confirmed disability-related need are generally inconsistent with FHA reasonable accommodation requirements.",
+      },
+      {
+        question: "Is a private apartment near campus the same as a dorm?",
+        answer: "No. Use the university housing process for a residence hall. Use a written request to the landlord for a private lease, if that housing is covered by the FHA.",
+      },
+      {
+        question: "Does a dorm approval work in class?",
+        answer: "Not by itself. Classrooms are generally a service-animal question. Tell the disability office if you need the animal outside the residence hall.",
+      },
+      {
+        question: "When should I apply for campus housing?",
+        answer: "As early as the housing office allows. August inboxes are full, and a registry PDF will not hold a room while a real letter is missing.",
+      },
+      {
+        question: "Can a roommate agreement override the university's approval?",
+        answer: "A roommate's preference does not cancel a housing provider's fair housing duty. Allergies and care still need a practical conversation before you share a room.",
       },
     ],
     relatedSlugs: ["fair-housing-act", "no-pet-apartments", "moving-with-an-esa"],
@@ -719,6 +883,22 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
       {
         question: "My landlord asked for registry proof - what do I send?",
         answer: "Send your compliant provider letter and cite HUD guidance that registries are not required. Offer license verification instead.",
+      },
+      {
+        question: "Is there a government ESA database?",
+        answer: "No. HUD, the State of Texas, and counties do not enroll emotional support animals in a way that creates housing rights.",
+      },
+      {
+        question: "What if I already paid for a certificate?",
+        answer: "Stop submitting it as a clinical letter. Ask the seller for a refund if they promised government recognition, and book an evaluation that is allowed to say no.",
+      },
+      {
+        question: "How do I check that a provider is real?",
+        answer: "Look up the name and license number on the relevant Texas board site before you pay. If the site hides the clinician until checkout, walk away.",
+      },
+      {
+        question: "Does a lifetime laminate satisfy HB 4164?",
+        answer: "No. The statute is concerned with fraudulent documentation. A card that never came from a licensed evaluation is what leasing offices are trained to reject.",
       },
     ],
     relatedSlugs: ["hb-4164-explained", "landlord-denials", "fair-housing-act"],
