@@ -1,6 +1,7 @@
-/** GA4 / GTM IDs  -  only loaded when set in env (no PHI in events). */
+/** GA4 / GTM IDs. GTM falls back to the checked-in container when env is unset. */
 export const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID?.trim() || "";
-export const GTM_CONTAINER_ID = process.env.NEXT_PUBLIC_GTM_CONTAINER_ID?.trim() || "";
+export const GTM_CONTAINER_ID =
+  process.env.NEXT_PUBLIC_GTM_CONTAINER_ID?.trim() || "GTM-5S367VP";
 
 export function isAnalyticsEnabled(): boolean {
   return Boolean(GA_MEASUREMENT_ID || GTM_CONTAINER_ID);

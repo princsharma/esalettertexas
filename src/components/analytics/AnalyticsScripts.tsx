@@ -1,7 +1,7 @@
 import Script from "next/script";
 import { GA_MEASUREMENT_ID, GTM_CONTAINER_ID } from "@/lib/analytics";
 
-/** Loads GA4 and/or GTM only when env vars are set. */
+/** Loads GA4 when its env ID is set, and GTM for the checked-in container (or env override). */
 export function AnalyticsScripts() {
   return (
     <>
@@ -19,8 +19,11 @@ export function AnalyticsScripts() {
         </>
       )}
       {GTM_CONTAINER_ID && (
-        <Script id="gtm-init" strategy="lazyOnload">
+        <Script id="gtm-init" strategy="afterInteractive">
           {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
             (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
             new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
             j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
