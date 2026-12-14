@@ -12,6 +12,7 @@ import {
   FaqAccordion,
   Breadcrumbs,
   PricingShot,
+  ReviewsMarquee,
 } from "@/components/sections";
 import type { FaqItem, TocItem, RelatedLink } from "@/components/sections";
 import { esaLetterProductSchema } from "@/lib/schema";
@@ -168,6 +169,8 @@ export default function CostPage() {
           </p>
         </ArticleSection>
       </ArticleLayout>
+
+      <ReviewsMarquee />
 
       <FaqAccordion items={FAQS} title="Frequently Asked Questions About Cost" />
 

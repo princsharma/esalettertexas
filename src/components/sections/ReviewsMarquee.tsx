@@ -2,72 +2,7 @@ import Image from "next/image";
 import { Container } from "@/components/ui/Container";
 import { Reveal } from "@/components/ui/MotionPrimitives";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-
-type ReviewItem = {
-  author: string;
-  location: string;
-  quote: string;
-  badge: string;
-  avatar: string;
-  avatarAlt: string;
-};
-
-const REVIEWS: readonly ReviewItem[] = [
-  {
-    author: "Hannah M.",
-    location: "Austin, TX · Dog ESA",
-    quote:
-      "My landlord needed clear Texas Fair Housing documentation within days of lease renewal. My clinician reviewed my intake thoroughly and sent a properly signed letter the next afternoon.",
-    badge: "24–48hr Delivery",
-    avatar: "/images/hd/dog-portrait.jpg",
-    avatarAlt: "Happy emotional support dog in Austin, Texas",
-  },
-  {
-    author: "David R.",
-    location: "Houston, TX · Cat ESA",
-    quote:
-      "I appreciated speaking with an actual licensed Texas therapist instead of an instant bot. The letter included every required license detail my Houston property manager asked to verify.",
-    badge: "Fair Housing Aligned",
-    avatar: "/images/hd/cat-hug.jpg",
-    avatarAlt: "Resident holding an emotional support cat in Houston",
-  },
-  {
-    author: "Sofia G.",
-    location: "Dallas, TX · Two-Pet Household",
-    quote:
-      "Everything stayed private and HIPAA-protected from start to finish. Moving into my Dallas apartment went smoothly without unexpected monthly pet rent fees.",
-    badge: "HIPAA Confidential",
-    avatar: "/images/cozy_living_room_pets.webp",
-    avatarAlt: "Pets relaxing indoors in a Dallas apartment",
-  },
-  {
-    author: "Trevor W.",
-    location: "San Antonio, TX · Annual Renewal",
-    quote:
-      "Needed an updated evaluation before signing a new lease in San Antonio. Quick questionnaire, straightforward one-time pricing, and no surprise recurring charges.",
-    badge: "One-Time Fee",
-    avatar: "/images/residential_lease_keys.webp",
-    avatarAlt: "Residential lease agreement and apartment keys",
-  },
-  {
-    author: "Priya N.",
-    location: "Fort Worth, TX · Cat ESA",
-    quote:
-      "My HOA requested additional verification details for my indoor cat. Support helped coordinate confirmation quickly and answered all my HB 4164 questions clearly.",
-    badge: "Landlord Support",
-    avatar: "/images/hd/cat-bandana.jpg",
-    avatarAlt: "Indoor emotional support cat wearing a bandana",
-  },
-  {
-    author: "Caleb H.",
-    location: "El Paso, TX · Dog ESA",
-    quote:
-      "Warm, respectful clinical process from intake to final PDF. Having a real Texas mental health professional review my history gave me real peace of mind.",
-    badge: "Licensed TX Clinician",
-    avatar: "/images/hd/cat-ginger.jpg",
-    avatarAlt: "Ginger emotional support cat at home in Texas",
-  },
-] as const;
+import { CLIENT_RATING, REVIEWS, type ReviewItem } from "@/data/reviews";
 
 function FiveStars() {
   return (
@@ -160,9 +95,11 @@ export function ReviewsMarquee() {
 
             <div className="mt-5 inline-flex flex-wrap items-center justify-center gap-2.5 rounded-full border border-brand-200 bg-white px-4 py-2 text-xs font-semibold text-neutral-700 shadow-xs sm:text-sm">
               <FiveStars />
-              <span>4.9 / 5 Average Rating</span>
+              <span>{CLIENT_RATING.ratingValue} / {CLIENT_RATING.bestRating} Average Rating</span>
               <span className="text-neutral-300" aria-hidden="true">|</span>
-              <span className="text-brand-600">7,564+ ESA Evaluations Conducted</span>
+              <span className="text-brand-600">
+                {CLIENT_RATING.ratingCount.toLocaleString("en-US")}+ ESA Evaluations Conducted
+              </span>
             </div>
           </div>
         </Reveal>

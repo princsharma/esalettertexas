@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { Container } from "@/components/ui/Container";
 import { CountUp, Reveal } from "@/components/ui/MotionPrimitives";
+import { CLIENT_RATING } from "@/data/reviews";
 
 type StatIcon = "users" | "star" | "clock" | "tag" | "pin";
 type Stat = {
@@ -13,8 +14,8 @@ type Stat = {
 };
 
 const DEFAULT_STATS: Stat[] = [
-  { value: 7564, suffix: "+", label: "ESA Evaluations Conducted", icon: "users" },
-  { value: 4.9, suffix: "/5", decimals: 1, label: "Verified Client Rating", icon: "star" },
+  { value: CLIENT_RATING.ratingCount, suffix: "+", label: "ESA Evaluations Conducted", icon: "users" },
+  { value: CLIENT_RATING.ratingValue, suffix: "/5", decimals: 1, label: "Verified Client Rating", icon: "star" },
   { value: 6, suffix: "+ Yrs", label: "Supporting Texas Renters", icon: "clock" },
   { value: 99, prefix: "$", label: "Flat-Rate, All-Inclusive Pricing", icon: "tag" },
   { value: 254, label: "Texas Counties Served", icon: "pin" },

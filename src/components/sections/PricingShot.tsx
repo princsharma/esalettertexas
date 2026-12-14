@@ -5,6 +5,7 @@ import { Container } from "@/components/ui/Container";
 import { Reveal } from "@/components/ui/MotionPrimitives";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ESA_LETTER_OFFER, ESA_RENEWAL_OFFER } from "@/data/pricing";
+import { CLIENT_RATING } from "@/data/reviews";
 import { TEXAS_SURVEY_URL } from "@/lib/survey-handoff";
 
 const ESA_PRICING = {
@@ -335,7 +336,9 @@ export function PricingShot() {
                   unoptimized
                   className="h-4.5 w-4.5 object-contain sm:h-5 sm:w-5"
                 />
-                <span>4.9/5</span>
+                <span>
+                  {CLIENT_RATING.ratingValue}/{CLIENT_RATING.bestRating}
+                </span>
                 <span className="font-medium text-neutral-400">rated</span>
               </div>
             </div>
