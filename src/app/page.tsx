@@ -1,3 +1,4 @@
+import { JsonLd } from "@/components/seo/JsonLd";
 import {
   Hero,
   TrustBar,
@@ -19,6 +20,8 @@ import ESALetterIntro from "@/components/sections/ESALetterIntro";
 import ConditionsList from "@/components/sections/ConditionsList";
 import TexasRights from "@/components/sections/TexasRights";
 import { HERO_IMAGES } from "@/data/hero-images";
+import { esaLetterProductSchema } from "@/lib/schema";
+import { absoluteUrl } from "@/lib/seo";
 import { TEXAS_SURVEY_URL } from "@/lib/survey-handoff";
 
 const CITY_ICONS: Record<string, string> = {
@@ -33,6 +36,7 @@ const CITY_ICONS: Record<string, string> = {
 export default function Home() {
   return (
     <>
+      <JsonLd data={esaLetterProductSchema(absoluteUrl("/cost/"))} />
       <Hero
         image={HERO_IMAGES.esaLetterHero}
         eyebrow="Texas · Licensed Therapists"
