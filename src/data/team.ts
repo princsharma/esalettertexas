@@ -147,7 +147,7 @@ export const TEAM: TeamMember[] = [
     taglineLines: ["Family Medicine", "Physician"],
     bio: "Board-certified family medicine physician with experience providing evidence-based, patient-focused care across inpatient, urgent care, outpatient, and telemedicine settings.",
     longBio: [
-      "Dr. Gaurav Patel is a board-certified family medicine physician who brings primary-care breadth to ESA evaluations when medical context matters alongside mental health needs. He has practiced in inpatient, urgent care, outpatient, and telemedicine environments.",
+      "Gaurav Patel is a board-certified family medicine physician who brings primary-care breadth to ESA evaluations when medical context matters alongside mental health needs. He has practiced in inpatient, urgent care, outpatient, and telemedicine environments.",
       "His assessments consider whole-person health - chronic conditions, sleep, mood, and how home environment affects recovery - before determining whether an emotional support animal recommendation is clinically appropriate.",
       "Letters issued under his review include standard licensure identifiers and are formatted for landlord verification without exposing protected health information beyond what housing law allows.",
     ],
