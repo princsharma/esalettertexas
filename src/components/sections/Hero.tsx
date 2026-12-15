@@ -8,7 +8,7 @@ type TrustBadge = { label: string; icon?: string; lines?: [string, string] };
 const HERO_AVATARS = [
   { src: "/doctors/robert-staaf.webp", alt: "Robert Staaf, LCSW" },
   { src: "/doctors/leslie-k.-gamble.webp", alt: "Leslie K. Gamble, LCSW" },
-  { src: "/doctors/-dr-gaurav-patel.webp", alt: "Dr. Gaurav Patel" },
+  { src: "/doctors/-dr-gaurav-patel.webp", alt: "Gaurav Patel" },
   { src: "/images/woman_document_rounded.webp", alt: "Texas ESA client" },
 ];
 
