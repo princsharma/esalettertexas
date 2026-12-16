@@ -1,8 +1,23 @@
+"use client";
+
+import { useEffect, useState } from "react";
 import Script from "next/script";
 import { GA_MEASUREMENT_ID, GTM_CONTAINER_ID } from "@/lib/analytics";
 
-/** Loads the Texas GA4 tag. A GTM container loads only when its env ID is set. */
+/**
+ * Loads analytics after the first load settles so the tags do not compete
+ * with Largest Contentful Paint or the main-thread work Lighthouse measures.
+ */
 export function AnalyticsScripts() {
+  const [ready, setReady] = useState(false);
+
+  useEffect(() => {
+    const id = window.setTimeout(() => setReady(true), 5000);
+    return () => window.clearTimeout(id);
+  }, []);
+
+  if (!ready || (!GA_MEASUREMENT_ID && !GTM_CONTAINER_ID)) return null;
+
   return (
     <>
       {GA_MEASUREMENT_ID && (

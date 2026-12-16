@@ -29,7 +29,6 @@ function Logo() {
           src="/hero/ESALetterLogo.jpg"
           alt="My ESA Therapist"
           fill
-          priority
           sizes="(max-width: 1280px) 132px, 148px"
           className="object-contain object-left"
         />

@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, type ReactNode } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import Image from "next/image";
 
 const PANORAMA_PHOTOS = [
@@ -41,6 +41,10 @@ const PANORAMA_PHOTOS = [
 // 24 evenly spaced slots (15deg step) divisible by 8 distinct photos -> zero adjacent duplicates
 const SLOT_COUNT = 24;
 const STEP_DEG = 360 / SLOT_COUNT;
+/** Cards inside the initial viewing arc. Mobile keeps this set so the page does not hydrate 24 photos. */
+const INITIAL_SLOTS = [22, 23, 0, 1, 2];
+const ALL_SLOTS = Array.from({ length: SLOT_COUNT }, (_, index) => index);
+const MOBILE_CONFIG: CylinderConfig = { perspective: 500, radius: 1150, zCenter: 450 };
 
 type CylinderConfig = {
   perspective: number;
@@ -169,21 +173,18 @@ export function HeroCurvedMarquee() {
   const stageRef = useRef<HTMLDivElement>(null);
   const cardRefs = useRef<(HTMLDivElement | null)[]>([]);
   const pausedRef = useRef(false);
+  const [slotIndexes, setSlotIndexes] = useState(INITIAL_SLOTS);
 
   useEffect(() => {
     const stage = stageRef.current;
     if (!stage) return;
-
-    let offsetDeg = 0;
-    let rafId = 0;
-    let lastTs = 0;
 
     const applyAll = (cfg: CylinderConfig) => {
       stage.style.perspective = `${cfg.perspective}px`;
       for (let i = 0; i < SLOT_COUNT; i++) {
         const el = cardRefs.current[i];
         if (!el) continue;
-        const v = computeSlotVisuals(i * STEP_DEG + offsetDeg, cfg);
+        const v = computeSlotVisuals(i * STEP_DEG, cfg);
         if (!v.visible) {
           el.style.visibility = "hidden";
           el.style.opacity = "0";
@@ -198,38 +199,101 @@ export function HeroCurvedMarquee() {
     };
 
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const narrow = window.matchMedia("(max-width: 767px)");
     const getCfg = () => getConfigForWidth(window.innerWidth || 1440);
 
     applyAll(getCfg());
-    if (reducedMotion.matches) {
-      const onResize = () => applyAll(getCfg());
-      window.addEventListener("resize", onResize, { passive: true });
-      return () => window.removeEventListener("resize", onResize);
-    }
-
-    const SPEED_DEG_PER_SEC = -2.25; // negative angle -> smooth Right-to-Left motion
-
-    const tick = (ts: number) => {
-      if (!lastTs) lastTs = ts;
-      const dt = Math.min((ts - lastTs) / 1000, 0.05);
-      lastTs = ts;
-
-      const factor = pausedRef.current ? 0.25 : 1;
-      offsetDeg = (offsetDeg + SPEED_DEG_PER_SEC * factor * dt) % 360;
-      applyAll(getCfg());
-
-      rafId = window.requestAnimationFrame(tick);
-    };
 
     const onResize = () => applyAll(getCfg());
     window.addEventListener("resize", onResize, { passive: true });
-    rafId = window.requestAnimationFrame(tick);
+
+    // Mobile Lighthouse throttles the CPU 4x. A per-frame style loop on 24 cards
+    // becomes a long task every frame, so phones keep a static fan.
+    if (reducedMotion.matches || narrow.matches) {
+      return () => window.removeEventListener("resize", onResize);
+    }
+
+    let stopped = false;
+    let idleId = 0;
+    let timeoutId = 0;
+
+    const expand = () => {
+      if (!stopped) setSlotIndexes(ALL_SLOTS);
+    };
+
+    const schedule = () => {
+      if (typeof window.requestIdleCallback === "function") {
+        idleId = window.requestIdleCallback(expand, { timeout: 2000 });
+      } else {
+        timeoutId = window.setTimeout(expand, 1200);
+      }
+    };
+
+    const onLoad = () => schedule();
+    if (document.readyState === "complete") schedule();
+    else window.addEventListener("load", onLoad, { once: true });
 
     return () => {
+      stopped = true;
+      window.removeEventListener("resize", onResize);
+      window.removeEventListener("load", onLoad);
+      if (idleId && typeof window.cancelIdleCallback === "function") {
+        window.cancelIdleCallback(idleId);
+      }
+      if (timeoutId) window.clearTimeout(timeoutId);
+    };
+  }, []);
+
+  useEffect(() => {
+    if (slotIndexes.length < SLOT_COUNT) return;
+    const stage = stageRef.current;
+    if (!stage) return;
+
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const narrow = window.matchMedia("(max-width: 767px)");
+    if (reducedMotion.matches || narrow.matches) return;
+
+    let offsetDeg = 0;
+    let rafId = 0;
+    let lastTs = 0;
+    let stopped = false;
+    const getCfg = () => getConfigForWidth(window.innerWidth || 1440);
+
+    const applyAll = (cfg: CylinderConfig) => {
+      stage.style.perspective = `${cfg.perspective}px`;
+      for (let i = 0; i < SLOT_COUNT; i++) {
+        const el = cardRefs.current[i];
+        if (!el) continue;
+        const v = computeSlotVisuals(i * STEP_DEG + offsetDeg, cfg);
+        el.style.visibility = v.visible ? "visible" : "hidden";
+        el.style.opacity = v.visible ? String(v.opacity) : "0";
+        el.style.transform = v.transform;
+        if (v.visible) el.style.zIndex = String(v.zIndex);
+      }
+    };
+
+    const tick = (ts: number) => {
+      if (stopped) return;
+      if (!lastTs) lastTs = ts;
+      const dt = Math.min((ts - lastTs) / 1000, 0.05);
+      lastTs = ts;
+      const factor = pausedRef.current ? 0.25 : 1;
+      offsetDeg = (offsetDeg + -2.25 * factor * dt) % 360;
+      applyAll(getCfg());
+      rafId = window.requestAnimationFrame(tick);
+    };
+
+    applyAll(getCfg());
+    rafId = window.requestAnimationFrame(tick);
+    const onResize = () => applyAll(getCfg());
+    window.addEventListener("resize", onResize, { passive: true });
+
+    return () => {
+      stopped = true;
       window.removeEventListener("resize", onResize);
       if (rafId) window.cancelAnimationFrame(rafId);
     };
-  }, []);
+  }, [slotIndexes]);
 
   return (
     <div
@@ -264,14 +328,14 @@ export function HeroCurvedMarquee() {
         ref={stageRef}
         className="relative h-[230px] w-full sm:h-[300px] md:h-[355px]"
         style={{
-          perspective: "650px",
+          perspective: "500px",
           perspectiveOrigin: "50% 50%",
           transformStyle: "preserve-3d",
         }}
       >
-        {Array.from({ length: SLOT_COUNT }).map((_, i) => {
+        {slotIndexes.map((i) => {
           const photo = PANORAMA_PHOTOS[i % PANORAMA_PHOTOS.length];
-          const initial = computeSlotVisuals(i * STEP_DEG, DESKTOP_CONFIG);
+          const initial = computeSlotVisuals(i * STEP_DEG, MOBILE_CONFIG);
           const isPrimaryCenter = wrapAngleDeg(i * STEP_DEG) > -50 && wrapAngleDeg(i * STEP_DEG) < 50;
 
           return (
@@ -290,15 +354,18 @@ export function HeroCurvedMarquee() {
                 visibility: initial.visible ? "visible" : "hidden",
                 backfaceVisibility: "hidden",
               }}
-              className="pointer-events-none absolute h-[380px] w-[290px] overflow-hidden rounded-[20px] bg-white shadow-[0_18px_42px_rgba(3,52,48,0.14)] ring-1 ring-black/5 will-change-transform sm:h-[460px] sm:w-[360px] md:h-[540px] md:w-[420px]"
+              className="pointer-events-none absolute h-[380px] w-[290px] overflow-hidden rounded-[20px] bg-white shadow-[0_18px_42px_rgba(3,52,48,0.14)] ring-1 ring-black/5 sm:h-[460px] sm:w-[360px] md:h-[540px] md:w-[420px]"
             >
               <Image
                 src={photo.src}
                 alt={i < PANORAMA_PHOTOS.length ? photo.alt : ""}
                 fill
-                quality={95}
-                priority={isPrimaryCenter}
-                sizes="(max-width: 640px) 220px, (max-width: 1024px) 280px, 340px"
+                quality={75}
+                preload={i === 0}
+                {...(i === 0
+                  ? {}
+                  : { loading: "eager" as const, fetchPriority: "low" as const })}
+                sizes="(max-width: 767px) 160px, 280px"
                 className="object-cover"
               />
               <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/15 via-transparent to-transparent" />

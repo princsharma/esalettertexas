@@ -373,18 +373,14 @@ export function PricingShot() {
                         {row.label}
                       </th>
                       <td className="px-6 py-4 text-center">
-                        <span
-                          aria-label="No"
-                          className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-danger-500/10 text-xs font-bold text-danger-500"
-                        >
-                          ✕
+                        <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-danger-500/10 text-xs font-bold text-danger-500">
+                          <span className="sr-only">No</span>
+                          <span aria-hidden="true">✕</span>
                         </span>
                       </td>
                       <td className="bg-brand-50/45 px-6 py-4 text-center">
-                        <span
-                          aria-label="Yes"
-                          className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-brand-600 text-white"
-                        >
+                        <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-brand-600 text-white">
+                          <span className="sr-only">Yes</span>
                           <CheckIcon className="h-3.5 w-3.5" />
                         </span>
                       </td>
