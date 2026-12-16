@@ -1,14 +1,14 @@
 import Script from "next/script";
 import { GA_MEASUREMENT_ID, GTM_CONTAINER_ID } from "@/lib/analytics";
 
-/** Loads GA4 when its env ID is set, and GTM for the checked-in container (or env override). */
+/** Loads the Texas GA4 tag. A GTM container loads only when its env ID is set. */
 export function AnalyticsScripts() {
   return (
     <>
       {GA_MEASUREMENT_ID && (
         <>
-          <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`} strategy="lazyOnload" />
-          <Script id="ga4-init" strategy="lazyOnload">
+          <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`} strategy="afterInteractive" />
+          <Script id="ga4-init" strategy="afterInteractive">
             {`
               window.dataLayer = window.dataLayer || [];
               function gtag(){dataLayer.push(arguments);}

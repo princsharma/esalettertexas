@@ -1,7 +1,8 @@
-/** GA4 / GTM IDs. GTM falls back to the checked-in container when env is unset. */
-export const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID?.trim() || "";
-export const GTM_CONTAINER_ID =
-  process.env.NEXT_PUBLIC_GTM_CONTAINER_ID?.trim() || "GTM-5S367VP";
+/** GA4 measurement ID for ESA Letter Texas. Env overrides the checked-in ID. */
+export const GA_MEASUREMENT_ID =
+  process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID?.trim() || "G-6ECQQ6CN43";
+/** Optional extra container. Blank unless NEXT_PUBLIC_GTM_CONTAINER_ID is set. */
+export const GTM_CONTAINER_ID = process.env.NEXT_PUBLIC_GTM_CONTAINER_ID?.trim() || "";
 
 export function isAnalyticsEnabled(): boolean {
   return Boolean(GA_MEASUREMENT_ID || GTM_CONTAINER_ID);
