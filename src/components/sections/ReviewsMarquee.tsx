@@ -6,7 +6,7 @@ import { CLIENT_RATING, REVIEWS, type ReviewItem } from "@/data/reviews";
 
 function FiveStars() {
   return (
-    <span className="flex items-center gap-0.5 text-accent-500" aria-label="5 out of 5 stars">
+    <span role="img" className="flex items-center gap-0.5 text-accent-500" aria-label="5 out of 5 stars">
       {Array.from({ length: 5 }).map((_, idx) => (
         <svg key={idx} className="h-3.5 w-3.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
           <path d="M10 2a1 1 0 01.894.553l1.382 2.76 3.046.443a1 1 0 01.555 1.706l-2.205 2.15.52 3.034a1 1 0 01-1.451 1.054L10 12.27l-2.741 1.43a1 1 0 01-1.451-1.054l.52-3.034-2.205-2.15a1 1 0 01.555-1.706l3.046-.443 1.382-2.76A1 1 0 0110 2z" />

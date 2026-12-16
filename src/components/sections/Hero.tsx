@@ -21,8 +21,8 @@ export function HeroPhotoBackdrop({ src }: { src: string }) {
           src={src}
           alt="Decorative background photo behind the page hero"
           fill
-          priority
-          quality={95}
+          preload
+          quality={75}
           sizes="100vw"
           className="media-photo"
         />
@@ -75,11 +75,13 @@ export function Hero({
         {/* Soft Hulio mint & peach ambient washes */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -top-24 left-[12%] h-80 w-96 rounded-full bg-brand-50/90 blur-3xl"
+          className="pointer-events-none absolute -top-24 left-[12%] h-80 w-96 rounded-full"
+          style={{ background: "radial-gradient(circle, rgba(255,243,235,0.95) 0%, rgba(255,243,235,0) 70%)" }}
         />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -bottom-24 right-[8%] h-72 w-72 rounded-full bg-accent-50/65 blur-3xl"
+          className="pointer-events-none absolute -bottom-24 right-[8%] h-72 w-72 rounded-full"
+          style={{ background: "radial-gradient(circle, rgba(255,242,234,0.7) 0%, rgba(255,242,234,0) 70%)" }}
         />
 
         <Container className="relative">
@@ -192,8 +194,8 @@ export function Hero({
                       src={heroPhoto}
                       alt={title}
                       fill
-                      priority
-                      quality={95}
+                      preload
+                      quality={75}
                       sizes="(max-width: 1024px) 92vw, 520px"
                       className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                     />
@@ -239,11 +241,13 @@ export function Hero({
           {/* Subtle Hulio mint ambient background glow */}
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute -top-28 left-1/2 h-[26rem] w-[42rem] -translate-x-1/2 rounded-full bg-brand-50/90 blur-3xl"
+            className="pointer-events-none absolute -top-28 left-1/2 h-[26rem] w-[42rem] -translate-x-1/2 rounded-full"
+            style={{ background: "radial-gradient(circle, rgba(255,243,235,0.95) 0%, rgba(255,243,235,0) 68%)" }}
           />
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute top-16 right-[6%] h-60 w-60 rounded-full bg-accent-50/70 blur-3xl"
+            className="pointer-events-none absolute top-16 right-[6%] h-60 w-60 rounded-full"
+            style={{ background: "radial-gradient(circle, rgba(255,242,234,0.75) 0%, rgba(255,242,234,0) 70%)" }}
           />
 
           <Container className="relative">
@@ -264,7 +268,7 @@ export function Hero({
                         src={avatar.src}
                         alt={avatar.alt}
                         fill
-                        quality={90}
+                        quality={75}
                         sizes="40px"
                         className="object-cover object-top"
                       />
@@ -276,7 +280,7 @@ export function Hero({
                         src={image}
                         alt="Emotional support pet"
                         fill
-                        quality={90}
+                        quality={75}
                         sizes="40px"
                         className="object-cover"
                       />
