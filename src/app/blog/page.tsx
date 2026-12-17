@@ -43,6 +43,7 @@ export default async function BlogHubPage() {
                   src={featured.image}
                   alt={featured.title}
                   fill
+                  quality={95}
                   className="object-cover"
                   sizes="(max-width: 1024px) 100vw, 50vw"
                   priority

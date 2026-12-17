@@ -25,6 +25,15 @@ export function organizationSchema() {
     name: SITE.legalName,
     url: SITE.url,
     email: SITE.email,
+    telephone: SITE.phoneTel,
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: SITE.streetAddress,
+      addressLocality: SITE.addressLocality,
+      addressRegion: SITE.addressRegion,
+      postalCode: SITE.postalCode,
+      addressCountry: "US",
+    },
     areaServed: { "@type": "State", name: "Texas" },
   };
 }

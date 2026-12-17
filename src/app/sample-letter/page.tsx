@@ -106,7 +106,7 @@ export default function SampleLetterPage() {
 
       <ArticleLayout
         toc={TOC}
-        tocImage={{ src: "/images/Therapist Review.webp", alt: "Licensed therapist reviewing an ESA letter" }}
+        tocImage={{ src: "/images/hd/doc-sign.jpg", alt: "Licensed therapist reviewing an ESA letter" }}
         related={RELATED}
         author={{
           name: "Gaurav Patel",

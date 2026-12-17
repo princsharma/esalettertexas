@@ -164,7 +164,7 @@ export function SimpleStepsCascade() {
                   src={item.image}
                   alt={item.alt}
                   fill
-                  quality={75}
+                  quality={95}
                   sizes="(max-width: 767px) 92vw, 33vw"
                   className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                 />

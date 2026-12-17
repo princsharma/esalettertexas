@@ -90,6 +90,7 @@ export default function TexasRights() {
                       src={card.image}
                       alt={card.label}
                       fill
+                      quality={95}
                       sizes="(max-width: 1024px) 100vw, 45vw"
                       className={`object-cover transition-transform duration-700 ease-out ${
                         isActive ? "scale-100" : "scale-105 group-hover:scale-100"

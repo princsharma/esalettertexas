@@ -90,7 +90,7 @@ export default function HowToGetAnEsaLetterPage() {
 
       <ArticleLayout
         toc={TOC}
-        tocImage={{ src: "/images/Take the Assessment.webp", alt: "Taking the online ESA assessment" }}
+        tocImage={{ src: "/hero/ESALetterHero.webp", alt: "Taking the online ESA assessment" }}
         related={RELATED}
         author={{
           name: "Leslie K. Gamble",
@@ -136,6 +136,7 @@ export default function HowToGetAnEsaLetterPage() {
                       src={step.image}
                       alt={step.title}
                       fill
+                      quality={95}
                       sizes="(max-width: 640px) 100vw, 16rem"
                       className="object-cover transition-transform duration-500 group-hover:scale-105"
                     />

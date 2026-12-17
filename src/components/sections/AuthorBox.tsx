@@ -23,6 +23,7 @@ export function AuthorBox({
             alt={name}
             width={56}
             height={56}
+            quality={95}
             className="h-full w-full object-cover"
           />
         )}

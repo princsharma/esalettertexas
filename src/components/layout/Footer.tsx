@@ -109,12 +109,27 @@ export function Footer() {
                     {HEADER_CTA_LABEL}
                   </Button>
                 </div>
-                <a
-                  href={`mailto:${SITE.email}`}
-                  className="mt-4 inline-flex text-sm font-semibold text-brand-700 hover:text-brand-800"
-                >
-                  {SITE.email}
-                </a>
+                <address className="mt-4 space-y-1.5 text-sm not-italic text-neutral-600">
+                  <a
+                    href={`tel:${SITE.phoneTel}`}
+                    className="block font-semibold text-brand-700 hover:text-brand-800"
+                  >
+                    {SITE.phoneDisplay}
+                  </a>
+                  <p>
+                    {SITE.streetAddress}
+                    <br />
+                    {SITE.addressLocality}, {SITE.addressRegion} {SITE.postalCode}
+                    <br />
+                    {SITE.addressCountry}
+                  </p>
+                  <a
+                    href={`mailto:${SITE.email}`}
+                    className="inline-flex font-semibold text-brand-700 hover:text-brand-800"
+                  >
+                    {SITE.email}
+                  </a>
+                </address>
               </div>
 
             </div>

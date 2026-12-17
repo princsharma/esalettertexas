@@ -23,6 +23,7 @@ export function SampleLetterViewer({
           src={imageSrc}
           alt={imageAlt}
           fill
+          quality={95}
           sizes="(max-width: 768px) 100vw, 448px"
           className="object-cover transition-transform duration-500 group-hover:scale-105"
         />

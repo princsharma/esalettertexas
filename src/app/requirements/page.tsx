@@ -75,7 +75,7 @@ export default function RequirementsPage() {
 
       <ArticleLayout
         toc={TOC}
-        tocImage={{ src: "/images/Hb 4164 expla.webp", alt: "Texas HB 4164 ESA letter requirements" }}
+        tocImage={{ src: "/images/residential_lease_keys.webp", alt: "Texas HB 4164 ESA letter requirements" }}
         related={RELATED}
         author={{
           name: "Robert Staaf",
@@ -138,6 +138,7 @@ export default function RequirementsPage() {
               src="/images/residential_lease_keys.webp"
               alt="Lease papers and apartment keys"
               fill
+              quality={95}
               sizes="(max-width: 1024px) 100vw, 48rem"
               className="object-cover"
             />

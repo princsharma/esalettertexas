@@ -152,8 +152,9 @@ export default async function BlogPostPage({ params }: PageProps) {
                 src={post.image}
                 alt={post.title}
                 fill
+                quality={95}
                 className="object-cover"
-                sizes="(max-width: 768px) 100vw, 768px"
+                sizes="(max-width: 1280px) 92vw, 1120px"
                 priority
               />
             </div>

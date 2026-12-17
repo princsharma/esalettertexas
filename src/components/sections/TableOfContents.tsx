@@ -46,6 +46,7 @@ export function TableOfContents({
               src={image.src}
               alt={image.alt}
               fill
+              quality={95}
               sizes="(max-width: 640px) 100vw, 11rem"
               className="object-cover"
             />

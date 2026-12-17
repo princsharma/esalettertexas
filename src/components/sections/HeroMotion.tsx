@@ -360,12 +360,12 @@ export function HeroCurvedMarquee() {
                 src={photo.src}
                 alt={i < PANORAMA_PHOTOS.length ? photo.alt : ""}
                 fill
-                quality={75}
+                quality={95}
                 preload={i === 0}
                 {...(i === 0
                   ? {}
                   : { loading: "eager" as const, fetchPriority: "low" as const })}
-                sizes="(max-width: 767px) 160px, 280px"
+                sizes="(max-width: 639px) 290px, (max-width: 767px) 360px, 420px"
                 className="object-cover"
               />
               <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/15 via-transparent to-transparent" />
