@@ -82,7 +82,7 @@ export function Footer() {
                 <Link href="/" className="inline-flex items-center" aria-label="ESA Letter Texas, home">
                   <div className="relative h-12 w-[165px] flex-none">
                     <Image
-                      src="/hero/ESALetterLogo.jpg"
+                      src="/hero/ESALetterLogo.png"
                       alt="ESA Letter Texas"
                       fill
                       sizes="165px"

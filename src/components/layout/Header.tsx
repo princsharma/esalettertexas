@@ -26,7 +26,7 @@ function Logo() {
     >
       <div className="relative h-9 w-[116px] flex-none transition-transform duration-300 ease-out group-hover:scale-[1.02] lg:h-10 lg:w-[132px] xl:h-11 xl:w-[148px]">
         <Image
-          src="/hero/ESALetterLogo.jpg"
+          src="/hero/ESALetterLogo.png"
           alt="ESA Letter Texas"
           fill
           sizes="(max-width: 1280px) 132px, 148px"
