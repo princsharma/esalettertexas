@@ -53,7 +53,6 @@ function LicenseRow({ label, value }: { label: string; value: string }) {
 export function TherapistProfilePage({ member }: { member: TeamMember }) {
   const focusCount = String(member.profileFocusAreas.length);
   const firstName = member.name.split(/[,\s]/)[0];
-  const statesCount = member.licensedIn.replace(" States", "");
   const needsCredentialSuffix = !member.name.includes(member.credential);
 
   return (
@@ -102,7 +101,7 @@ export function TherapistProfilePage({ member }: { member: TeamMember }) {
 
             <div className="animate-hero-3 mt-6 grid grid-cols-3 gap-3 sm:max-w-md">
               {[
-                { v: statesCount, l: "States" },
+                { v: member.licensedIn, l: "Jurisdiction" },
                 { v: focusCount, l: "Focus Areas" },
                 { v: member.credential, l: "License" },
               ].map((chip) => (
@@ -178,7 +177,7 @@ export function TherapistProfilePage({ member }: { member: TeamMember }) {
                         clipRule="evenodd"
                       />
                     </svg>
-                    Verified
+                    TX license
                   </span>
 
                   {/* Signature PawCare floating white footer pill */}
@@ -193,7 +192,7 @@ export function TherapistProfilePage({ member }: { member: TeamMember }) {
                         {member.name}
                       </p>
                       <p className="truncate font-ui text-xs text-neutral-500">
-                        {member.licensedIn} · Telehealth ESA Reviews
+                        Texas license printed on the letter
                       </p>
                     </div>
                   </div>
@@ -208,7 +207,7 @@ export function TherapistProfilePage({ member }: { member: TeamMember }) {
       <section className="bg-background py-8 sm:py-10">
         <Container>
           <div className="grid grid-cols-2 gap-4 lg:grid-cols-4 lg:gap-5">
-            <StatCard value={statesCount} label="States licensed" />
+            <StatCard value={member.licensedIn} label="Letter jurisdiction" />
             <StatCard value={focusCount} label="Specialization areas" />
             <StatCard value={member.credential} label="Clinical credentials" />
             <StatCard value="24–48 Hr" label="Typical turnaround" />
@@ -288,7 +287,7 @@ export function TherapistProfilePage({ member }: { member: TeamMember }) {
           <SectionIntro
             eyebrow="Credentials"
             title="License & states served"
-            description="License type and practice details appear on signed letters. State list reflects active telehealth authority at time of review."
+            description="This Texas site lists Texas as the jurisdiction for housing letters. The license number is printed on the signed letter. Look that number up with the Texas Behavioral Health Executive Council, or the Texas Medical Board for a physician."
           />
           <div className="mt-10 grid gap-6 lg:grid-cols-2">
             <div className="rounded-2xl border border-brand-200 border-b-[3px] border-b-brand-600 bg-background/50 p-6 shadow-card sm:p-8">
@@ -300,7 +299,29 @@ export function TherapistProfilePage({ member }: { member: TeamMember }) {
                 <LicenseRow label="Full title" value={member.license.fullTitle} />
                 <LicenseRow label="Practice level" value={member.license.practiceLevel} />
                 <LicenseRow label="Experience" value={member.license.experience} />
+                <LicenseRow label="Jurisdiction on this site" value="Texas" />
               </div>
+              <p className="mt-4 text-sm leading-relaxed text-neutral-600">
+                The license number is printed on the letter, not replaced by a registry ID. Mental health licenses:{" "}
+                <a
+                  className="font-semibold text-brand-700 underline underline-offset-2"
+                  href="https://www.bhec.texas.gov/verify-a-license/index.html"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Texas Behavioral Health Executive Council
+                </a>
+                . Physicians:{" "}
+                <a
+                  className="font-semibold text-brand-700 underline underline-offset-2"
+                  href="https://profile.tmb.state.tx.us/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Texas Medical Board
+                </a>
+                .
+              </p>
             </div>
 
             <div className="rounded-2xl border border-brand-200 border-b-[3px] border-b-brand-600 bg-background/50 p-6 shadow-card sm:p-8">
