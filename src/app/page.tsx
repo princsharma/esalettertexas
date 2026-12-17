@@ -41,7 +41,7 @@ export default function Home() {
         image={HERO_IMAGES.esaLetterHero}
         eyebrow="Texas · Licensed Therapists"
         title="ESA Letter Texas"
-        subhead="Get a legitimate Emotional Support Animal letter, reviewed by a licensed Texas therapist, online, confidential, and ready in as little as 24 hours."
+        subhead="Get a legitimate Emotional Support Animal letter after a Texas-licensed clinician completes your evaluation. Confidential intake online. A letter is issued only when it is clinically appropriate."
         ctaLabel="Apply Now"
         ctaHref={TEXAS_SURVEY_URL}
         secondaryCtaLabel="See how it works"
