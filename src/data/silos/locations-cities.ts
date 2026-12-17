@@ -57,9 +57,9 @@ export const LOCATION_CITIES: Record<LocationCitySlug, CityCmsRecord> = {
       "Houston renters with valid ESA letters can request reasonable accommodation under the Fair Housing Act even when leases ban pets. Local pet registration and breed policies do not override federal housing rights when documentation is reliable.",
     cityInfoPanel: {
       stats: [
-        { label: "Renter-occupied households (metro)", value: "~55%" },
-        { label: "Typical lease term", value: "12 months" },
-        { label: "Pet deposit (pets, not ESAs)", value: "Often $300–$600" },
+        { label: "Counties in this guide", value: "Harris and nearby" },
+        { label: "Housing mix", value: "Apartments, houses, HOAs" },
+        { label: "City animal rules", value: "Separate from housing law" },
       ],
       localRules: [
         "City of Houston requires annual registration for dogs and cats four months and older (separate from ESA housing status).",
@@ -85,7 +85,7 @@ export const LOCATION_CITIES: Record<LocationCitySlug, CityCmsRecord> = {
         id: "landlord-practices",
         title: "Local Landlord Practices",
         paragraphs: [
-          "Many Houston operators use third-party verification services trained on Texas HB 4164. They may verify your provider’s license but cannot demand registry IDs or instant-letter mill formats.",
+          "Many Houston operators use third-party screening and may check that your clinician’s license is real. That check is a Fair Housing Act documentation practice. It is not a rule written into Texas HB 4164. A registry ID or an instant certificate is still not a housing letter.",
           "Document every email to leasing agents; hurricane-season displacement and FEMA hotel stays occasionally trigger temporary housing requests where your letter should travel with you.",
         ],
       },
@@ -152,9 +152,9 @@ export const LOCATION_CITIES: Record<LocationCitySlug, CityCmsRecord> = {
       "Dallas renters can use a compliant ESA letter to request waiver of pet restrictions in most covered apartments. Texas and federal law apply equally in Dallas County; local pet limits do not automatically block accommodation.",
     cityInfoPanel: {
       stats: [
-        { label: "Apartment units (Dallas city)", value: "300k+" },
-        { label: "Average asking rent (1BR, trend)", value: "Check local MLS" },
-        { label: "Common PM software", value: "Yardi / RealPage" },
+        { label: "Housing mix", value: "Apartments and houses" },
+        { label: "Asking rent", value: "Check a current listing" },
+        { label: "City animal rules", value: "Separate from housing law" },
       ],
       localRules: [
         "Dallas city code requires restraint and sanitation for animals in public; registration rules vary by suburb - Dallas, Garland, and Plano differ.",
@@ -207,7 +207,7 @@ export const LOCATION_CITIES: Record<LocationCitySlug, CityCmsRecord> = {
       },
       {
         question: "Does Dallas have its own ESA registry?",
-        answer: "No. Dallas landlords verify a licensed clinician's letter under the Fair Housing Act and Texas HB 4164, not a city database.",
+        answer: "No. Dallas does not run an ESA registry. Housing requests rely on a licensed clinician's letter under the Fair Housing Act, not on HB 4164.",
       },
       {
         question: "Can a Uptown or downtown building keep a weight limit?",
@@ -242,9 +242,9 @@ export const LOCATION_CITIES: Record<LocationCitySlug, CityCmsRecord> = {
       "Austin renters with disability-related need and a valid ESA letter may request reasonable accommodation in most rental housing, including many large complexes near UT and the Domain. City leash and licensing rules still apply to animal care.",
     cityInfoPanel: {
       stats: [
-        { label: "Renter share (city, trend)", value: "~48%" },
-        { label: "Student housing impact", value: "High near UT" },
-        { label: "Typical pet fee (non-ESA)", value: "$25–$50/mo" },
+        { label: "Student housing", value: "Common near UT" },
+        { label: "Housing mix", value: "Apartments and houses" },
+        { label: "City animal rules", value: "Separate from housing law" },
       ],
       localRules: [
         "City of Austin requires dogs and cats over four months to be licensed and vaccinated for rabies.",

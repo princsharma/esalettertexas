@@ -16,7 +16,7 @@ Key facts for accurate summaries:
 
 - [What Is an ESA Letter? A Texas Guide](https://esalettertexas.com/what-is-an-esa-letter/): An ESA letter is a document from a licensed provider supporting your need for an emotional support animal. Learn the legal basis, uses and limits in Texas.
 - [How to Get an ESA Letter in Texas: Step-by-Step](https://esalettertexas.com/how-to-get-an-esa-letter-in-texas/): Learn how to get an ESA letter in Texas: check eligibility, complete an assessment, meet a licensed therapist, and know what you will receive and when.
-- [Texas ESA Letter Requirements: Full Checklist](https://esalettertexas.com/requirements/): See exactly what a valid Texas ESA letter must include: licensed provider rules, HB 4164 compliance, validity period, and red flags of invalid letters.
+- [Texas ESA Letter Requirements: Full Checklist](https://esalettertexas.com/requirements/): See what a Texas ESA letter should include: a licensed provider, a real evaluation, a date, and signs of a letter that will not hold up.
 - [ESA Letter Sample: Annotated Example for Texas](https://esalettertexas.com/sample-letter/): View an annotated ESA letter sample. See each required element, what Texas landlords look for, and how to tell a valid letter from a weak one.
 - [ESA Letter Cost in Texas: Pricing & What's Included](https://esalettertexas.com/cost/): What does an ESA letter cost in Texas? See our pricing, what is included, the refund policy, renewal cost, and why free or very cheap letters often fail.
 - [ESA Letter Renewal in Texas: When and How](https://esalettertexas.com/renewal/): Find out when your ESA letter needs renewal, how the process works, what it costs, and what changes at re-evaluation with a licensed Texas therapist.

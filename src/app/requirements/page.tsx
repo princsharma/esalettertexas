@@ -20,7 +20,7 @@ export const metadata = pageMetadata("/requirements/");
 const TOC: TocItem[] = [
   { id: "mandatory-elements", label: "Mandatory elements checklist" },
   { id: "licensed-provider-rules", label: "Licensed provider rules" },
-  { id: "hb-4164-compliance", label: "HB 4164 compliance" },
+  { id: "hb-4164-compliance", label: "What HB 4164 does" },
   { id: "validity-period", label: "Validity period" },
   { id: "red-flags", label: "Red flags of invalid letters" },
   { id: "faq", label: "FAQ" },
@@ -30,7 +30,7 @@ const FAQS: FaqItem[] = [
   {
     question: "Can my landlord require a specific form for my ESA letter?",
     answer:
-      "Landlords can ask that your documentation come from a licensed provider and confirm a disability-related need, but under the FHA and HB 4164 they generally can't force you onto a proprietary form as the only acceptable format.",
+      "Under the Fair Housing Act, landlords can ask that documentation come from a licensed provider and confirm a disability-related need. HB 4164 does not add a rule about proprietary forms.",
   },
   {
     question: "Does the letter need to state my exact diagnosis?",
@@ -125,18 +125,18 @@ export default function RequirementsPage() {
           />
         </div>
 
-        <ArticleSection id="hb-4164-compliance" index={3} title="HB 4164 Compliance">
+        <ArticleSection id="hb-4164-compliance" index={3} title="What HB 4164 Does">
           <p>
-            Texas House Bill 4164 works alongside the federal Fair Housing Act to regulate
-            assistance-animal documentation in the state. It limits what a landlord can demand
-            from a tenant requesting an accommodation, and it introduced penalties for
-            submitting fraudulent documentation, which is exactly why a real clinical
-            evaluation matters more than a fast turnaround.
+            Texas HB 4164, effective September 1, 2023, amended Human Resources Code §121.006.
+            It is a misdemeanor to represent an animal as a trained assistance or service animal
+            when it is not. It does not set ESA letter standards, limit Fair Housing Act document
+            requests, or regulate telehealth. A housing letter still depends on a real evaluation
+            by a licensed clinician.
           </p>
           <div className="relative mt-2 aspect-[16/7] w-full overflow-hidden rounded-card shadow-card">
             <Image
               src="/images/residential_lease_keys.webp"
-              alt="HB 4164 explained for Texas ESA letter compliance"
+              alt="Lease papers and apartment keys"
               fill
               sizes="(max-width: 1024px) 100vw, 48rem"
               className="object-cover"

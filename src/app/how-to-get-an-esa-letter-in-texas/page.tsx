@@ -156,7 +156,7 @@ export default function HowToGetAnEsaLetterPage() {
         <div className="!mt-0 not-prose">
           <CtaBand
             title="Start Your Assessment Today"
-            subhead="Most clients qualify in minutes and hear back from a licensed therapist within a day."
+            subhead="A licensed therapist reviews your assessment and decides whether a letter is appropriate. Most reviewed letters are ready within 24–48 hours."
             ctaLabel="Apply Now"
             ctaHref={TEXAS_SURVEY_URL}
           />
@@ -213,7 +213,7 @@ export default function HowToGetAnEsaLetterPage() {
       <CtaBand
         id="final-cta"
         title="Ready to Get Your ESA Letter?"
-        subhead="Start your confidential assessment today. Most clients qualify in minutes."
+        subhead="Start a confidential assessment. A licensed clinician decides whether a letter is appropriate. Most reviewed letters are ready within 24–48 hours."
         ctaLabel="Apply Now"
         ctaHref={TEXAS_SURVEY_URL}
         showLetter

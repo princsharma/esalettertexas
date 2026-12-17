@@ -65,11 +65,6 @@ export const CITIES: SiloCard[] = [
     description: "ESA letter guidance and local housing rules for Fort Worth renters.",
     href: "/locations/fort-worth/",
   },
-  {
-    title: "El Paso",
-    description: "ESA letter guidance and local housing rules for El Paso renters.",
-    href: "/locations/",
-  },
 ];
 
 export const FAQS: FaqItem[] = [

@@ -2,6 +2,7 @@ import type { NextConfig } from "next";
 import { REDIRECT_MAP } from "./src/data/redirects";
 
 const nextConfig: NextConfig = {
+  trailingSlash: true,
   async redirects() {
     return REDIRECT_MAP.map((r) => ({
       source: r.source,

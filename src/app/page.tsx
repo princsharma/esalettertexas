@@ -30,7 +30,6 @@ const CITY_ICONS: Record<string, string> = {
   Dallas: "/icons/dallas.webp",
   "San Antonio": "/icons/san antonio.webp",
   "Fort Worth": "/icons/forth worth.webp",
-  "El Paso": "/icons/el paso.webp",
 };
 
 export default function Home() {
@@ -68,7 +67,7 @@ export default function Home() {
       <div id="apply" className="scroll-mt-24">
         <CtaBand
           title="Ready to Get Your ESA Letter?"
-          subhead="Start your confidential assessment today. Most clients qualify in minutes."
+          subhead="Start a confidential assessment. A licensed clinician decides whether a letter is appropriate. Most reviewed letters are ready within 24–48 hours."
           ctaHref={TEXAS_SURVEY_URL}
           showLetter
         />

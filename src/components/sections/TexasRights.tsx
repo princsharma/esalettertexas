@@ -29,7 +29,7 @@ const RIGHTS_CARDS = [
     label: "HB 4164 Explained",
     eyebrow: "Texas State Law",
     description:
-      "Texas's own statute defining legitimate clinical evaluations and protecting tenants and landlords against fraudulent certificates.",
+      "A 2023 misdemeanor for representing an animal as a trained assistance or service animal when it is not. It does not set ESA letter rules.",
     image: "/images/residential_lease_keys.webp",
   },
 ];
@@ -57,7 +57,7 @@ export default function TexasRights() {
           <SectionHeading
             eyebrow="Know Your Rights"
             title="Your ESA Housing Rights in Texas"
-            subhead="Texas ESA owners are protected under the federal Fair Housing Act and Texas HB 4164. Select a guide below to explore your protections."
+            subhead="Housing accommodations for emotional support animals come from the federal Fair Housing Act. Texas HB 4164 is a separate misdemeanor about misrepresenting a trained assistance or service animal."
             align="center"
             tone="light"
           />

@@ -124,7 +124,7 @@ export function CtaBand({
                     </svg>
                   </div>
                   <p className="mt-1.5 text-xs leading-relaxed text-neutral-500 sm:text-sm">
-                    Reviewed and signed by S. Alvarez, LPC, licensed to practice in Texas.
+                    Sample layout only. Not a letter from a clinician on this site.
                   </p>
                   <p className="mt-5 text-sm leading-relaxed text-neutral-600 sm:mt-7">
                     This letter confirms that the above-named client is currently under my care and
@@ -138,7 +138,7 @@ export function CtaBand({
                         <div className="flip-card-face flip-card-front h-full w-full overflow-hidden rounded-full ring-2 ring-brand-200">
                           <Image
                             src={HERO_IMAGES.therapist}
-                            alt="Licensed reviewing therapist"
+                            alt=""
                             fill
                             sizes="80px"
                             className="object-cover"
@@ -158,9 +158,9 @@ export function CtaBand({
                     </div>
                     <div>
                       <p className="font-display text-xl italic leading-none text-brand-700 sm:text-2xl">
-                        S. Alvarez
+                        Sample signature
                       </p>
-                      <p className="mt-1.5 text-xs text-neutral-500">Licensed Therapist, LPC</p>
+                      <p className="mt-1.5 text-xs text-neutral-500">Clinician name and license</p>
                     </div>
                   </div>
 

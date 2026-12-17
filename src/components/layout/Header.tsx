@@ -22,12 +22,12 @@ function Logo() {
     <Link
       href="/"
       className="group relative flex shrink-0 items-center"
-      aria-label="My ESA Therapist, home"
+      aria-label="ESA Letter Texas, home"
     >
       <div className="relative h-9 w-[116px] flex-none transition-transform duration-300 ease-out group-hover:scale-[1.02] lg:h-10 lg:w-[132px] xl:h-11 xl:w-[148px]">
         <Image
           src="/hero/ESALetterLogo.jpg"
-          alt="My ESA Therapist"
+          alt="ESA Letter Texas"
           fill
           sizes="(max-width: 1280px) 132px, 148px"
           className="object-contain object-left"

@@ -77,8 +77,8 @@ export default function RenewalPage() {
         tocImage={{ src: "/images/hd/home-keys.jpg", alt: "Receiving a renewed ESA letter" }}
         related={RELATED}
         author={{
-          name: "Gaurav Patel, MD",
-          credentials: "FMP",
+          name: "Gaurav Patel",
+          credentials: "MD",
           licenseState: "Texas",
           reviewedDate: "September 2026",
           avatarSrc: "/doctors/-dr-gaurav-patel.webp",

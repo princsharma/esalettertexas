@@ -36,7 +36,7 @@ export const REVIEWS: readonly ReviewItem[] = [
       "I appreciated speaking with an actual licensed Texas therapist instead of an instant bot. The letter included every required license detail my Houston property manager asked to verify.",
     badge: "Fair Housing Aligned",
     avatar: "/images/hd/cat-hug.jpg",
-    avatarAlt: "Resident holding an emotional support cat in Houston",
+    avatarAlt: "Cat held close to a person",
     ratingValue: 5,
   },
   {
@@ -63,7 +63,7 @@ export const REVIEWS: readonly ReviewItem[] = [
     author: "Priya N.",
     location: "Fort Worth, TX · Cat ESA",
     quote:
-      "My HOA requested additional verification details for my indoor cat. Support helped coordinate confirmation quickly and answered all my HB 4164 questions clearly.",
+      "My HOA requested additional verification details for my indoor cat. Support helped coordinate confirmation quickly and answered my housing-documentation questions clearly.",
     badge: "Landlord Support",
     avatar: "/images/hd/cat-bandana.jpg",
     avatarAlt: "Indoor emotional support cat wearing a bandana",
@@ -71,12 +71,12 @@ export const REVIEWS: readonly ReviewItem[] = [
   },
   {
     author: "Caleb H.",
-    location: "El Paso, TX · Dog ESA",
+    location: "El Paso, TX · Cat ESA",
     quote:
       "Warm, respectful clinical process from intake to final PDF. Having a real Texas mental health professional review my history gave me real peace of mind.",
     badge: "Licensed TX Clinician",
     avatar: "/images/hd/cat-ginger.jpg",
-    avatarAlt: "Ginger emotional support cat at home in Texas",
+    avatarAlt: "Ginger cat",
     ratingValue: 5,
   },
 ] as const;

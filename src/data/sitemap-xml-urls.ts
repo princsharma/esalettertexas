@@ -1,6 +1,7 @@
 /**
  * Indexable URLs for `/sitemap.xml` — matches approved export (lastmod 2026-10-26).
- * Excludes noindex routes (privacy, terms), utility pages, therapist profiles, and blog posts.
+ * Excludes noindex routes (privacy, terms), utility pages, and therapist profiles.
+ * Individual blog posts are appended in `src/app/sitemap.ts`.
  */
 export const SITEMAP_XML_LASTMOD = "2026-10-26";
 
