@@ -1272,6 +1272,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
           {
             id: "sample-email",
             title: "Sample ESA Accommodation Request Email",
+            variant: "callout",
             paragraphs: [
               "Subject: Request for Reasonable Accommodation – Emotional Support Animal",
               "Dear Property Manager,",

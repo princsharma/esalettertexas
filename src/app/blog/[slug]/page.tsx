@@ -153,7 +153,7 @@ export default async function BlogPostPage({ params }: PageProps) {
                 alt={post.title}
                 fill
                 quality={95}
-                className="object-cover"
+                className="object-cover object-[center_20%]"
                 sizes="(max-width: 1280px) 92vw, 1120px"
                 priority
               />
@@ -178,14 +178,31 @@ export default async function BlogPostPage({ params }: PageProps) {
                   <RichParagraph key={i} text={p} />
                 ))}
                 {section.table && <BlogTable table={section.table} />}
-                {section.subsections?.map((sub) => (
-                  <div key={sub.id} id={sub.id} className="scroll-mt-24">
-                    <h3>{sub.title}</h3>
-                    {sub.paragraphs.map((p, i) => (
-                      <RichParagraph key={i} text={p} />
-                    ))}
-                  </div>
-                ))}
+                {section.subsections?.map((sub) =>
+                  sub.variant === "callout" ? (
+                    <div
+                      key={sub.id}
+                      id={sub.id}
+                      className="not-prose my-6 scroll-mt-24 rounded-card border border-brand-200 border-l-4 border-l-brand-600 bg-brand-50/70 p-5 sm:p-6"
+                    >
+                      <h3 className="font-display text-lg font-bold text-neutral-900 sm:text-xl">
+                        {sub.title}
+                      </h3>
+                      <div className="mt-3 space-y-2.5 text-sm leading-relaxed text-neutral-700 sm:text-base [&_a]:font-semibold [&_a]:text-brand-700 [&_a]:underline">
+                        {sub.paragraphs.map((p, i) => (
+                          <RichParagraph key={i} text={p} />
+                        ))}
+                      </div>
+                    </div>
+                  ) : (
+                    <div key={sub.id} id={sub.id} className="scroll-mt-24">
+                      <h3>{sub.title}</h3>
+                      {sub.paragraphs.map((p, i) => (
+                        <RichParagraph key={i} text={p} />
+                      ))}
+                    </div>
+                  ),
+                )}
               </section>
             ))}
             {post.faqs && post.faqs.length > 0 && (
