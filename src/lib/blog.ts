@@ -4,7 +4,6 @@ import { BLOG_POSTS } from "@/data/blog/posts";
 import type { BlogPostRecord } from "@/data/blog/types";
 
 export const BLOG_POSTS_PER_PAGE = 12;
-export const BLOG_HUB_POSTS_PER_PAGE = 8;
 
 export function getAllCategories(): BlogCategory[] {
   return BLOG_CATEGORIES;
@@ -96,9 +95,12 @@ export function getPostsForCategoryArchive(categorySlug: string, page = 1) {
   return paginatePosts(filtered, page, BLOG_POSTS_PER_PAGE);
 }
 
-export function getPostsForHub(page = 1) {
-  const sorted = sortNewest(BLOG_POSTS);
-  return paginatePosts(sorted, page, BLOG_HUB_POSTS_PER_PAGE);
+/** Hub posts newest first, without the featured post so its photo is not shown twice. */
+export function getHubPosts(): BlogPost[] {
+  const featuredSlug = getFeaturedPost().slug;
+  return sortNewest(BLOG_POSTS)
+    .filter((post) => post.slug !== featuredSlug)
+    .map(toBlogCard);
 }
 
 export function countWords(post: BlogPostRecord): number {
@@ -139,9 +141,10 @@ export function hrefMatchesSiloRoots(href: string, allowedPillarHrefs: string[])
   });
 }
 
-/** M7 / T8: category archive URL from a post list (first post’s category). */
+/** Category archive when every post shares one category; otherwise the blog index. */
 export function resolveViewAllHref(posts: BlogPost[]): string {
-  const slug = posts[0]?.categorySlug;
+  const slugs = new Set(posts.map((post) => post.categorySlug).filter(Boolean));
+  const slug = slugs.size === 1 ? [...slugs][0] : undefined;
   if (slug && getCategoryBySlug(slug)) {
     return categoryArchiveHref(slug);
   }

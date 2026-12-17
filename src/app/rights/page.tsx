@@ -93,16 +93,17 @@ export default function RightsPillarPage() {
 
         <ArticleSection id="hb-4164-overview" index={3} title="HB 4164 Overview">
           <p>
-            Texas HB 4164 adds state-level guardrails: penalties for fraudulent letters and limits on
-            documentation fishing expeditions. It does not cancel valid accommodations. Renters still
-            need a real clinical relationship and a dated letter on provider letterhead.
+            Texas HB 4164, effective September 1, 2023, is a misdemeanor for representing an animal
+            as a trained assistance or service animal when it is not. It does not set ESA letter
+            rules or limit what a landlord may ask for under the Fair Housing Act. Housing requests
+            still need a real clinical evaluation and a dated letter.
           </p>
           <p>
-            Read the full breakdown in{" "}
+            Read the enrolled-bill summary in{" "}
             <a href="/rights/hb-4164-explained/" className="font-semibold text-brand-700 hover:text-brand-800">
               Texas HB 4164 Explained
-            </a>{" "}
-            and avoid registry sites that HB 4164 was partly designed to discourage.
+            </a>
+            . Registry cards are not housing documentation under the Fair Housing Act.
           </p>
         </ArticleSection>
 

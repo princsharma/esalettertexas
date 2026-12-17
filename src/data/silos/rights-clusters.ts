@@ -152,17 +152,17 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
     slug: "hb-4164-explained",
     metaTitle: "Texas HB 4164 Explained | ESA Letter Texas",
     metaDescription:
-      "What Texas HB 4164 says about ESA documentation, fraud penalties, and how it affects valid ESA letters for renters.",
+      "What Texas HB 4164 actually changed: a misdemeanor for misrepresenting a trained assistance or service animal. It does not set ESA letter rules.",
     heroTitle: "Texas HB 4164 Explained",
     heroSubhead:
-      "Texas added state-level rules for assistance-animal documentation and penalties for fraudulent letters.",
+      "The 2023 law raises the penalty for representing an animal as a trained assistance or service animal when it is not.",
     quickAnswer:
-      "Texas HB 4164 limits what landlords can demand for assistance-animal documentation and creates state penalties for knowingly using fraudulent ESA letters. Valid letters from licensed Texas providers who conduct a real evaluation remain the standard for housing accommodation.",
+      "Texas HB 4164 (effective September 1, 2023) amended Human Resources Code §121.006. It is a misdemeanor to intentionally or knowingly represent that an animal is an assistance animal or a service animal when the animal is not specially trained or equipped to help a person with a disability. In that chapter, those terms mean a trained canine. The bill does not set ESA letter standards, limit Fair Housing Act document requests, or regulate telehealth.",
     toc: [
       { id: "what-the-law-says", label: "What the law says" },
-      { id: "penalties-fraud", label: "Penalties for fraud" },
-      { id: "valid-letters", label: "How it affects valid letters" },
-      { id: "compliance-checklist", label: "Compliance checklist" },
+      { id: "penalties-fraud", label: "The penalty" },
+      { id: "valid-letters", label: "What it does not change" },
+      { id: "compliance-checklist", label: "What renters should still do" },
     ],
     tocImage: { src: "/images/your-rights-esa-bg.webp", alt: "Texas HB 4164 explained" },
     sections: [
@@ -170,64 +170,69 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
         id: "what-the-law-says",
         title: "What the Law Says",
         paragraphs: [
-          "House Bill 4164 aligns Texas practice with federal fair housing principles while targeting abuse of fake documentation. It clarifies documentation expectations and reinforces that only legitimate clinical relationships support an ESA letter.",
-          "The law does not remove FHA protections for renters with real disability-related needs. It mainly addresses bad-faith documentation and overly burdensome landlord demands that go beyond what fair housing rules allow.",
+          "House Bill 4164, from the 88th Texas Legislature, took effect September 1, 2023. It amended Human Resources Code §121.006. The offense is intentionally or knowingly representing that an animal is an assistance animal or a service animal when the animal is not specially trained or equipped to help a person with a disability.",
+          "In Chapter 121, “assistance animal” and “service animal” mean a canine that is specially trained or equipped to help a person with a disability. That is not the Fair Housing Act definition of an emotional support animal. The bill does not define clinical evaluations, limit what a landlord may request under the Fair Housing Act, or mention telehealth.",
         ],
       },
       {
         id: "penalties-fraud",
-        title: "Penalties for Fraud",
+        title: "The Penalty",
         paragraphs: [
-          "Knowingly presenting fraudulent assistance-animal documentation can trigger state penalties, including fines. That is separate from civil fair housing claims but shows Texas takes letter mills seriously.",
-          "Renters should avoid instant letters, registry bundles, and any provider who never conducts an individualized assessment.",
+          "The misdemeanor is punishable by a fine of not more than $1,000 and 30 hours of community service, to be completed in not more than one year. The community service is performed for a governmental entity or nonprofit that primarily serves persons with visual impairments or other disabilities, or for another organization at the court’s discretion.",
+          "The same section still allows seizure of an assistance or service animal that is habitually abused or neglected. Read the enrolled bill for the exact wording. This page is not legal advice.",
         ],
       },
       {
         id: "valid-letters",
-        title: "How It Affects Valid Letters",
+        title: "What It Does Not Change",
         paragraphs: [
-          "A valid letter still comes from a licensed professional who evaluates you and states, on letterhead, that you have a disability-related need for the animal. License number, date, and signature remain essential.",
-          "Landlords may verify licensure but cannot use HB 4164 as an excuse to reject every out-of-state license without a legitimate, case-specific reason.",
+          "Housing accommodations for emotional support animals still come from the federal Fair Housing Act, not from HB 4164. A housing letter is still a document from a licensed clinician who evaluated you. License number, date, and signature are what a property can check. HB 4164 does not create those requirements and does not cap them.",
+          "The bill also does not ban emotional support animals, create a state registry, or authorize a landlord to ignore a Fair Housing Act request.",
         ],
       },
       {
         id: "compliance-checklist",
-        title: "Compliance Checklist",
+        title: "What Renters Should Still Do",
         paragraphs: [
-          "Use a licensed provider with an active Texas license when possible. Keep your letter dated within the last year. Submit a written accommodation request with the letter attached.",
-          "Do not purchase registry IDs, vests, or certificates as proof - they are not required and often signal a scam.",
+          "Do not describe an emotional support animal as a service animal or as a trained assistance animal unless it actually has that training. That representation is the conduct §121.006 addresses.",
+          "For housing, use a licensed clinician who evaluates you, keep the letter dated, and send a written accommodation request. Registry cards, vests, and certificates are not required by the Fair Housing Act and do not replace a clinician’s letter.",
         ],
       },
     ],
     legalCallout: {
       title: "Texas statute",
       tone: "info",
-      body: "Texas HB 4164 (88th Legislature). Read the enrolled bill text for exact definitions and penalty sections. Consult an attorney for advice on a specific dispute.",
+      body: "Enrolled text: Texas HB 4164, 88th Legislature, effective September 1, 2023, amending Human Resources Code §121.006. Confirm the current statute before you rely on it, and talk with an attorney about a specific dispute.",
     },
     faqs: [
       {
         question: "Did HB 4164 ban ESAs in Texas?",
-        answer: "No. It regulates documentation and fraud; it does not eliminate reasonable accommodation rights under the FHA.",
+        answer:
+          "No. The bill is a criminal penalty for misrepresenting an animal as a trained assistance or service animal. It does not remove Fair Housing Act accommodation rights.",
       },
       {
-        question: "Do I need a Texas-only therapist?",
-        answer: "A Texas-licensed provider is the strongest choice for Texas housing. The evaluating clinician must be licensed in the jurisdiction where the assessment occurs.",
+        question: "Does HB 4164 set the rules for an ESA letter?",
+        answer:
+          "No. It does not define clinician evaluations, landlord paperwork limits, or telehealth. Housing letters are still judged under the Fair Housing Act and the clinician’s license.",
       },
       {
         question: "Does HB 4164 require a state registry?",
-        answer: "No. There is no official Texas ESA registry. The law is about documentation and fraud, not a card you buy.",
+        answer: "No. The bill does not create an ESA registry or a card you buy.",
       },
       {
-        question: "What penalties does the bill create?",
-        answer: "Knowingly using fraudulent assistance-animal documentation can lead to state penalties, including fines. A real evaluation is not fraud. A template that pretends a clinician saw you can be.",
+        question: "What penalty does the bill set?",
+        answer:
+          "A misdemeanor: a fine of not more than $1,000 and 30 hours of community service, for intentionally or knowingly representing that an untrained animal is an assistance or service animal under Human Resources Code Chapter 121.",
       },
       {
-        question: "Can a landlord reject every letter that is not on their form?",
-        answer: "If your letter already shows licensure and a disability-related need, ask what element is missing. HB 4164 limits how far a documentation demand should go.",
+        question: "Can a landlord reject a letter because of HB 4164?",
+        answer:
+          "The bill does not give landlords a new paperwork checklist. If a property denies a housing request, ask for the reason in writing and read it against the Fair Housing Act, not against HB 4164.",
       },
       {
         question: "Does a telehealth visit violate HB 4164?",
-        answer: "No. A remote visit can be a real evaluation. A download that is generated before any licensed clinician reviews you is the problem the statute targets.",
+        answer:
+          "The bill does not mention telehealth. Whether a remote evaluation is a real clinical visit is a licensing and care question, not a rule written in HB 4164.",
       },
     ],
     relatedSlugs: ["fair-housing-act", "fake-registries-warning", "landlord-denials"],

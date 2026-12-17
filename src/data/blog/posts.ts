@@ -99,8 +99,8 @@ export const BLOG_POSTS: BlogPostRecord[] = [
         id: "what-changed",
         title: "What HB 4164 changed for renters",
         paragraphs: [
-          "Texas House Bill 4164 is the state law people quote when a leasing office questions an emotional support animal letter. It did not cancel the Fair Housing Act, and it did not make assistance animals illegal in apartments. It set state rules around assistance-animal documentation and made fraudulent paperwork a problem with penalties, not just a rejected PDF.",
-          "For a renter with a real disability-related need, the practical change is scrutiny. Property managers are more willing to look at the license, the date, and whether anyone actually evaluated you. That is uncomfortable if you bought a same-day certificate. It is ordinary if your letter came from a licensed clinician after a visit that asked about your symptoms and daily functioning.",
+          "Texas House Bill 4164 took effect September 1, 2023. It amended Human Resources Code §121.006. It is a misdemeanor to intentionally or knowingly represent that an animal is an assistance animal or a service animal when the animal is not specially trained or equipped to help a person with a disability. In that chapter, those terms mean a trained canine. The bill did not cancel the Fair Housing Act, and it did not write the rules for an emotional support animal letter.",
+          "Leasing offices still look at the license, the date, and whether a clinician evaluated you. That scrutiny comes from fair housing practice and from years of template letters, not from a paperwork checklist in HB 4164. A same-day certificate is still a weak housing file. A letter from a licensed clinician after a real evaluation is the document housing law actually uses.",
           "Read the enrolled bill if you need the exact definitions and penalty language. This article is a renter's map, not a substitute for the statute or for advice on your lease. If a denial is already in writing, the rights guide on HB 4164 is the page to keep open while you decide whether to clarify the request or talk with a fair housing resource.",
           NOTE,
         ],
@@ -118,7 +118,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
         id: "valid-letters",
         title: "How the law treats a valid letter",
         paragraphs: [
-          "A valid letter still supports a reasonable accommodation request in housing covered by federal fair housing law. HB 4164 is about how documentation is supposed to work in Texas, including limits on what a landlord can demand, not a new rule that only one private company may issue letters. The clinician must be licensed. The evaluation must be about you.",
+          "A valid letter still supports a reasonable accommodation request in housing covered by federal fair housing law. HB 4164 does not set those documentation rules and does not limit what a landlord may ask for. The clinician must be licensed. The evaluation must be about you.",
           "Landlords remain allowed to confirm that the documentation relates to a disability-related need and that the provider is real. They are not entitled to your entire medical history as a condition of opening the email. If a portal demands diagnosis codes, session notes, and a proprietary form on top of a complete letter, ask what information is missing from the letter you already provided. Put that question in writing.",
           "Letters go stale in practice. Many communities want documentation from about the last twelve months, particularly at renewal or when you add an animal mid-lease. Plan the reassessment before the old date becomes the reason the application sits in a queue.",
         ],
@@ -137,8 +137,8 @@ export const BLOG_POSTS: BlogPostRecord[] = [
         id: "what-it-does-not-do",
         title: "What HB 4164 does not do",
         paragraphs: [
-          "The bill does not give ESAs public-access rights in restaurants and stores. It does not override a direct-threat analysis when a specific animal has bitten someone or destroyed a unit and no other accommodation would reduce that risk. It does not force a housing provider who is legally exempt from the Fair Housing Act to follow the Act. Exemptions are narrow and fact-specific. Do not guess that your building is exempt because the manager said so in the lobby.",
-          "It also does not require you to use a particular website, a state registry, or a landlord's in-house doctor. A licensed evaluating clinician is the standard. If you want the section-by-section version, use the HB 4164 guide, then come back here when you are ready to assemble the email.",
+          "The bill does not give emotional support animals public-access rights, and it does not set housing rules. It does not limit landlord document requests under the Fair Housing Act, regulate telehealth, create a registry, or ban emotional support animals in apartments. Direct-threat questions and Fair Housing Act exemptions are still federal housing issues, not sections of HB 4164.",
+          "It also does not require you to use a particular website or a landlord's in-house doctor. For housing, a licensed evaluating clinician is the standard under the Fair Housing Act. The section-by-section version of the Texas bill is on the HB 4164 guide.",
         ],
       },
       {
@@ -166,7 +166,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
         paragraphs: [
           "Property managers who mention HB 4164 are often trying to answer one question: is this provider licensed, and did they evaluate this tenant? You can answer that without handing over session notes. The letter should show the provider's name, credential, license number, and state. Texas licenses for psychologists, professional counselors, marriage and family therapists, and social workers are verifiable through the state boards that regulate those professions. Physicians are verifiable through the Texas Medical Board. You do not have to perform the lookup for the landlord, but you should know it succeeds before you rely on the PDF.",
           "A license from another state is a fact to discuss, not a slogan. Some providers are licensed in Texas and see patients by telehealth. Some letters come from clinicians who are not licensed here. Housing providers in Texas increasingly ask for a Texas license because that is the credential they can check against the fraud concerns the statute was written to address. If your clinician is not licensed in Texas, ask them whether the letter is the right document for a Texas lease before you submit it. Do not alter the state line yourself.",
-          "Telehealth is not the red flag. A missing evaluation is the red flag. A video visit that asks about symptoms, functioning, and whether an animal belongs in the care plan can be a real clinical encounter. A checkout page that generates a letter before any clinician sees your answers is not. HB 4164 does not ban remote care. It gives landlords and prosecutors a reason to look harder at documents that were never care.",
+          "Telehealth is not the red flag. A missing evaluation is the red flag. A video visit that asks about symptoms, functioning, and whether an animal belongs in the care plan can be a real clinical encounter. A checkout page that generates a letter before any clinician sees your answers is not. HB 4164 does not mention telehealth. Whether the visit was real care is a licensing question, separate from the misrepresentation offense in §121.006.",
           "When the lookup fails, replace the letter. Do not argue that the laminate should count instead. The deep-dive page on HB 4164 is the right next read if you need the bill's structure. This section is the renter's version: verify the license, send the letter, and keep the email that proves you did both.",
         ],
       },
@@ -312,7 +312,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
         id: "texas-overlay",
         title: "How Texas law sits on top",
         paragraphs: [
-          "HB 4164 is the state overlay renters hear about in Dallas and Houston leasing offices. It reinforces that fraudulent letters are not a strategy, and it limits how far a documentation demand should go. It does not shrink the Fair Housing Act down to a suggestion. When a manager says state law banned emotional support animals, ask them to point to the sentence. They will not find a ban. They may find a fraud penalty.",
+          "HB 4164 is the state law leasing offices sometimes name. It makes it a misdemeanor to represent an untrained animal as a trained assistance or service animal. It does not limit how far a housing document request can go, and it does not shrink the Fair Housing Act. When a manager says state law banned emotional support animals, ask them to point to the sentence. They will not find a ban in HB 4164.",
           "Bring a current letter from a licensed clinician, a written request, and a folder of what you sent. That packet is boring on purpose. Boring files get approved more often than dramatic ones, and they read better if you later need a third party to look at the timeline.",
         ],
       },
@@ -355,7 +355,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
     publishedAt: "2026-09-10",
     publishedDisplay: "Sep 10, 2026",
     updatedDisplay: "Dec 11, 2026",
-    image: "/images/cozy_living_room_pets.webp",
+    image: "/images/Common Conditions That Qualify for an ESA.webp",
     siloLink: { label: "Anxiety & ESA eligibility", href: "/conditions/anxiety/" },
     sections: [
       {
@@ -792,7 +792,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
     publishedAt: "2026-09-05",
     publishedDisplay: "Sep 5, 2026",
     updatedDisplay: "Dec 11, 2026",
-    image: "/images/residential_lease_keys.webp",
+    image: "/images/hd/home-keys.jpg",
     siloLink: { label: "Austin city guide", href: "/locations/austin/" },
     sections: [
       {
@@ -880,7 +880,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
     publishedAt: "2026-07-18",
     publishedDisplay: "Jul 18, 2026",
     updatedDisplay: "Dec 11, 2026",
-    image: "/images/cozy_living_room_pets.webp",
+    image: "/images/Pricing.webp",
     siloLink: { label: "Who qualifies for an ESA in Texas", href: "/conditions/" },
     sections: [
       {
@@ -968,7 +968,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
     publishedAt: "2026-07-10",
     publishedDisplay: "Jul 10, 2026",
     updatedDisplay: "Dec 11, 2026",
-    image: "/images/your-rights-esa-bg.webp",
+    image: "/images/Receive Your Letter.webp",
     siloLink: { label: "If a landlord denies your ESA", href: "/rights/landlord-denials/" },
     sections: [
       {
@@ -1057,14 +1057,14 @@ export const BLOG_POSTS: BlogPostRecord[] = [
     publishedAt: "2026-06-22",
     publishedDisplay: "Jun 22, 2026",
     updatedDisplay: "Dec 11, 2026",
-    image: "/images/your-rights-esa-bg.webp",
+    image: "/images/Therapist Review.webp",
     siloLink: { label: "Texas HB 4164 explained", href: "/rights/hb-4164-explained/" },
     sections: [
       {
         id: "roundup",
         title: "The 2026 picture for Texas renters",
         paragraphs: [
-          "The policy story in 2026 is not a secret new ban on emotional support animals. It is enforcement taste. Leasing offices across Texas are slower to accept a pretty PDF and faster to check whether a licensed clinician evaluated the tenant. That shift tracks Texas HB 4164's focus on fraudulent assistance-animal documentation, and it tracks years of HUD guidance that already told housing providers to look for reliable disability-related documentation rather than certificates.",
+          "The policy story in 2026 is not a secret new ban on emotional support animals. Leasing offices across Texas are slower to accept a pretty PDF and faster to check whether a licensed clinician evaluated the tenant. That habit tracks HUD guidance on reliable disability-related documentation. It is not a paperwork code written into Texas HB 4164, which is a misdemeanor for misrepresenting a trained assistance or service animal.",
           "Federal fair housing duties did not expire. Covered landlords still consider reasonable accommodation requests, still should not charge pet rent for an approved assistance animal, and still cannot treat a breed label as if it were proof a particular animal is dangerous. What changed in day-to-day life is the number of managers who have seen the same scam template and now ask sharper questions of everyone, including people with legitimate needs.",
           "This roundup is informational. It is not a prediction that a specific bill will pass, and it is not advice on an open dispute. If a headline conflicts with your denial letter, read the rights pillar and talk with a qualified advisor.",
           NOTE,
@@ -1134,6 +1134,280 @@ export const BLOG_POSTS: BlogPostRecord[] = [
           "Ignore products that say 2026 compliance kits, updated certificates, or mandatory state registration. Compliance is a clinician's license, an individualized evaluation, and a housing request you can prove you sent. A kit is a shopping cart. If a property demands the kit, ask them to identify the statute that requires that vendor. Keep their answer next to your letter.",
           "If your situation is already a denial, stop at the headline and open the denial guide the same day. Trends are context. Your clock is the document in your inbox. We will update this category when a rule actually changes. Until then, the accurate move is a current letter you did not edit and a file a stranger can follow without calling you to translate it.",
         ],
+      },
+    ],
+  },
+  {
+    slug: "esa-request-before-or-after-lease-application-texas",
+    title: "Should You Submit an ESA Request Before or After Your Lease Application in Texas?",
+    excerpt:
+      "Texas renters: when to submit an ESA request, before or after the lease application. HUD's 2026 change, Texas law, pros and cons, and a sample email.",
+    categorySlug: "landlord-tenant-guides",
+    publishedAt: "2026-12-17",
+    publishedDisplay: "Dec 17, 2026",
+    updatedDisplay: "Dec 17, 2026",
+    image: "/images/esa-request-timing-texas-lease.webp",
+    siloLink: { label: "ESAs in no-pet apartments", href: "/rights/no-pet-apartments/" },
+    assessmentHref:
+      "https://survey.myesatherapist.com/v1?state=Texas&utm_source=blog&utm_medium=article&utm_campaign=esa-request-before-or-after-lease-application-texas",
+    seo: {
+      metaTitle: "ESA Request Before or After Lease Application? Texas 2026",
+      metaDescription:
+        "Texas renters: when to submit an ESA request, before or after the lease application. HUD's 2026 change, Texas law, pros and cons, and a sample email.",
+      dateModified: "2026-12-17",
+      robots: { index: true, follow: true },
+      openGraph: {
+        type: "article",
+        title: "Should You Submit an ESA Request Before or After Your Texas Lease Application?",
+        description:
+          "When to ask your landlord for an ESA accommodation, with the 2026 HUD change and Texas law explained.",
+        image: "/images/esa-request-timing-texas-lease.webp",
+      },
+    },
+    sections: [
+      {
+        id: "introduction",
+        title: "Introduction",
+        paragraphs: [
+          "This is educational information and not legal advice.",
+          "You are about to apply, and the application asks about pets. In Texas you can ask for an assistance animal accommodation before you apply, after approval, after you sign, or after you move in. The best time is usually before you sign, because the landlord's answer then comes while you can still choose another home. The right timing depends on the building's pet policy and whether the animal is trained. Below is a timing table and a sample email.",
+        ],
+      },
+      {
+        id: "short-answer",
+        title: "Short answer: when should you submit the request?",
+        paragraphs: [
+          "In Texas you can ask for an assistance animal accommodation before you apply, after approval, after you sign, or after you move in. The best time is usually before you sign, because the landlord's answer then comes while you can still choose another home. The right timing depends on the building's pet policy and whether the animal is trained.",
+        ],
+      },
+      {
+        id: "what-changed-in-2026",
+        title: "What changed in 2026 and why timing matters more now",
+        paragraphs: [
+          "HUD withdrew its assistance animal notices. FHEO-2013-01 and FHEO-2020-01 were withdrawn effective September 17, 2025. The Federal Register notice was published in 2026 and says the documents should not be relied on. See the [Notification of Withdrawal of FHEO Guidance Documents (document 2026-06624)](https://public-inspection.federalregister.gov/2026-06624.pdf).",
+          "A May 22, 2026 enforcement memo says HUD's fair housing office will find reasonable cause and recommend charges only for cases involving animals trained to provide disability-related assistance. It also says requests to waive pet policies for untrained ESAs are not presumptively reasonable. The memo states it guides HUD staff only. See the [HUD FHEO enforcement memo, May 22, 2026](https://www.hud.gov/sites/default/files/hudclips/documents/AS-Trainor-Enforcement-Guidance-Assessing-Requests-for-the-use-of-an-animal-as-a-reasonable-accommodation-under-the-fair-housing-act.pdf).",
+          "The statute did not change. The [Fair Housing Act and your ESA](/rights/fair-housing-act/) and the Texas Fair Housing Act ([Texas Property Code, Chapter 301](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.301.htm)) were not rewritten. The Texas Workforce Commission Civil Rights Division enforces the Texas statute separately from HUD. Private lawsuits remain available. Courts may reach different results. Sources reviewed report that Texas has no separate ESA housing statute. Confirm with counsel.",
+          "Pet fee treatment is less settled. A source reviewed reports that a July 2026 TDHCA FAQ says standard pet fees can be charged where only the Fair Housing Act applies and the household cannot show the animal is trained. Locate the original TDHCA document and read it before relying on this. See [pet deposits and fees](/rights/pet-deposits-and-fees/). Because an answer is less certain, learning it before you commit to a 12-month lease is worth more.",
+          "Texas HB 4164 concerns misrepresenting animals as assistance or service animals and does not set standards for letters. Read the [Texas Legislature HB 4164 bill analysis](https://capitol.texas.gov/tlodocs/88R/analysis/pdf/HB04164E.pdf).",
+        ],
+      },
+      {
+        id: "four-timing-options",
+        title: "Your four timing options in Texas",
+        paragraphs: [
+          "For [ESAs in no-pet apartments](/rights/no-pet-apartments/), the timing table below is the comparison. Each option states when it fits, what you gain, and what you risk.",
+        ],
+        table: {
+          columns: ["When you ask", "Main advantage", "Main risk", "Best fit"],
+          rows: [
+            [
+              "Before you apply",
+              "You get the answer before paying fees",
+              "Earlier disclosure of disability-related need",
+              "No-pet buildings, or when you have several options",
+            ],
+            [
+              "After approval, before signing",
+              "You can still negotiate the pet addendum",
+              "The application may have asked about pets",
+              "Pet-friendly buildings where fees are the question",
+            ],
+            [
+              "After signing, before move-in",
+              "Lease is secured",
+              "Fewer alternatives if refused",
+              "You acquired the animal or need after signing",
+            ],
+            [
+              "After move-in or at renewal",
+              "No statutory deadline (confirm with counsel)",
+              "Possible violation notice and weaker position",
+              "New diagnosis, new animal, or policy change",
+            ],
+          ],
+        },
+        subsections: [
+          {
+            id: "before-you-apply",
+            title: "Option 1: Before you apply",
+            paragraphs: [
+              "Gain: you learn the answer before paying application fees or a deposit.",
+              "Risk: you share disability-related information earlier. Fair housing law prohibits discrimination at the application stage. Keep every message in writing.",
+            ],
+          },
+          {
+            id: "after-approval-before-signing",
+            title: "Option 2: After approval, before signing",
+            paragraphs: [
+              "Gain: you can negotiate the pet addendum before the lease binds you.",
+              "Risk: the application likely asked about pets. Answer it truthfully.",
+            ],
+          },
+          {
+            id: "after-signing-before-move-in",
+            title: "Option 3: After signing, before move-in",
+            paragraphs: [
+              "Gain: you have a signed lease.",
+              "Risk: the lease may already contain a no-pet clause, and a refusal now leaves you with fewer choices.",
+            ],
+          },
+          {
+            id: "after-move-in-or-renewal",
+            title: "Option 4: After move-in or at renewal",
+            paragraphs: [
+              "Gain: requests are not tied to a deadline in the statute. Confirm this with counsel, since the withdrawn 2020 notice was the source most sites cited for any time.",
+              "Risk: if the animal is already living there without permission, you may hold a violation notice and a weaker position. See [what to do if a landlord denies your request](/rights/landlord-denials/). For a later lease term, see [annual ESA letter renewal](/renewal/).",
+            ],
+          },
+        ],
+      },
+      {
+        id: "which-timing-fits",
+        title: "Which timing fits your situation",
+        paragraphs: [
+          "City context is in the [Houston](/locations/houston/), [Dallas](/locations/dallas/), and [Austin](/locations/austin/) renter guides.",
+        ],
+        table: {
+          columns: ["Your situation", "Suggested timing", "Why", "Watch for"],
+          rows: [
+            [
+              "No-pet building, new animal you plan to bring",
+              "Before applying, or right after approval",
+              "You can still pick another unit if refused",
+              "Application fees already paid",
+            ],
+            [
+              "Pet-friendly building that charges pet fees",
+              "Before signing",
+              "Settle fee treatment before the lease locks it in",
+              "Fee rules are unsettled after 2026. Get the answer in writing.",
+            ],
+            [
+              "Application portal screens pets automatically",
+              "Answer truthfully, then send the written request the same day",
+              "Portals may assess fees by default",
+              "Skipping or misanswering the pet question",
+            ],
+            [
+              "Lease signed, animal not yet moved in",
+              "Immediately, before move-in",
+              "Avoids a violation",
+              "A no-pet clause",
+            ],
+            [
+              "Animal already living there, violation notice received",
+              "Immediately in writing, and consider legal advice",
+              "Deadlines in the notice run separately from your request",
+              "Notice deadlines and eviction timelines",
+            ],
+            [
+              "Renewal with a new pet policy",
+              "At least 30 days before renewal",
+              "Leaves time for a response",
+              "Rent increases or new fees at renewal",
+            ],
+          ],
+        },
+      },
+      {
+        id: "application-asks-about-pets",
+        title: "What to do when the application asks about pets",
+        paragraphs: [
+          "Answer truthfully. Do not say you have no animals if you do.",
+          "Many portals assess pet fees by default. A written accommodation request can be sent the same day.",
+          "Keep a copy or screenshot of the application answers.",
+        ],
+      },
+      {
+        id: "how-to-submit",
+        title: "How to submit the request, step by step",
+        paragraphs: [
+          "Send the request in writing, by email or the landlord's portal.",
+          "Attach your letter from a licensed provider, if you have one. See [ESA letter requirements in Texas](/requirements/).",
+          "Do not send diagnoses, therapy notes or medical records. Offer to answer reasonable follow-up questions through your provider.",
+          "State whether the animal is trained and, if it is, what task it performs.",
+          "Ask for a written response by a date you choose.",
+          "Keep every message and note the date of each follow-up.",
+          "The sample below is an example, not legal advice. It does not include a diagnosis.",
+          "Subject: Reasonable accommodation request for [property address]",
+          "Hello [Landlord or property manager name],",
+          "I am writing to request a reasonable accommodation under the Fair Housing Act and the Texas Fair Housing Act to live with my assistance animal at [address], despite the building's pet policy. I have a disability-related need for the animal. A letter from my licensed provider is attached.",
+          "[Optional if the animal is trained: My animal is trained to [task].]",
+          "Please confirm in writing whether the request is approved, and tell me what additional information you need, if any. I would appreciate a reply by [date].",
+          "Thank you,",
+          "[Name, phone number]",
+        ],
+      },
+      {
+        id: "if-the-landlord-says-no",
+        title: "If the landlord says no or does not answer",
+        paragraphs: [
+          "Follow up in writing and ask what information is missing. See [what to do if a landlord denies your request](/rights/landlord-denials/).",
+          "The three routes are a Texas Workforce Commission complaint, a [HUD fair housing complaint](https://www.hud.gov/fairhousing), and a private lawsuit. HUD's current enforcement posture makes the state route and private counsel more relevant for untrained ESAs.",
+          "Confirm current filing deadlines with TWC and HUD before you rely on a number.",
+        ],
+      },
+      {
+        id: "trained-or-untrained",
+        title: "Trained animal or untrained ESA: why the difference matters now",
+        paragraphs: [
+          "A service animal, under the ADA, is a trained animal. HUD now uses that training standard for its enforcement. Comfort or companionship alone is not a task under that definition. See [ESA versus service animal](/rights/esa-vs-service-animal/).",
+          "Do not claim an animal is a service animal if it is not trained. Texas law makes misrepresenting an animal as an assistance or service animal an offense.",
+        ],
+      },
+      {
+        id: "next-step",
+        title: "Next step",
+        paragraphs: [
+          "If you need a letter, [start a confidential assessment](https://survey.myesatherapist.com/v1?state=Texas&utm_source=blog&utm_medium=article&utm_campaign=esa-request-before-or-after-lease-application-texas). A letter is issued only if the clinician finds it appropriate, and no outcome is guaranteed.",
+          "The second action is the sample request email above.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Do I have to tell my landlord about my ESA before I apply?",
+        answer:
+          "No rule requires it at the application stage. Asking before you sign lets you learn the answer while you can still choose another home. Do not misanswer pet questions.",
+      },
+      {
+        question: "Can I submit an ESA letter after I sign the lease in Texas?",
+        answer:
+          "Yes, the request can be made. The lease may already contain a no-pet clause, and fee treatment is unsettled.",
+      },
+      {
+        question: "Can a landlord deny my application because I have an ESA?",
+        answer:
+          "Fair housing law prohibits disability discrimination. Landlords may decline some animal accommodation requests, and HUD's 2026 standard gives them more room for untrained animals.",
+      },
+      {
+        question: "Can I get an ESA letter after I already have the animal?",
+        answer:
+          "Yes. The letter documents your need. It does not depend on when you got the animal.",
+      },
+      {
+        question: "Will I be charged pet rent if I ask after signing?",
+        answer:
+          "Possibly. Fee treatment is unsettled. Ask in writing before signing.",
+      },
+      {
+        question: "What should I say when the application asks about pets?",
+        answer: "Answer truthfully and send the written request the same day.",
+      },
+      {
+        question: "Can the landlord ask for my diagnosis?",
+        answer:
+          "Do not send diagnoses, therapy notes, or medical records. Offer to answer reasonable follow-up questions through your provider. Confirm the current standard with counsel, since the 2020 notice that described it was withdrawn.",
+      },
+      {
+        question: "Is there a deadline to submit a request?",
+        answer:
+          "The statute sets no request deadline. Complaint deadlines do exist. Confirm current filing deadlines with TWC and HUD before you rely on a number.",
+      },
+      {
+        question: "Does the 2026 HUD change mean landlords can ignore ESA letters in Texas?",
+        answer:
+          "No. The statutes did not change, TWC enforces the Texas law, and private suits remain. Landlords have more room to decline requests for untrained animals.",
       },
     ],
   },

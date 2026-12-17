@@ -22,11 +22,69 @@ import {
   resolveSiloLink,
   toBlogCard,
 } from "@/lib/blog";
-import { articleSchema } from "@/lib/schema";
+import { articleSchema, breadcrumbListSchema, faqPageSchema } from "@/lib/schema";
 import { TEXAS_SURVEY_URL } from "@/lib/survey-handoff";
 import { absoluteUrl, buildBlogPostMetadata } from "@/lib/seo";
 
 type PageProps = { params: Promise<{ slug: string }> };
+
+function RichParagraph({ text }: { text: string }) {
+  const parts = text.split(/(\[[^\]]+\]\([^)]+\))/g);
+  return (
+    <p>
+      {parts.map((part, index) => {
+        const match = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+        if (!match) return part;
+        const [, label, href] = match;
+        if (href.startsWith("http")) {
+          return (
+            <a key={index} href={href}>
+              {label}
+            </a>
+          );
+        }
+        return (
+          <Link key={index} href={href}>
+            {label}
+          </Link>
+        );
+      })}
+    </p>
+  );
+}
+
+function BlogTable({
+  table,
+}: {
+  table: { columns: string[]; rows: string[][] };
+}) {
+  return (
+    <div className="not-prose my-6 overflow-x-auto">
+      <table className="w-full min-w-[40rem] border-collapse text-left text-sm">
+        <thead>
+          <tr>
+            {table.columns.map((column) => (
+              <th key={column} className="border border-neutral-200 bg-brand-50 px-3 py-2 font-semibold text-neutral-900">
+                {column}
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {table.rows.map((row) => (
+            <tr key={row.join("|")}>
+              {row.map((cell, cellIndex) => (
+                <td key={`${cell}-${cellIndex}`} className="border border-neutral-200 px-3 py-2 align-top text-neutral-700">
+                  {cell}
+                </td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
 
 export function generateStaticParams() {
   return BLOG_POSTS.map((p) => ({ slug: p.slug }));
@@ -47,25 +105,33 @@ export default async function BlogPostPage({ params }: PageProps) {
   const silo = resolveSiloLink(post);
   const related = getRelatedPosts(post, 2);
   const words = countWords(post);
-  const showToc = words > 1000;
-  const toc = post.sections.map((s) => ({ id: s.id, label: s.title }));
+  const showToc =
+    words > 1000 || post.sections.some((section) => section.table || section.subsections?.length);
+  const toc = [
+    ...post.sections.map((s) => ({ id: s.id, label: s.title })),
+    ...(post.faqs?.length
+      ? [{ id: "frequently-asked-questions", label: "Frequently asked questions" }]
+      : []),
+  ];
 
   const pageUrl = absoluteUrl(`/blog/${post.slug}/`);
+  const crumbs = [
+    { label: "Home", href: "/" },
+    { label: "Blog", href: "/blog/" },
+    {
+      label: getCategoryName(post.categorySlug),
+      href: categoryArchiveHref(post.categorySlug),
+    },
+    { label: post.title },
+  ];
+  const assessmentHref = post.assessmentHref ?? TEXAS_SURVEY_URL;
 
   return (
     <>
       <JsonLd data={articleSchema(post, pageUrl)} />
-      <Breadcrumbs
-        items={[
-          { label: "Home", href: "/" },
-          { label: "Blog", href: "/blog/" },
-          {
-            label: getCategoryName(post.categorySlug),
-            href: categoryArchiveHref(post.categorySlug),
-          },
-          { label: post.title },
-        ]}
-      />
+      <JsonLd data={breadcrumbListSchema(crumbs, `/blog/${post.slug}/`)} />
+      {post.faqs && post.faqs.length > 0 && <JsonLd data={faqPageSchema(post.faqs)} />}
+      <Breadcrumbs items={crumbs} />
 
       <article className="section-py bg-white">
         <Container className="max-w-3xl">
@@ -108,18 +174,38 @@ export default async function BlogPostPage({ params }: PageProps) {
               <section key={section.id} id={section.id} className="scroll-mt-24">
                 <h2>{section.title}</h2>
                 {section.paragraphs.map((p, i) => (
-                  <p key={i}>{p}</p>
+                  <RichParagraph key={i} text={p} />
+                ))}
+                {section.table && <BlogTable table={section.table} />}
+                {section.subsections?.map((sub) => (
+                  <div key={sub.id} id={sub.id} className="scroll-mt-24">
+                    <h3>{sub.title}</h3>
+                    {sub.paragraphs.map((p, i) => (
+                      <RichParagraph key={i} text={p} />
+                    ))}
+                  </div>
                 ))}
               </section>
             ))}
+            {post.faqs && post.faqs.length > 0 && (
+              <section id="frequently-asked-questions" className="scroll-mt-24">
+                <h2>Frequently asked questions</h2>
+                {post.faqs.map((item) => (
+                  <div key={item.question}>
+                    <h3>{item.question}</h3>
+                    <p>{item.answer}</p>
+                  </div>
+                ))}
+              </section>
+            )}
           </div>
 
           <div className="not-prose mt-10">
             <CtaBand
               title="See If You Qualify for an ESA Letter"
-              subhead="Confidential online assessment with a licensed Texas therapist."
-              ctaLabel="Apply Now"
-              ctaHref={TEXAS_SURVEY_URL}
+              subhead="A letter is issued only if the clinician finds it appropriate. No outcome is guaranteed."
+              ctaLabel="Start a confidential assessment"
+              ctaHref={assessmentHref}
             />
           </div>
 
@@ -151,11 +237,15 @@ export default async function BlogPostPage({ params }: PageProps) {
 
       <CtaBand
         id="final-cta"
-        title="Get Your ESA Letter in as Little as 24 Hours"
-        subhead="Licensed Texas therapists. HIPAA compliant. Moneyback guarantee."
-        ctaLabel="Apply Now"
-        ctaHref={TEXAS_SURVEY_URL}
-        showSteps
+        title={post.assessmentHref ? "Start a confidential assessment" : "Get Your ESA Letter in as Little as 24 Hours"}
+        subhead={
+          post.assessmentHref
+            ? "A letter is issued only if the clinician finds it appropriate. No outcome is guaranteed."
+            : "Licensed Texas therapists. HIPAA compliant. Moneyback guarantee."
+        }
+        ctaLabel={post.assessmentHref ? "Start a confidential assessment" : "Apply Now"}
+        ctaHref={assessmentHref}
+        showSteps={!post.assessmentHref}
       />
     </>
   );

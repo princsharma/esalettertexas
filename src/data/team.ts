@@ -68,9 +68,9 @@ export const TEAM: TeamMember[] = [
     slug: "leslie-k-gamble",
     name: "Leslie K. Gamble",
     credential: "LCSW",
-    roleTitle: "Licensed Independent Clinical Social Worker",
-    tagline: "Licensed Independent Clinical Social Worker",
-    taglineLines: ["Licensed Independent Clinical", "Social Worker"],
+    roleTitle: "Licensed Clinical Social Worker",
+    tagline: "Licensed Clinical Social Worker",
+    taglineLines: ["Licensed Clinical", "Social Worker"],
     bio:
       "Licensed therapist with 13 years of healthcare experience serving individuals, couples, and families with flexible, goal-focused care.",
     bioLines: [
@@ -80,7 +80,7 @@ export const TEAM: TeamMember[] = [
       "families with flexible, goal-focused care.",
     ],
     longBio: [
-      "Leslie K. Gamble is a Licensed Independent Clinical Social Worker with more than a decade of experience across healthcare settings. She works with adults navigating anxiety, depression, PTSD, and life transitions - often where stable housing and an emotional support animal are part of the conversation.",
+      "Leslie K. Gamble is a Licensed Clinical Social Worker with more than a decade of experience across healthcare settings. She works with adults navigating anxiety, depression, PTSD, and life transitions - often where stable housing and an emotional support animal are part of the conversation.",
       "Leslie’s evaluations focus on functional impact: sleep, relationships, work, and safety at home. She issues letters only when clinical criteria support a disability-related need and explains limitations plainly when they do not.",
       "Clients appreciate her direct communication style and letters that avoid unnecessary clinical detail while still meeting fair housing documentation expectations.",
     ],
@@ -98,8 +98,8 @@ export const TEAM: TeamMember[] = [
       "Housing ESA documentation",
     ],
     license: {
-      type: "LICSW",
-      fullTitle: "Licensed Independent Clinical Social Worker",
+      type: "LCSW",
+      fullTitle: "Licensed Clinical Social Worker",
       practiceLevel: "Clinical",
       experience: "13+ years",
     },
@@ -108,7 +108,7 @@ export const TEAM: TeamMember[] = [
   },
   {
     slug: "gaurav-patel",
-    name: "Gaurav Patel, MD",
+    name: "Gaurav Patel",
     credential: "MD",
     roleTitle: "Family Medicine Physician",
     tagline: "Family Medicine Physician",

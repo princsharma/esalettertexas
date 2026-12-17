@@ -17,7 +17,7 @@ export default function ESALetterIntro() {
                 What Is an <span className="text-brand-600">ESA Letter</span>?
               </>
             }
-            subhead="An ESA letter is a signed document from a licensed mental health professional confirming your emotional support animal is a necessary part of your treatment. It is the only documentation Texas landlords can legally require for housing accommodations."
+            subhead="An ESA letter is a signed document from a licensed clinician stating that an emotional support animal is part of your care. Housing providers often ask for it with a reasonable accommodation request. It is not a registration, and it does not guarantee approval."
           />
 
           <ul className="mt-6 space-y-3">
@@ -79,7 +79,7 @@ export default function ESALetterIntro() {
                 </span>
               </div>
               <p className="mt-1.5 text-xs leading-relaxed text-neutral-500 sm:text-sm">
-                Reviewed and signed by S. Alvarez, LPC, licensed to practice in Texas.
+                Sample layout only. Not a letter from a clinician on this site.
               </p>
 
               <p className="mt-6 text-sm leading-relaxed text-neutral-600">
@@ -92,7 +92,7 @@ export default function ESALetterIntro() {
                 <span className="relative flex h-12 w-12 flex-none items-center justify-center overflow-hidden rounded-full ring-2 ring-brand-200">
                   <Image
                     src={HERO_IMAGES.therapist}
-                    alt="Licensed reviewing therapist"
+                    alt=""
                     fill
                     sizes="48px"
                     className="object-cover"

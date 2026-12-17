@@ -25,10 +25,10 @@ export function AnnotatedLetterSample() {
             <div className="flex items-center">
               <div>
                 <p className="text-sm font-bold uppercase tracking-wide text-brand-800">
-                  Sarah Alvarez, LPC
+                  Clinician name, credential
                 </p>
                 <p className="content-card-meta mt-0.5">
-                  Licensed Professional Counselor : Texas License #12345
+                  License type and Texas license number
                 </p>
               </div>
               <Pin n={1} />
@@ -63,7 +63,7 @@ export function AnnotatedLetterSample() {
           </div>
 
           <div className="mt-6 flex items-center gap-3 border-t border-neutral-200 pt-6">
-            <p className="text-xl italic leading-none text-brand-800">S. Alvarez</p>
+            <p className="text-xl italic leading-none text-brand-800">Signature</p>
             <Pin n={5} />
             <div className="ml-auto flex items-center">
               <p className="content-card-meta text-right">

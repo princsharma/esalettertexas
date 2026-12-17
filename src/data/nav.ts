@@ -1,4 +1,4 @@
-import { CONDITION_CLUSTER_CARDS } from "@/data/silos/conditions";
+import { TOP_CONDITIONS } from "@/data/home";
 import { LOCATION_CITY_CARDS } from "@/data/silos/locations";
 import { RIGHTS_CLUSTER_CARDS } from "@/data/silos/rights";
 import { TEXAS_SURVEY_URL } from "@/lib/survey-handoff";
@@ -38,7 +38,10 @@ export const MAIN_NAV: NavItem[] = [
     label: "Do I Qualify?",
     href: "/conditions/",
     viewAllLabel: "Who qualifies overview",
-    items: topFive(CONDITION_CLUSTER_CARDS),
+    items: TOP_CONDITIONS.map((condition) => ({
+      label: condition.title,
+      href: condition.href,
+    })),
   },
   {
     type: "dropdown",

@@ -177,7 +177,7 @@ export default function CostPage() {
       <CtaBand
         id="final-cta"
         title="Ready to Get Your ESA Letter?"
-        subhead="Start your confidential assessment today. Most clients qualify in minutes."
+        subhead="Start a confidential assessment. A licensed clinician decides whether a letter is appropriate. Most reviewed letters are ready within 24–48 hours."
         ctaLabel="Apply Now"
         ctaHref={TEXAS_SURVEY_URL}
         showLetter

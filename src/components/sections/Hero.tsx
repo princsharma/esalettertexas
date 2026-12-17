@@ -220,7 +220,7 @@ export function Hero({
                           Texas Licensed Clinician Review
                         </p>
                         <p className="truncate text-[11px] text-neutral-500">
-                          Fair Housing Act &amp; HB 4164 Compliant
+                          Fair Housing Act housing documentation
                         </p>
                       </div>
                     </div>
@@ -296,7 +296,7 @@ export function Hero({
                       </svg>
                     ))}
                   </span>
-                  <span>4.9/5 Exceptional Rating · Trusted by 4,000+ Texans</span>
+                  <span>4.9/5 average · 7,564+ evaluations</span>
                   {eyebrow && <span className="hidden text-brand-600 sm:inline">· {eyebrow}</span>}
                 </div>
               </div>

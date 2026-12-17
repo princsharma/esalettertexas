@@ -38,7 +38,7 @@ const RENEWAL_PRICING = {
   inclusions: [
     "Brief annual clinical re-evaluation",
     "Fresh issue date & active TX license details",
-    "Aligned with Fair Housing & TX HB 4164",
+    "Formatted for a Fair Housing Act accommodation request",
     "Priority 24–48 hour digital delivery",
   ],
   ctaLabel: "Renew ESA Letter ($79)",
@@ -47,7 +47,7 @@ const RENEWAL_PRICING = {
 
 const HIGHLIGHTS_MATRIX = [
   { label: "Licensed Texas mental health therapist review", us: true, others: false },
-  { label: "Complies with Fair Housing Act & Texas HB 4164", us: true, others: false },
+  { label: "Letter written for a Fair Housing Act accommodation request", us: true, others: false },
   { label: "Includes therapist license credentials & letterhead", us: true, others: false },
   { label: "100% money-back guarantee if you don't qualify", us: true, others: false },
   { label: "HIPAA-encrypted intake & responsive verification", us: true, others: false },

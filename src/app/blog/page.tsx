@@ -3,28 +3,17 @@ import { pageMetadata } from "@/lib/seo";
 import Image from "next/image";
 import Link from "next/link";
 import { BlogCategoryNav } from "@/components/blog/BlogCategoryNav";
-import { BlogPagination } from "@/components/blog/BlogPagination";
-import { BlogPostCard } from "@/components/blog/BlogPostCard";
+import { BlogPostScroller } from "@/components/blog/BlogPostScroller";
 import { Breadcrumbs, CtaBand, Hero } from "@/components/sections";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import {
-  getAllCategories,
-  getFeaturedPost,
-  getPostsForHub,
-  postHref,
-  toBlogCard,
-} from "@/lib/blog";
+import { getAllCategories, getFeaturedPost, getHubPosts, postHref } from "@/lib/blog";
 import { TEXAS_SURVEY_URL } from "@/lib/survey-handoff";
 
 export const metadata = pageMetadata("/blog/");
 
-type PageProps = { searchParams: Promise<{ page?: string }> };
-
-export default async function BlogHubPage({ searchParams }: PageProps) {
-  const { page: pageParam } = await searchParams;
-  const page = Math.max(1, Number.parseInt(pageParam ?? "1", 10) || 1);
-  const { items, totalPages } = getPostsForHub(page);
+export default async function BlogHubPage() {
+  const posts = getHubPosts();
   const featured = getFeaturedPost();
   const categories = getAllCategories();
 
@@ -93,12 +82,7 @@ export default async function BlogHubPage({ searchParams }: PageProps) {
       <section className="section-py bg-white">
         <Container>
           <SectionHeading title="Recent posts" subhead="Newest articles across all categories." align="center" />
-          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {items.map((post) => (
-              <BlogPostCard key={post.slug} post={toBlogCard(post)} />
-            ))}
-          </div>
-          <BlogPagination basePath="/blog/" page={page} totalPages={totalPages} />
+          <BlogPostScroller posts={posts} />
         </Container>
       </section>
 

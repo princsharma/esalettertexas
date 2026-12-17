@@ -1,9 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
-import type { ReactNode } from "react";
 import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { HEADER_CTA_HREF, HEADER_CTA_LABEL } from "@/data/nav";
+import { SITE } from "@/data/site";
 
 type FooterLink = { label: string; href: string };
 
@@ -28,8 +28,9 @@ const CONDITION_LINKS: FooterLink[] = [
   { label: "Anxiety", href: "/conditions/anxiety/" },
   { label: "Depression", href: "/conditions/depression/" },
   { label: "PTSD", href: "/conditions/ptsd/" },
+  { label: "Panic Disorder", href: "/conditions/panic-disorder/" },
+  { label: "Social Anxiety", href: "/conditions/social-anxiety/" },
   { label: "ADHD", href: "/conditions/adhd/" },
-  { label: "Autism", href: "/conditions/autism-spectrum/" },
   { label: "See all conditions", href: "/conditions/" },
 ];
 
@@ -42,50 +43,6 @@ const COMPANY_LINKS: FooterLink[] = [
   { label: "Privacy Policy", href: "/privacy-policy/" },
   { label: "Terms", href: "/terms/" },
   { label: "Disclaimer", href: "/disclaimer/" },
-];
-
-const SOCIAL_LINKS: { label: string; href: string; icon: ReactNode }[] = [
-  {
-    label: "Facebook",
-    href: "#",
-    icon: (
-      <path d="M13 8.5h1.8V6.1h-2C10.5 6.1 9.5 7.2 9.5 9v1.8H8v2.4h1.5V17h2.4v-3.8h1.9l.3-2.4h-2.2V9.3c0-.5.2-.8.9-.8Z" />
-    ),
-  },
-  {
-    label: "X (Twitter)",
-    href: "#",
-    icon: (
-      <path
-        fillRule="evenodd"
-        d="M5.5 5l4.2 5.6L5.3 15h1.5l3.6-3.9 2.9 3.9h3l-4.4-5.9L15.3 5h-1.5l-3.4 3.6L8.5 5h-3Zm2.2 1.1h1.3l6.1 8.1h-1.3L7.7 6.1Z"
-        clipRule="evenodd"
-      />
-    ),
-  },
-  {
-    label: "Instagram",
-    href: "#",
-    icon: (
-      <>
-        <rect x="3.5" y="3.5" width="13" height="13" rx="3.5" fill="none" stroke="currentColor" strokeWidth="1.4" />
-        <circle cx="10" cy="10" r="3" fill="none" stroke="currentColor" strokeWidth="1.4" />
-        <circle cx="13.6" cy="6.4" r="0.9" />
-      </>
-    ),
-  },
-  {
-    label: "LinkedIn",
-    href: "#",
-    icon: (
-      <>
-        <rect x="3.5" y="3.5" width="13" height="13" rx="2.5" fill="none" stroke="currentColor" strokeWidth="1.3" />
-        <rect x="6" y="8.3" width="1.6" height="6" />
-        <circle cx="6.8" cy="6" r="1" />
-        <path d="M9.3 8.3h1.6v.9c.4-.6 1.1-1.1 2.1-1.1 1.6 0 2.4 1 2.4 2.9v3.3h-1.6v-3c0-1-.4-1.6-1.3-1.6-.7 0-1.2.5-1.4 1-.1.2-.1.4-.1.7v2.9H9.3Z" />
-      </>
-    ),
-  },
 ];
 
 function FooterLinkItem({ link }: { link: FooterLink }) {
@@ -152,22 +109,14 @@ export function Footer() {
                     {HEADER_CTA_LABEL}
                   </Button>
                 </div>
+                <a
+                  href={`mailto:${SITE.email}`}
+                  className="mt-4 inline-flex text-sm font-semibold text-brand-700 hover:text-brand-800"
+                >
+                  {SITE.email}
+                </a>
               </div>
 
-              <div className="flex items-center gap-2.5">
-                {SOCIAL_LINKS.map((social) => (
-                  <a
-                    key={social.label}
-                    href={social.href}
-                    aria-label={social.label}
-                    className="group flex h-11 w-11 items-center justify-center rounded-full border border-brand-200 bg-brand-50/70 text-brand-600 transition-all duration-300 hover:-translate-y-0.5 hover:border-brand-600 hover:bg-brand-600 hover:text-white"
-                  >
-                    <svg className="h-5 w-5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-                      {social.icon}
-                    </svg>
-                  </a>
-                ))}
-              </div>
             </div>
 
             {/* 4-column link directory */}
