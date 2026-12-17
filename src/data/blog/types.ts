@@ -9,6 +9,7 @@ export type BlogPostSubsection = {
   id: string;
   title: string;
   paragraphs: string[];
+  variant?: "callout";
 };
 
 export type BlogPostSection = {
