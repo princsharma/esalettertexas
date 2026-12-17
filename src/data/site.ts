@@ -73,5 +73,12 @@ export const SITE = {
   defaultOgImageAlt:
     "Woman with golden retriever holding a Texas emotional support animal letter from ESA Letter Texas",
   locale: "en_US",
-  email: "support@esalettertexas.com",
+  email: "Info@esalettertexas.com",
+  phoneDisplay: "(512) 436-0122",
+  phoneTel: "+15124360122",
+  streetAddress: "8557 Research Blvd #128",
+  addressLocality: "Austin",
+  addressRegion: "TX",
+  postalCode: "78758",
+  addressCountry: "United States",
 } as const;

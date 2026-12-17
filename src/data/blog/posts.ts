@@ -355,7 +355,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
     publishedAt: "2026-09-10",
     publishedDisplay: "Sep 10, 2026",
     updatedDisplay: "Dec 11, 2026",
-    image: "/images/Common Conditions That Qualify for an ESA.webp",
+    image: "/hero/ESALetterHero.webp",
     siloLink: { label: "Anxiety & ESA eligibility", href: "/conditions/anxiety/" },
     sections: [
       {
@@ -880,7 +880,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
     publishedAt: "2026-07-18",
     publishedDisplay: "Jul 18, 2026",
     updatedDisplay: "Dec 11, 2026",
-    image: "/images/Pricing.webp",
+    image: "/images/cozy_living_room_pets.webp",
     siloLink: { label: "Who qualifies for an ESA in Texas", href: "/conditions/" },
     sections: [
       {
@@ -968,7 +968,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
     publishedAt: "2026-07-10",
     publishedDisplay: "Jul 10, 2026",
     updatedDisplay: "Dec 11, 2026",
-    image: "/images/Receive Your Letter.webp",
+    image: "/images/woman_document_rounded.webp",
     siloLink: { label: "If a landlord denies your ESA", href: "/rights/landlord-denials/" },
     sections: [
       {
@@ -1057,7 +1057,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
     publishedAt: "2026-06-22",
     publishedDisplay: "Jun 22, 2026",
     updatedDisplay: "Dec 11, 2026",
-    image: "/images/Therapist Review.webp",
+    image: "/images/woman_document_rounded.webp",
     siloLink: { label: "Texas HB 4164 explained", href: "/rights/hb-4164-explained/" },
     sections: [
       {
@@ -1141,27 +1141,27 @@ export const BLOG_POSTS: BlogPostRecord[] = [
     slug: "esa-request-before-or-after-lease-application-texas",
     title: "Should You Submit an ESA Request Before or After Your Lease Application in Texas?",
     excerpt:
-      "Texas renters: when to submit an ESA request, before or after the lease application. HUD's 2026 change, Texas law, pros and cons, and a sample email.",
+      "You can request an ESA accommodation in Texas before you apply, while your application is reviewed, or after you sign the lease.",
     categorySlug: "landlord-tenant-guides",
     publishedAt: "2026-12-17",
     publishedDisplay: "Dec 17, 2026",
     updatedDisplay: "Dec 17, 2026",
-    image: "/images/esa-request-timing-texas-lease.webp",
+    image: "/images/cozy_living_room_pets.webp",
     siloLink: { label: "ESAs in no-pet apartments", href: "/rights/no-pet-apartments/" },
     assessmentHref:
       "https://survey.myesatherapist.com/v1?state=Texas&utm_source=blog&utm_medium=article&utm_campaign=esa-request-before-or-after-lease-application-texas",
     seo: {
-      metaTitle: "ESA Request Before or After Lease Application? Texas 2026",
+      metaTitle: "When to Submit an ESA Request for a Texas Lease",
       metaDescription:
-        "Texas renters: when to submit an ESA request, before or after the lease application. HUD's 2026 change, Texas law, pros and cons, and a sample email.",
+        "Texas renters can request an ESA accommodation before applying, during review, or after signing. See what to send and a sample email.",
       dateModified: "2026-12-17",
       robots: { index: true, follow: true },
       openGraph: {
         type: "article",
-        title: "Should You Submit an ESA Request Before or After Your Texas Lease Application?",
+        title: "Should You Submit an ESA Request Before or After Your Lease Application in Texas?",
         description:
-          "When to ask your landlord for an ESA accommodation, with the 2026 HUD change and Texas law explained.",
-        image: "/images/esa-request-timing-texas-lease.webp",
+          "When to ask a Texas landlord for an ESA accommodation, what to include, and a sample request email.",
+        image: "/images/cozy_living_room_pets.webp",
       },
     },
     sections: [
@@ -1169,245 +1169,174 @@ export const BLOG_POSTS: BlogPostRecord[] = [
         id: "introduction",
         title: "Introduction",
         paragraphs: [
-          "This is educational information and not legal advice.",
-          "You are about to apply, and the application asks about pets. In Texas you can ask for an assistance animal accommodation before you apply, after approval, after you sign, or after you move in. The best time is usually before you sign, because the landlord's answer then comes while you can still choose another home. The right timing depends on the building's pet policy and whether the animal is trained. Below is a timing table and a sample email.",
+          "Finding a rental home in Texas can be challenging, especially if you have an emotional support animal (ESA). You may wonder whether you should inform the landlord before submitting your rental application, wait until approval, or request accommodation after signing the lease.",
+          "Under the federal Fair Housing Act (FHA), eligible individuals can request reasonable accommodations for emotional support animals at different stages of the rental process. There is no universal requirement to submit an ESA request before applying or signing a lease.",
+          "However, making your request early can help avoid misunderstandings and give the landlord time to review your documentation.",
         ],
       },
       {
-        id: "short-answer",
-        title: "Short answer: when should you submit the request?",
+        id: "quick-answer",
+        title: "Quick Answer: When Should You Submit an ESA Request?",
         paragraphs: [
-          "In Texas you can ask for an assistance animal accommodation before you apply, after approval, after you sign, or after you move in. The best time is usually before you sign, because the landlord's answer then comes while you can still choose another home. The right timing depends on the building's pet policy and whether the animal is trained.",
+          "You can submit an ESA accommodation request:",
+          "Before applying: If you already have an ESA letter, you can inform the property manager before submitting your application.",
+          "After applying: You can request accommodation while your application is being reviewed.",
+          "After approval: You can submit your request before signing the lease.",
+          "After signing the lease: You can still request accommodation during an existing tenancy.",
+          "Recommendation: If you already know you need an ESA, consider submitting your request during the rental application process rather than waiting until move-in.",
         ],
       },
       {
-        id: "what-changed-in-2026",
-        title: "What changed in 2026 and why timing matters more now",
+        id: "before-applying",
+        title: "Can You Submit an ESA Request Before Applying for an Apartment?",
         paragraphs: [
-          "HUD withdrew its assistance animal notices. FHEO-2013-01 and FHEO-2020-01 were withdrawn effective September 17, 2025. The Federal Register notice was published in 2026 and says the documents should not be relied on. See the [Notification of Withdrawal of FHEO Guidance Documents (document 2026-06624)](https://public-inspection.federalregister.gov/2026-06624.pdf).",
-          "A May 22, 2026 enforcement memo says HUD's fair housing office will find reasonable cause and recommend charges only for cases involving animals trained to provide disability-related assistance. It also says requests to waive pet policies for untrained ESAs are not presumptively reasonable. The memo states it guides HUD staff only. See the [HUD FHEO enforcement memo, May 22, 2026](https://www.hud.gov/sites/default/files/hudclips/documents/AS-Trainor-Enforcement-Guidance-Assessing-Requests-for-the-use-of-an-animal-as-a-reasonable-accommodation-under-the-fair-housing-act.pdf).",
-          "The statute did not change. The [Fair Housing Act and your ESA](/rights/fair-housing-act/) and the Texas Fair Housing Act ([Texas Property Code, Chapter 301](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.301.htm)) were not rewritten. The Texas Workforce Commission Civil Rights Division enforces the Texas statute separately from HUD. Private lawsuits remain available. Courts may reach different results. Sources reviewed report that Texas has no separate ESA housing statute. Confirm with counsel.",
-          "Pet fee treatment is less settled. A source reviewed reports that a July 2026 TDHCA FAQ says standard pet fees can be charged where only the Fair Housing Act applies and the household cannot show the animal is trained. Locate the original TDHCA document and read it before relying on this. See [pet deposits and fees](/rights/pet-deposits-and-fees/). Because an answer is less certain, learning it before you commit to a 12-month lease is worth more.",
-          "Texas HB 4164 concerns misrepresenting animals as assistance or service animals and does not set standards for letters. Read the [Texas Legislature HB 4164 bill analysis](https://capitol.texas.gov/tlodocs/88R/analysis/pdf/HB04164E.pdf).",
+          "Yes. You can contact a landlord or property manager before submitting your rental application to explain your need for an emotional support animal.",
+          "This can be particularly helpful when a property has a no-pets policy.",
+          "For example, if you are applying for an apartment in [Houston](/locations/houston/), you can inform the leasing office that you need a reasonable accommodation for your ESA and ask about its documentation process.",
+          "Submitting your request early can help:",
+          "Clarify the property's accommodation procedure.",
+          "Allow time for documentation review.",
+          "Avoid last-minute move-in complications.",
+          "Establish clear communication with management.",
+          "Remember that requesting an ESA accommodation does not remove legitimate rental eligibility requirements.",
         ],
       },
       {
-        id: "four-timing-options",
-        title: "Your four timing options in Texas",
+        id: "after-applying",
+        title: "Can You Submit an ESA Request After Applying?",
         paragraphs: [
-          "For [ESAs in no-pet apartments](/rights/no-pet-apartments/), the timing table below is the comparison. Each option states when it fits, what you gain, and what you risk.",
-        ],
-        table: {
-          columns: ["When you ask", "Main advantage", "Main risk", "Best fit"],
-          rows: [
-            [
-              "Before you apply",
-              "You get the answer before paying fees",
-              "Earlier disclosure of disability-related need",
-              "No-pet buildings, or when you have several options",
-            ],
-            [
-              "After approval, before signing",
-              "You can still negotiate the pet addendum",
-              "The application may have asked about pets",
-              "Pet-friendly buildings where fees are the question",
-            ],
-            [
-              "After signing, before move-in",
-              "Lease is secured",
-              "Fewer alternatives if refused",
-              "You acquired the animal or need after signing",
-            ],
-            [
-              "After move-in or at renewal",
-              "No statutory deadline (confirm with counsel)",
-              "Possible violation notice and weaker position",
-              "New diagnosis, new animal, or policy change",
-            ],
-          ],
-        },
-        subsections: [
-          {
-            id: "before-you-apply",
-            title: "Option 1: Before you apply",
-            paragraphs: [
-              "Gain: you learn the answer before paying application fees or a deposit.",
-              "Risk: you share disability-related information earlier. Fair housing law prohibits discrimination at the application stage. Keep every message in writing.",
-            ],
-          },
-          {
-            id: "after-approval-before-signing",
-            title: "Option 2: After approval, before signing",
-            paragraphs: [
-              "Gain: you can negotiate the pet addendum before the lease binds you.",
-              "Risk: the application likely asked about pets. Answer it truthfully.",
-            ],
-          },
-          {
-            id: "after-signing-before-move-in",
-            title: "Option 3: After signing, before move-in",
-            paragraphs: [
-              "Gain: you have a signed lease.",
-              "Risk: the lease may already contain a no-pet clause, and a refusal now leaves you with fewer choices.",
-            ],
-          },
-          {
-            id: "after-move-in-or-renewal",
-            title: "Option 4: After move-in or at renewal",
-            paragraphs: [
-              "Gain: requests are not tied to a deadline in the statute. Confirm this with counsel, since the withdrawn 2020 notice was the source most sites cited for any time.",
-              "Risk: if the animal is already living there without permission, you may hold a violation notice and a weaker position. See [what to do if a landlord denies your request](/rights/landlord-denials/). For a later lease term, see [annual ESA letter renewal](/renewal/).",
-            ],
-          },
+          "Yes. You do not have to disclose your need for an ESA before submitting your rental application.",
+          "If you have already applied for an apartment in [Dallas](/locations/dallas/), [Austin](/locations/austin/), [San Antonio](/locations/san-antonio/), or another Texas city, you can still request a reasonable accommodation while the application is under review.",
+          "To do this:",
+          "Contact the property manager or leasing office.",
+          "Explain that you are requesting an ESA accommodation.",
+          "Provide appropriate supporting documentation if requested.",
+          "Ask whether additional information is needed.",
+          "Keep a record of your communication.",
+          "You generally do not need to disclose your complete medical history or detailed diagnosis to request an accommodation.",
         ],
       },
       {
-        id: "which-timing-fits",
-        title: "Which timing fits your situation",
+        id: "after-signing",
+        title: "Can You Request an ESA Accommodation After Signing a Lease?",
         paragraphs: [
-          "City context is in the [Houston](/locations/houston/), [Dallas](/locations/dallas/), and [Austin](/locations/austin/) renter guides.",
+          "Yes. Signing a lease does not automatically prevent you from requesting an ESA accommodation.",
+          "Under the Fair Housing Act, eligible tenants can request reasonable accommodations during an existing tenancy.",
+          "For example, if you move into an apartment and later receive an evaluation from a licensed mental health professional establishing a disability-related need for an emotional support animal, you can submit an accommodation request to your landlord.",
+          "A property's standard no-pets policy does not automatically prohibit assistance animals.",
+          "However, housing providers may deny requests in certain legally recognized circumstances, such as an individualized finding that an animal poses a direct threat that cannot be reduced through reasonable measures.",
         ],
-        table: {
-          columns: ["Your situation", "Suggested timing", "Why", "Watch for"],
-          rows: [
-            [
-              "No-pet building, new animal you plan to bring",
-              "Before applying, or right after approval",
-              "You can still pick another unit if refused",
-              "Application fees already paid",
-            ],
-            [
-              "Pet-friendly building that charges pet fees",
-              "Before signing",
-              "Settle fee treatment before the lease locks it in",
-              "Fee rules are unsettled after 2026. Get the answer in writing.",
-            ],
-            [
-              "Application portal screens pets automatically",
-              "Answer truthfully, then send the written request the same day",
-              "Portals may assess fees by default",
-              "Skipping or misanswering the pet question",
-            ],
-            [
-              "Lease signed, animal not yet moved in",
-              "Immediately, before move-in",
-              "Avoids a violation",
-              "A no-pet clause",
-            ],
-            [
-              "Animal already living there, violation notice received",
-              "Immediately in writing, and consider legal advice",
-              "Deadlines in the notice run separately from your request",
-              "Notice deadlines and eviction timelines",
-            ],
-            [
-              "Renewal with a new pet policy",
-              "At least 30 days before renewal",
-              "Leaves time for a response",
-              "Rent increases or new fees at renewal",
-            ],
-          ],
-        },
       },
       {
-        id: "application-asks-about-pets",
-        title: "What to do when the application asks about pets",
+        id: "texas-law",
+        title: "What Does Texas Law Say About ESA Requests?",
         paragraphs: [
-          "Answer truthfully. Do not say you have no animals if you do.",
-          "Many portals assess pet fees by default. A written accommodation request can be sent the same day.",
-          "Keep a copy or screenshot of the application answers.",
+          "Texas renters are generally protected by the federal Fair Housing Act and applicable state fair housing requirements.",
+          "The FHA requires covered housing providers to consider reasonable accommodation requests when necessary to provide individuals with disabilities an equal opportunity to use and enjoy their homes.",
+          "Importantly, the law does not establish a specific deadline for submitting an ESA request.",
+          "Eligible housing accommodations may include:",
+          "Exceptions to no-pets policies.",
+          "Waiver of pet deposits and pet rent for approved assistance animals.",
+          "Consideration of appropriate documentation without requiring unnecessary medical information.",
+          "Individualized consideration rather than automatic rejection based on general breed or size restrictions.",
+          "Tenants remain responsible for actual property damage caused by their animals.",
+        ],
+      },
+      {
+        id: "documents",
+        title: "What Documents Do You Need for an ESA Request?",
+        paragraphs: [
+          "A landlord may request reliable supporting information when your disability-related need for an assistance animal is not readily apparent or already known.",
+          "An ESA letter from a qualified, licensed healthcare professional who has evaluated you can help support your request. See [ESA letter requirements in Texas](/requirements/).",
+          "A housing-related ESA letter generally includes:",
+          "The professional's name and credentials.",
+          "Relevant license information.",
+          "Confirmation of a disability-related need for an assistance animal.",
+          "The professional's signature and contact information.",
+          "Landlords generally cannot require complete medical records, detailed diagnostic information, or ESA registration certificates as a substitute for appropriate supporting documentation.",
         ],
       },
       {
         id: "how-to-submit",
-        title: "How to submit the request, step by step",
+        title: "How to Submit an ESA Accommodation Request to Your Landlord",
         paragraphs: [
-          "Send the request in writing, by email or the landlord's portal.",
-          "Attach your letter from a licensed provider, if you have one. See [ESA letter requirements in Texas](/requirements/).",
-          "Do not send diagnoses, therapy notes or medical records. Offer to answer reasonable follow-up questions through your provider.",
-          "State whether the animal is trained and, if it is, what task it performs.",
-          "Ask for a written response by a date you choose.",
-          "Keep every message and note the date of each follow-up.",
-          "The sample below is an example, not legal advice. It does not include a diagnosis.",
-          "Subject: Reasonable accommodation request for [property address]",
-          "Hello [Landlord or property manager name],",
-          "I am writing to request a reasonable accommodation under the Fair Housing Act and the Texas Fair Housing Act to live with my assistance animal at [address], despite the building's pet policy. I have a disability-related need for the animal. A letter from my licensed provider is attached.",
-          "[Optional if the animal is trained: My animal is trained to [task].]",
-          "Please confirm in writing whether the request is approved, and tell me what additional information you need, if any. I would appreciate a reply by [date].",
-          "Thank you,",
-          "[Name, phone number]",
+          "You can generally submit your request verbally or in writing. However, written communication is helpful because it creates a record.",
+          "Follow these simple steps:",
+          "Identify the correct landlord or property manager.",
+          "Prepare your ESA documentation.",
+          "Clearly explain your reasonable accommodation request.",
+          "Submit the supporting documentation through the appropriate channel.",
+          "Save copies of your request and the landlord's response.",
+        ],
+        subsections: [
+          {
+            id: "sample-email",
+            title: "Sample ESA Accommodation Request Email",
+            paragraphs: [
+              "Subject: Request for Reasonable Accommodation – Emotional Support Animal",
+              "Dear Property Manager,",
+              "I am writing to request a reasonable accommodation to keep my emotional support animal in the rental property.",
+              "I have supporting documentation from a licensed healthcare professional regarding my disability-related need for an emotional support animal. Please let me know the appropriate process for submitting this documentation for review.",
+              "Thank you for your time and consideration.",
+              "Best regards, [Your Name]",
+            ],
+          },
         ],
       },
       {
-        id: "if-the-landlord-says-no",
-        title: "If the landlord says no or does not answer",
+        id: "if-denied",
+        title: "What If Your Landlord Denies Your ESA Request?",
         paragraphs: [
-          "Follow up in writing and ask what information is missing. See [what to do if a landlord denies your request](/rights/landlord-denials/).",
-          "The three routes are a Texas Workforce Commission complaint, a [HUD fair housing complaint](https://www.hud.gov/fairhousing), and a private lawsuit. HUD's current enforcement posture makes the state route and private counsel more relevant for untrained ESAs.",
-          "Confirm current filing deadlines with TWC and HUD before you rely on a number.",
+          "If your landlord denies or delays your request, consider taking these steps:",
+          "Ask for the reason in writing.",
+          "Review your supporting documentation.",
+          "Respond to reasonable follow-up questions.",
+          "Request reconsideration if appropriate.",
+          "Contact HUD or a fair housing professional if you believe your rights have been violated.",
+          "You can learn more about housing discrimination complaints through the [U.S. Department of Housing and Urban Development (HUD)](https://www.hud.gov/fairhousing). See also [what to do if a landlord denies your request](/rights/landlord-denials/).",
         ],
       },
       {
-        id: "trained-or-untrained",
-        title: "Trained animal or untrained ESA: why the difference matters now",
+        id: "conclusion",
+        title: "Conclusion: Submit Your ESA Request at the Right Time",
         paragraphs: [
-          "A service animal, under the ADA, is a trained animal. HUD now uses that training standard for its enforcement. Comfort or companionship alone is not a task under that definition. See [ESA versus service animal](/rights/esa-vs-service-animal/).",
-          "Do not claim an animal is a service animal if it is not trained. Texas law makes misrepresenting an animal as an assistance or service animal an offense.",
-        ],
-      },
-      {
-        id: "next-step",
-        title: "Next step",
-        paragraphs: [
-          "If you need a letter, [start a confidential assessment](https://survey.myesatherapist.com/v1?state=Texas&utm_source=blog&utm_medium=article&utm_campaign=esa-request-before-or-after-lease-application-texas). A letter is issued only if the clinician finds it appropriate, and no outcome is guaranteed.",
-          "The second action is the sample request email above.",
+          "You can submit an ESA accommodation request in Texas before applying for an apartment, during the application process, or after signing a lease.",
+          "The Fair Housing Act does not require you to make your request at one specific stage. However, submitting your documentation early can make communication with your landlord easier and help prevent unnecessary move-in delays.",
+          "If you need an emotional support animal, an individual evaluation by a licensed mental health professional can help establish whether an ESA is appropriate for your circumstances.",
+          "Looking for an ESA letter in Texas? Learn more about the [Texas ESA letter evaluation process](/how-it-works/) and understand how appropriate documentation can support your housing accommodation request.",
         ],
       },
     ],
     faqs: [
       {
-        question: "Do I have to tell my landlord about my ESA before I apply?",
+        question: "Should I tell my landlord about my ESA before applying?",
         answer:
-          "No rule requires it at the application stage. Asking before you sign lets you learn the answer while you can still choose another home. Do not misanswer pet questions.",
+          "You are not generally required to disclose your need for an ESA before applying. However, making an accommodation request early can help simplify the rental process.",
       },
       {
-        question: "Can I submit an ESA letter after I sign the lease in Texas?",
+        question: "Can I submit an ESA letter after signing a lease in Texas?",
         answer:
-          "Yes, the request can be made. The lease may already contain a no-pet clause, and fee treatment is unsettled.",
+          "Yes. Eligible tenants can request a reasonable accommodation after signing a lease or moving into a rental property.",
       },
       {
-        question: "Can a landlord deny my application because I have an ESA?",
+        question: "Can a Texas landlord reject my application because I have an ESA?",
         answer:
-          "Fair housing law prohibits disability discrimination. Landlords may decline some animal accommodation requests, and HUD's 2026 standard gives them more room for untrained animals.",
+          "A covered housing provider cannot unlawfully discriminate against an applicant because of a disability or disability-related accommodation request. However, legitimate rental eligibility requirements still apply.",
       },
       {
-        question: "Can I get an ESA letter after I already have the animal?",
+        question: "Can a landlord charge pet rent for an ESA?",
         answer:
-          "Yes. The letter documents your need. It does not depend on when you got the animal.",
+          "Generally, no. Covered housing providers cannot charge pet rent or pet deposits for an approved assistance animal. Tenants may still be responsible for actual damage.",
       },
       {
-        question: "Will I be charged pet rent if I ask after signing?",
+        question: "Does an ESA letter guarantee landlord approval?",
         answer:
-          "Possibly. Fee treatment is unsettled. Ask in writing before signing.",
+          "No. An ESA letter supports your accommodation request but does not automatically guarantee approval. The landlord may evaluate the request under applicable fair housing requirements.",
       },
       {
-        question: "What should I say when the application asks about pets?",
-        answer: "Answer truthfully and send the written request the same day.",
-      },
-      {
-        question: "Can the landlord ask for my diagnosis?",
+        question: "Can I request an ESA accommodation verbally?",
         answer:
-          "Do not send diagnoses, therapy notes, or medical records. Offer to answer reasonable follow-up questions through your provider. Confirm the current standard with counsel, since the 2020 notice that described it was withdrawn.",
-      },
-      {
-        question: "Is there a deadline to submit a request?",
-        answer:
-          "The statute sets no request deadline. Complaint deadlines do exist. Confirm current filing deadlines with TWC and HUD before you rely on a number.",
-      },
-      {
-        question: "Does the 2026 HUD change mean landlords can ignore ESA letters in Texas?",
-        answer:
-          "No. The statutes did not change, TWC enforces the Texas law, and private suits remain. Landlords have more room to decline requests for untrained animals.",
+          "Yes. Requests can generally be made verbally or in writing. Written requests are recommended because they provide a record of communication.",
       },
     ],
   },

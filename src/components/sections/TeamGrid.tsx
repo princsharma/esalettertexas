@@ -61,7 +61,7 @@ function SpotlightDoctorCard({
         {!isCenter && (
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-0 bg-[#FAF8F4]/60 backdrop-blur-[0.5px] transition-opacity duration-300 group-hover:bg-[#FAF8F4]/40"
+            className="pointer-events-none absolute inset-0 bg-[#FAF8F4]/45 transition-opacity duration-300 group-hover:bg-[#FAF8F4]/25"
           />
         )}
 

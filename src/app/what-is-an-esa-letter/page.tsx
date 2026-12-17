@@ -139,6 +139,7 @@ export default function WhatIsAnEsaLetterPage() {
               src="/images/fair house_act_2.webp"
               alt="Fair Housing Act protections for ESA owners in Texas"
               fill
+              quality={95}
               sizes="(max-width: 1024px) 100vw, 48rem"
               className="object-cover"
             />

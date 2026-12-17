@@ -114,6 +114,7 @@ export default function RenewalPage() {
                 src="/images/woman_document_rounded.webp"
                 alt="Receiving a renewed, signed ESA letter"
                 fill
+                quality={95}
                 sizes="(max-width: 640px) 100vw, 24rem"
                 className="object-cover"
               />

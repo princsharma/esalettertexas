@@ -77,6 +77,7 @@ export function FaqGrouped({ groups }: { groups: FaqTopicGroup[] }) {
             src={activeImageSrc}
             alt={activeImageAlt}
             fill
+            quality={95}
             sizes="(max-width: 1024px) 90vw, 420px"
             className="object-cover transition-opacity duration-300"
             priority

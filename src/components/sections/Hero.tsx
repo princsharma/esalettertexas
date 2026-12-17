@@ -22,7 +22,7 @@ export function HeroPhotoBackdrop({ src }: { src: string }) {
           alt="Decorative background photo behind the page hero"
           fill
           preload
-          quality={75}
+          quality={95}
           sizes="100vw"
           className="media-photo"
         />
@@ -195,7 +195,7 @@ export function Hero({
                       alt={title}
                       fill
                       preload
-                      quality={75}
+                      quality={95}
                       sizes="(max-width: 1024px) 92vw, 520px"
                       className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                     />
@@ -268,7 +268,7 @@ export function Hero({
                         src={avatar.src}
                         alt={avatar.alt}
                         fill
-                        quality={75}
+                        quality={95}
                         sizes="40px"
                         className="object-cover object-top"
                       />
@@ -280,7 +280,7 @@ export function Hero({
                         src={image}
                         alt="Emotional support pet"
                         fill
-                        quality={75}
+                        quality={95}
                         sizes="40px"
                         className="object-cover"
                       />

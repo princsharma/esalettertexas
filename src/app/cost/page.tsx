@@ -135,6 +135,7 @@ export default function CostPage() {
               src="/images/cozy_living_room_pets.webp"
               alt="How to spot an ESA letter scam before you pay"
               fill
+              quality={95}
               sizes="(max-width: 1024px) 100vw, 48rem"
               className="object-cover"
             />

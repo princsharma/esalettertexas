@@ -37,7 +37,7 @@ function ReviewCard({ review, duplicate = false }: { review: ReviewItem; duplica
               src={review.avatar}
               alt={duplicate ? "" : review.avatarAlt}
               fill
-              quality={90}
+              quality={95}
               sizes="48px"
               className="object-cover"
             />
