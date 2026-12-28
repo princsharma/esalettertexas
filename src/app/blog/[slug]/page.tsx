@@ -12,6 +12,7 @@ import {
 import { Container } from "@/components/ui/Container";
 import { CONDITIONS_REVIEWER } from "@/data/silos/conditions";
 import { BLOG_POSTS } from "@/data/blog/posts";
+import type { BlogPostCta, BlogPostSection } from "@/data/blog/types";
 import { JsonLd } from "@/components/seo/JsonLd";
 import {
   categoryArchiveHref,
@@ -86,6 +87,67 @@ function BlogTable({
   );
 }
 
+function BlogSection({
+  section,
+  cta,
+  ctaHref,
+}: {
+  section: BlogPostSection;
+  cta?: BlogPostCta;
+  ctaHref: string;
+}) {
+  return (
+    <section id={section.id} className="scroll-mt-24">
+      <h2>{section.title}</h2>
+      {section.paragraphs.map((p, i) => (
+        <RichParagraph key={i} text={p} />
+      ))}
+      {section.image && (
+        <Image
+          src={section.image.src}
+          alt={section.image.alt}
+          width={section.image.width}
+          height={section.image.height}
+          quality={95}
+          sizes="(max-width: 1280px) 92vw, 1120px"
+          className="not-prose my-6 h-auto w-full rounded-card shadow-card"
+        />
+      )}
+      {section.table && <BlogTable table={section.table} />}
+      {section.subsections?.map((sub) =>
+        sub.variant === "callout" ? (
+          <div
+            key={sub.id}
+            id={sub.id}
+            className="not-prose my-6 scroll-mt-24 rounded-card border border-brand-200 border-l-4 border-l-brand-600 bg-brand-50/70 p-5 sm:p-6"
+          >
+            <h3 className="font-display text-lg font-bold text-neutral-900 sm:text-xl">
+              {sub.title}
+            </h3>
+            <div className="mt-3 space-y-2.5 text-sm leading-relaxed text-neutral-700 sm:text-base [&_a]:font-semibold [&_a]:text-brand-700 [&_a]:underline">
+              {sub.paragraphs.map((p, i) => (
+                <RichParagraph key={i} text={p} />
+              ))}
+            </div>
+          </div>
+        ) : (
+          <div key={sub.id} id={sub.id} className="scroll-mt-24">
+            <h3>{sub.title}</h3>
+            {sub.paragraphs.map((p, i) => (
+              <RichParagraph key={i} text={p} />
+            ))}
+          </div>
+        ),
+      )}
+      {section.showCta && cta && (
+        <div className="not-prose my-8">
+          <CtaBand title={cta.title} subhead={cta.subhead} ctaLabel={cta.label} ctaHref={ctaHref} />
+        </div>
+      )}
+    </section>
+  );
+}
+
 export function generateStaticParams() {
   return BLOG_POSTS.map((p) => ({ slug: p.slug }));
 }
@@ -107,11 +169,15 @@ export default async function BlogPostPage({ params }: PageProps) {
   const words = countWords(post);
   const showToc =
     words > 1000 || post.sections.some((section) => section.table || section.subsections?.length);
+  const mainSections = post.sections.filter((section) => !section.afterFaqs);
+  const closingSections = post.sections.filter((section) => section.afterFaqs);
+  const faqTitle = post.faqTitle ?? "Frequently asked questions";
   const toc = [
-    ...post.sections.map((s) => ({ id: s.id, label: s.title })),
+    ...mainSections.map((s) => ({ id: s.id, label: s.title })),
     ...(post.faqs?.length
-      ? [{ id: "frequently-asked-questions", label: "Frequently asked questions" }]
+      ? [{ id: "frequently-asked-questions", label: faqTitle }]
       : []),
+    ...closingSections.map((s) => ({ id: s.id, label: s.title })),
   ];
 
   const pageUrl = absoluteUrl(`/blog/${post.slug}/`);
@@ -150,7 +216,7 @@ export default async function BlogPostPage({ params }: PageProps) {
             <div className="relative mt-8 aspect-[16/9] overflow-hidden rounded-card shadow-card">
               <Image
                 src={post.image}
-                alt={post.title}
+                alt={post.imageAlt ?? post.title}
                 fill
                 quality={95}
                 className="object-cover object-[center_20%]"
@@ -160,9 +226,11 @@ export default async function BlogPostPage({ params }: PageProps) {
             </div>
           )}
 
-          <div className="mt-8 not-prose">
-            <AuthorBox {...CONDITIONS_REVIEWER} />
-          </div>
+          {post.clinicianReviewed !== false && (
+            <div className="mt-8 not-prose">
+              <AuthorBox {...CONDITIONS_REVIEWER} />
+            </div>
+          )}
 
           {showToc && (
             <div className="mt-10">
@@ -171,43 +239,12 @@ export default async function BlogPostPage({ params }: PageProps) {
           )}
 
           <div className="prose prose-neutral mt-10 max-w-none">
-            {post.sections.map((section) => (
-              <section key={section.id} id={section.id} className="scroll-mt-24">
-                <h2>{section.title}</h2>
-                {section.paragraphs.map((p, i) => (
-                  <RichParagraph key={i} text={p} />
-                ))}
-                {section.table && <BlogTable table={section.table} />}
-                {section.subsections?.map((sub) =>
-                  sub.variant === "callout" ? (
-                    <div
-                      key={sub.id}
-                      id={sub.id}
-                      className="not-prose my-6 scroll-mt-24 rounded-card border border-brand-200 border-l-4 border-l-brand-600 bg-brand-50/70 p-5 sm:p-6"
-                    >
-                      <h3 className="font-display text-lg font-bold text-neutral-900 sm:text-xl">
-                        {sub.title}
-                      </h3>
-                      <div className="mt-3 space-y-2.5 text-sm leading-relaxed text-neutral-700 sm:text-base [&_a]:font-semibold [&_a]:text-brand-700 [&_a]:underline">
-                        {sub.paragraphs.map((p, i) => (
-                          <RichParagraph key={i} text={p} />
-                        ))}
-                      </div>
-                    </div>
-                  ) : (
-                    <div key={sub.id} id={sub.id} className="scroll-mt-24">
-                      <h3>{sub.title}</h3>
-                      {sub.paragraphs.map((p, i) => (
-                        <RichParagraph key={i} text={p} />
-                      ))}
-                    </div>
-                  ),
-                )}
-              </section>
+            {mainSections.map((section) => (
+              <BlogSection key={section.id} section={section} cta={post.cta} ctaHref={assessmentHref} />
             ))}
             {post.faqs && post.faqs.length > 0 && (
               <section id="frequently-asked-questions" className="scroll-mt-24">
-                <h2>Frequently asked questions</h2>
+                <h2>{faqTitle}</h2>
                 {post.faqs.map((item) => (
                   <div key={item.question}>
                     <h3>{item.question}</h3>
@@ -216,13 +253,19 @@ export default async function BlogPostPage({ params }: PageProps) {
                 ))}
               </section>
             )}
+            {closingSections.map((section) => (
+              <BlogSection key={section.id} section={section} cta={post.cta} ctaHref={assessmentHref} />
+            ))}
           </div>
 
           <div className="not-prose mt-10">
             <CtaBand
-              title="See If You Qualify for an ESA Letter"
-              subhead="A letter is issued only if the clinician finds it appropriate. No outcome is guaranteed."
-              ctaLabel="Start a confidential assessment"
+              title={post.cta?.title ?? "See If You Qualify for an ESA Letter"}
+              subhead={
+                post.cta?.subhead ??
+                "A letter is issued only if the clinician finds it appropriate. No outcome is guaranteed."
+              }
+              ctaLabel={post.cta?.label ?? "Start a confidential assessment"}
               ctaHref={assessmentHref}
             />
           </div>

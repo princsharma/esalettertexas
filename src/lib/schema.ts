@@ -102,11 +102,14 @@ export function articleSchema(post: BlogPostRecord, pageUrl: string) {
     description: post.excerpt,
     datePublished: post.publishedAt,
     dateModified: modified,
-    author: {
-      "@type": "Person",
-      name: CONDITIONS_REVIEWER.name,
-      jobTitle: CONDITIONS_REVIEWER.credentials,
-    },
+    author:
+      post.clinicianReviewed === false
+        ? { "@type": "Organization", "@id": ORG_ID, name: SITE.name, url: SITE.url }
+        : {
+            "@type": "Person",
+            name: CONDITIONS_REVIEWER.name,
+            jobTitle: CONDITIONS_REVIEWER.credentials,
+          },
     publisher: { "@id": ORG_ID },
     mainEntityOfPage: pageUrl,
     image: post.image ? [absoluteUrl(post.image)] : undefined,
