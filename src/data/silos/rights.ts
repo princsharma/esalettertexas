@@ -45,12 +45,12 @@ export const RIGHTS_CLUSTER_CARDS: SiloCard[] = [
   },
   {
     title: "What to Do If a Landlord Denies Your ESA",
-    description: "Valid vs invalid denials, response steps, and HUD complaints.",
+    description: "Denial reasons, response steps, and complaint options.",
     href: "/rights/landlord-denials/",
   },
   {
     title: "Pet Deposits and Fees",
-    description: "What landlords cannot charge and recovering wrongful fees.",
+    description: "Pet rent and deposits after HUD's 2026 memo, and how to dispute a fee.",
     href: "/rights/pet-deposits-and-fees/",
   },
   {
@@ -88,22 +88,22 @@ export const RIGHTS_PILLAR_FAQS: FaqItem[] = [
   {
     question: "Does Texas have its own ESA housing law besides the FHA?",
     answer:
-      "Yes. Texas House Bill 4164 works alongside the federal Fair Housing Act. It limits certain documentation demands and creates state penalties for fraudulent ESA letters while leaving valid accommodation rights intact.",
+      "Yes. The Texas Fair Housing Act, Chapter 301 of the Property Code, has its own reasonable-accommodation rule. It does not mention ESAs by name. House Bill 4164 is separate: it penalizes misrepresenting an animal as a trained assistance or service animal and does not set housing letter rules.",
   },
   {
     question: "Can a landlord in Texas refuse my ESA because of a no-pets rule?",
     answer:
-      "Generally no. A no-pets policy does not override a reasonable accommodation for a disability-related need when you have valid documentation from a licensed provider.",
+      "A no-pets policy does not stop you from requesting an exception, and a covered landlord should consider it on the facts. But approval is not automatic. Since May 2026, HUD no longer presumes that requests for untrained ESAs are reasonable.",
   },
   {
     question: "Can my landlord charge a pet deposit for an ESA?",
     answer:
-      "No. Landlords cannot charge pet rent, pet deposits, or breed-based fees for a recognized assistance animal. They may still charge for actual damage the animal causes.",
+      "It depends. HUD withdrew its blanket guidance against pet fees for assistance animals, so your lease, applicable law, and the facts of your request matter. You can ask for a waiver. Landlords may charge for actual damage in any case.",
   },
   {
     question: "Where do I file a housing discrimination complaint in Texas?",
     answer:
-      "You can file with HUD's Office of Fair Housing and Equal Opportunity or with the Texas Workforce Commission Civil Rights Division, typically within one year of the alleged discrimination.",
+      "You can file with HUD's Office of Fair Housing and Equal Opportunity or with the Texas Workforce Commission Civil Rights Division, typically within one year of the alleged discrimination. Under its May 2026 memo, HUD is less likely to pursue complaints about untrained ESAs.",
   },
 ];
 
@@ -114,7 +114,7 @@ export const ESA_VS_SERVICE_COMPARISON = {
   rows: [
     { label: "Primary purpose", values: ["Emotional support & companionship", "Perform specific tasks for a disability"] },
     { label: "Training required", values: ["No special training", "Task-trained for handler's disability"] },
-    { label: "Fair Housing Act (housing)", values: [true, true] },
+    { label: "HUD view of housing requests (May 2026)", values: ["Not presumptively reasonable", "Presumptively reasonable if task-trained"] },
     { label: "Public access (stores, restaurants)", values: [false, true] },
     { label: "Air travel (current DOT rules)", values: [false, true] },
     { label: "Typical documentation", values: ["ESA letter from licensed provider", "No federal letter required; behavior proves status"] },

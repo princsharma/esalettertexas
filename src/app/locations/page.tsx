@@ -57,7 +57,7 @@ export default function LocationsPillarPage() {
         <ArticleSection id="statewide-overview" index={1} title="Statewide Overview">
           <p>
             Whether you rent in Houston, a Dallas high-rise, or a San Antonio suburb, the same
-            federal Fair Housing Act and Texas HB 4164 documentation standards apply. City guides
+            federal Fair Housing Act and Texas Fair Housing Act apply. City guides
             below explain local rental markets and municipal animal rules—they do not replace
             statewide accommodation rights.
           </p>
@@ -65,10 +65,10 @@ export default function LocationsPillarPage() {
 
         <ArticleSection id="rules-everywhere-tx" index={2} title="How Rules Apply Everywhere in Texas">
           <p>
-            Landlords may verify your provider’s license and request reliable documentation, but
-            cannot demand registry certificates or reject ESAs solely because of no-pet clauses.
-            Breed and weight limits must yield unless there is an individualized safety record for
-            your animal. See our{" "}
+            Landlords may verify your provider’s license and request reliable documentation. You can
+            ask for an exception to a no-pet clause, or to a breed or weight limit, as a reasonable
+            accommodation. Since May 2026, HUD no longer presumes that such requests are reasonable
+            for untrained ESAs, so the decision depends on the facts. See our{" "}
             <a href="/rights/" className="font-semibold text-brand-700 hover:text-brand-800">
               housing rights library
             </a>{" "}

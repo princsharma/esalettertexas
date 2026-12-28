@@ -54,7 +54,7 @@ export const LOCATION_CITIES: Record<LocationCitySlug, CityCmsRecord> = {
     heroSubhead:
       "Navigate Harris County’s large rental market and property-manager expectations with FHA-backed documentation.",
     quickAnswer:
-      "Houston renters with valid ESA letters can request reasonable accommodation under the Fair Housing Act even when leases ban pets. Local pet registration and breed policies do not override federal housing rights when documentation is reliable.",
+      "Houston renters with valid ESA letters can request reasonable accommodation under the Fair Housing Act even when leases ban pets. A letter supports the request, but approval depends on the facts.",
     cityInfoPanel: {
       stats: [
         { label: "Counties in this guide", value: "Harris and nearby" },
@@ -108,11 +108,11 @@ export const LOCATION_CITIES: Record<LocationCitySlug, CityCmsRecord> = {
     faqs: [
       {
         question: "Do Houston landlords always accept ESAs?",
-        answer: "Covered housing must consider reasonable requests; denial requires specific, individualized reasons - not a blanket no-pets rule.",
+        answer: "Covered housing must consider reasonable requests; approval is not automatic. Since May 2026, HUD no longer presumes that requests for untrained ESAs are reasonable.",
       },
       {
         question: "Does Harris County charge pet fees for ESAs?",
-        answer: "Assistance animals are not pets under the FHA; pet rent and deposits should be waived with approved accommodation.",
+        answer: "The county does not set pet fees for private rentals. Whether a landlord may charge one depends on your lease, applicable law, and your accommodation request. HUD withdrew its blanket guidance against such fees.",
       },
       {
         question: "Does Houston issue an ESA permit?",
@@ -159,7 +159,7 @@ export const LOCATION_CITIES: Record<LocationCitySlug, CityCmsRecord> = {
       localRules: [
         "Dallas city code requires restraint and sanitation for animals in public; registration rules vary by suburb - Dallas, Garland, and Plano differ.",
         "Dallas Animal Services handles city licensing and lost-pet reporting.",
-        "Some Uptown and Deep Ellum leases include explicit breed schedules - FHA still requires case-by-case ESA review.",
+        "Some Uptown and Deep Ellum leases include explicit breed schedules - ask in writing for a case-by-case review of your request.",
       ],
       resources: [
         { label: "Dallas Fair Housing Office (city)", href: "https://dallascityhall.com/" },
@@ -181,7 +181,7 @@ export const LOCATION_CITIES: Record<LocationCitySlug, CityCmsRecord> = {
         title: "Local Landlord Practices",
         paragraphs: [
           "DFW property managers frequently batch-verify licenses through Texas behavioral health boards. Keep your therapist’s LPC/LCSW number visible on the letter.",
-          "Denials citing ‘insurance breed restrictions’ should be challenged with HUD guidance requesting individualized assessment.",
+          "Denials citing ‘insurance breed restrictions’ can be answered by asking for a written decision about your actual animal. HUD's earlier guidance on breed limits has been withdrawn, so do not rely on it.",
         ],
       },
       {
@@ -211,7 +211,7 @@ export const LOCATION_CITIES: Record<LocationCitySlug, CityCmsRecord> = {
       },
       {
         question: "Can a Uptown or downtown building keep a weight limit?",
-        answer: "A pet weight cap is one of the rules an accommodation asks them to waive. It is not a separate ban on assistance animals.",
+        answer: "A pet weight cap is one of the rules an accommodation asks them to waive. The landlord should consider the request on its facts, but does not have to grant every one.",
       },
       {
         question: "Should I email the regional office and the leasing agent?",
@@ -219,7 +219,7 @@ export const LOCATION_CITIES: Record<LocationCitySlug, CityCmsRecord> = {
       },
       {
         question: "Do breed rules in a Dallas pet addendum decide the request?",
-        answer: "No. Breed alone is not a direct-threat finding. Ask for a written decision about the animal you actually have.",
+        answer: "Not by themselves. You can ask for an exception and a written decision about the animal you actually have, but approval is not guaranteed for an untrained ESA.",
       },
     ],
     relatedRights: [
@@ -427,7 +427,7 @@ export const LOCATION_CITIES: Record<LocationCitySlug, CityCmsRecord> = {
       ],
       localRules: [
         "Fort Worth requires registration and rabies compliance for dogs and cats via Code Compliance / Animal Care.",
-        "Stockyards and West 7th loft HOAs may impose architectural pet rules that cannot block FHA accommodation but may govern conduct.",
+        "Stockyards and West 7th loft HOAs may impose architectural pet rules. You can ask for an exception as a reasonable accommodation.",
         "Tornado season prep plans should include your ESA in emergency housing discussions with landlords.",
       ],
       resources: [
@@ -440,7 +440,7 @@ export const LOCATION_CITIES: Record<LocationCitySlug, CityCmsRecord> = {
         id: "local-housing-market",
         title: "Local Housing & Rental Market",
         paragraphs: [
-          "Alliance and Walsh Ranch attract family relocations from DFW - leases often bundle pet DNA testing for dogs; ESAs are not subject to pet rent but may still need conduct compliance.",
+          "Alliance and Walsh Ranch attract family relocations from DFW - leases often bundle pet DNA testing for dogs; ask in writing how pet rent and conduct rules apply to your ESA.",
           "Near TCU, shared houses require explicit written approval from property managers, not just roommates.",
         ],
       },
@@ -448,7 +448,7 @@ export const LOCATION_CITIES: Record<LocationCitySlug, CityCmsRecord> = {
         id: "landlord-practices",
         title: "Local Landlord Practices",
         paragraphs: [
-          "Tarrant County judges see occasional deposit disputes - itemize communications if landlords retain pet fees after ESA approval.",
+          "Tarrant County judges see occasional deposit disputes - itemize communications if a landlord keeps pet fees that a written approval waived.",
           "Cross-county commuters to Dallas should use Texas-licensed providers to avoid ‘out-of-state letter’ delays.",
         ],
       },
@@ -483,7 +483,7 @@ export const LOCATION_CITIES: Record<LocationCitySlug, CityCmsRecord> = {
       },
       {
         question: "Can they charge a Fort Worth pet fee after approval?",
-        answer: "Pet rent and pet deposits should not remain on an approved assistance animal. Actual damage can still be charged.",
+        answer: "Check the written approval and your lease. If they waive the fee, ask for it to be removed. If they are silent, ask for a decision in writing, because HUD's blanket guidance against these fees was withdrawn. Actual damage can still be charged.",
       },
       {
         question: "Who do I call if the request is denied?",

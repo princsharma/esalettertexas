@@ -53,6 +53,8 @@ export type BlogPostRecord = {
   publishedAt: string;
   publishedDisplay: string;
   updatedDisplay?: string;
+  /** Show the dated notice about HUD's May 2026 memo above the article */
+  hudMemoNotice?: boolean;
   image?: string;
   /** Hero alt text; falls back to the title */
   imageAlt?: string;

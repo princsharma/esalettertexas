@@ -9,6 +9,7 @@ import {
   CtaBand,
   Breadcrumbs,
 } from "@/components/sections";
+import { HudMemoNotice } from "@/components/sections/HudMemoNotice";
 import { PAGE_HERO } from "@/data/page-heroes";
 import {
   RIGHTS_BLOG_POSTS,
@@ -48,13 +49,18 @@ export default function RightsPillarPage() {
         author={RIGHTS_REVIEWER}
         sidebarStickToColumn
       >
+        <div className="not-prose">
+          <HudMemoNotice />
+        </div>
+
         <ArticleSection id="overview" index={1} title="Overview">
           <p>
-            Texas renters with emotional support animals rely on two layers of law: the federal
-            Fair Housing Act (FHA) and Texas House Bill 4164. Together they protect disability-related
-            housing accommodations while pushing back on fake documentation and abusive registry
-            scams. If you have a legitimate need and a letter from a licensed provider, most
-            landlords must consider waiving no-pet rules, breed restrictions, and pet fees.
+            Texas renters with emotional support animals can request a reasonable accommodation under
+            two laws: the federal Fair Housing Act (FHA) and the Texas Fair Housing Act, Chapter 301
+            of the Property Code. Texas House Bill 4164 is separate and penalizes passing off an
+            untrained animal as a service animal. With a disability-related need and a letter from a
+            licensed provider, you can ask for an exception to no-pet rules, breed restrictions, or
+            pet fees. Approval is not automatic.
           </p>
           <p>
             This hub explains what housing providers may ask for, where they overstep, and how to
@@ -67,14 +73,16 @@ export default function RightsPillarPage() {
 
         <ArticleSection id="fair-housing-overview" index={2} title="Fair Housing Act Overview">
           <p>
-            The FHA prohibits disability discrimination in most rental housing. Emotional support
-            animals are assistance animals, not pets, when they relieve symptoms of a disability.
-            That means a &quot;no pets&quot; clause usually cannot block a documented ESA.
+            The FHA prohibits disability discrimination in most rental housing. It requires
+            covered landlords to make reasonable accommodations that may be necessary for a person
+            with a disability. The Act does not mention emotional support animals, and since May 2026
+            HUD no longer presumes that a request for an untrained ESA is reasonable. You can still
+            ask for an exception to a &quot;no pets&quot; clause, and it should be assessed on its facts.
           </p>
           <p>
             Landlords may request reliable documentation—typically a letter from a licensed mental
-            health professional or physician—but they cannot demand unlimited medical records or
-            registry IDs. Learn more in our{" "}
+            health professional or physician—and you generally should not have to provide full medical
+            records. No government registry ID exists. Learn more in our{" "}
             <a href="/rights/fair-housing-act/" className="font-semibold text-brand-700 hover:text-brand-800">
               Fair Housing Act guide
             </a>
@@ -114,9 +122,12 @@ export default function RightsPillarPage() {
             or causes substantial damage that cannot be mitigated.
           </p>
           <p>
-            <strong>Cannot:</strong> Charge pet rent or deposits for an ESA, enforce breed/size caps
-            without an individualized safety review, require registry certificates, or refuse solely
-            because the lease bans pets. See{" "}
+            <strong>Cannot:</strong> Refuse a reasonable accommodation that the law requires,
+            retaliate because you asked for one, or ignore the terms of your current lease.
+          </p>
+          <p>
+            <strong>Depends on the facts:</strong> Pet rent, deposits, and breed or size limits for
+            an untrained ESA. HUD withdrew its blanket guidance on these in 2025. See{" "}
             <a href="/rights/landlord-denials/" className="font-semibold text-brand-700 hover:text-brand-800">
               landlord denials
             </a>{" "}
