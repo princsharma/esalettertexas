@@ -1341,4 +1341,387 @@ export const BLOG_POSTS: BlogPostRecord[] = [
       },
     ],
   },
+  {
+    slug: "hud-may-2026-esa-memo-texas-renters",
+    title: "What HUD's May 2026 ESA Memo Means for Texas Renters",
+    excerpt:
+      "HUD's May 2026 memo changed how the Department handles housing complaints involving emotional support animals. Here's what Texas renters should understand about ESA accommodation requests, landlord policies, and their housing rights.",
+    categorySlug: "news-policy-updates",
+    publishedAt: "2026-12-28",
+    publishedDisplay: "Dec 28, 2026",
+    image: "/images/hud-may-2026-esa-memo-texas-renters.webp",
+    imageAlt: "HUD May 2026 ESA memo and emotional support animal housing in Texas",
+    clinicianReviewed: false,
+    siloLink: { label: "Texas ESA housing laws", href: "/rights/" },
+    assessmentHref:
+      "https://survey.myesatherapist.com/v1?state=Texas&utm_source=blog&utm_medium=article&utm_campaign=hud-may-2026-esa-memo-texas-renters",
+    cta: {
+      title: "Need an ESA Letter Evaluation in Texas?",
+      subhead:
+        "Understanding your housing needs is an important step. Connect with a licensed mental health professional for an individualized emotional support animal evaluation.",
+      label: "Get Started",
+    },
+    seo: {
+      metaTitle: "HUD's May 2026 ESA Memo: What Texas Renters Need to Know",
+      metaDescription:
+        "Learn how HUD's May 2026 ESA memo affects Texas renters, emotional support animal requests, housing accommodations, and landlord policies.",
+      dateModified: "2026-12-28",
+      robots: { index: true, follow: true },
+      openGraph: {
+        type: "article",
+        title: "What HUD's May 2026 ESA Memo Means for Texas Renters",
+        description:
+          "Understand HUD's 2026 ESA memo and what Texas renters should know about housing accommodations and emotional support animals.",
+        image: "/images/hud-may-2026-esa-memo-texas-renters.webp",
+      },
+    },
+    sections: [
+      {
+        id: "introduction",
+        title: "Introduction",
+        paragraphs: [
+          "On May 22, 2026, the U.S. Department of Housing and Urban Development (HUD) issued a memo that changed how it handles housing complaints about animals. If you rent in Texas and live with an emotional support animal (ESA), the HUD May 2026 ESA memo may affect how a landlord answers your request and what HUD does if you complain.",
+          "It helps to be precise about what happened. HUD changed its enforcement approach: which complaints it will pursue, and what it expects to see in them. It did not change the text of the Fair Housing Act, which only Congress can amend. It did not rewrite Texas law either.",
+          "That leaves renters with practical questions. Are ESA letters still useful? Can a landlord say no? Can you be charged pet rent? This guide explains what the memo says, how it fits with [Texas ESA housing laws](/rights/), and what to consider before you make a request. It is general information, not legal advice. If you are already in a dispute, speak with a fair housing organization or a Texas attorney.",
+        ],
+      },
+      {
+        id: "what-is-the-memo",
+        title: "What Is HUD's May 2026 ESA Memo?",
+        paragraphs: [
+          "The memo is [enforcement guidance from HUD's Office of Fair Housing and Equal Opportunity](https://www.hud.gov/sites/default/files/hudclips/documents/AS-Trainor-Enforcement-Guidance-Assessing-Requests-for-the-use-of-an-animal-as-a-reasonable-accommodation-under-the-fair-housing-act.pdf) (FHEO), issued by Assistant Secretary Craig W. Trainor. It tells HUD staff how to assess complaints about animals requested as a reasonable accommodation, meaning an exception to a housing rule that a person may need because of a disability.",
+        ],
+        subsections: [
+          {
+            id: "why-hud-issued-the-memo",
+            title: "Why HUD issued the May 22, 2026 memorandum",
+            paragraphs: [
+              "HUD's position is that its earlier guidance went further than the statute and regulations, and that it was adopted without formal public rulemaking. HUD also wants its approach to sit closer to the Americans with Disabilities Act (ADA), which defines a service animal by its training.",
+            ],
+          },
+          {
+            id: "what-changed-in-hud-approach",
+            title: "What changed in HUD's approach to assistance animals",
+            paragraphs: [
+              "Under the memo, FHEO will find reasonable cause and recommend charges in animal-related accommodation cases only when the animal has been individually trained to do work or perform tasks directly related to a person's disability. Open ESA cases are to be sent to a senior HUD enforcement official for a case-by-case decision.",
+            ],
+          },
+          {
+            id: "how-it-differs-from-previous-guidance",
+            title: "How the memo differs from previous HUD guidance",
+            paragraphs: [
+              "HUD's 2013 and 2020 assistance-animal notices treated emotional support as a reason an accommodation could be needed, with no training requirement. HUD withdrew both notices effective September 17, 2025, and published [the withdrawal in the Federal Register](https://www.federalregister.gov/documents/2026/04/06/2026-06624/notification-of-withdrawal-of-fair-housing-and-equal-opportunity-guidance-documents) on April 6, 2026. They should no longer be relied on as HUD guidance. Withdrawing them did not repeal the Fair Housing Act.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "what-changed-for-esas",
+        title: "What Changed for Emotional Support Animals Under HUD's New Policy?",
+        paragraphs: [
+          "The main change is in how HUD treats an untrained ESA compared with a task-trained animal.",
+        ],
+        table: {
+          columns: ["Topic", "Before the withdrawal", "HUD's approach since May 22, 2026"],
+          rows: [
+            [
+              "Untrained ESAs",
+              "Could qualify as assistance animals under HUD guidance",
+              "Not presumptively reasonable in HUD's enforcement review",
+            ],
+            [
+              "Task-trained animals",
+              "Recognized as assistance animals",
+              "Requests are treated as presumptively reasonable",
+            ],
+            [
+              "Pet fees",
+              "Guidance said not to charge them for assistance animals, including ESAs",
+              "No blanket expectation that fees are waived for untrained ESAs",
+            ],
+            [
+              "Fair Housing Act text",
+              "Requires reasonable accommodations that may be necessary",
+              "Unchanged",
+            ],
+          ],
+        },
+        subsections: [
+          {
+            id: "trained-animals-and-untrained-esas",
+            title: "The distinction between trained assistance animals and untrained ESAs",
+            paragraphs: [
+              "A trained assistance animal does something specific, such as alerting to a seizure or interrupting a panic attack on cue. An ESA helps through its presence and companionship. If you are unsure which describes your animal, start with [what an emotional support animal is](/what-is-an-esa-letter/) and [how ESAs and service animals differ](/rights/esa-vs-service-animal/).",
+            ],
+          },
+          {
+            id: "how-hud-evaluates-complaints",
+            title: "How HUD will evaluate reasonable accommodation complaints",
+            paragraphs: [
+              "HUD will look for individual training linked to the person's disability. A complaint about an untrained ESA is now much less likely to lead to a HUD charge. That describes what HUD will pursue. It is not a finding that every such request is unlawful or must be refused.",
+            ],
+          },
+          {
+            id: "pet-policies-and-fees",
+            title: "What the memo says about pet policies and fees",
+            paragraphs: [
+              "HUD no longer expects housing providers to automatically extend pet-policy exceptions, including fee waivers, to untrained ESAs. The memo does not order landlords to charge fees or to remove animals they have already approved.",
+            ],
+          },
+          {
+            id: "why-individual-circumstances-matter",
+            title: "Why individual circumstances matter",
+            paragraphs: [
+              "Your disability-related need, your lease, the type of property, and whether the housing receives federal funds can all change the analysis. The memo does not address separate duties under Section 504, which covers federally assisted housing, or under the ADA.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "esa-housing-rights-in-texas",
+        title: "Does the May 2026 HUD Memo Affect ESA Housing Rights in Texas?",
+        paragraphs: [
+          "Yes, in practice, because it changes what federal help you can expect from HUD. But the memo is only one part of the picture. Federal and state statutes still apply.",
+        ],
+        image: {
+          src: "/images/texas-renters-dogs-apartment-bedroom.webp",
+          alt: "Two women relaxing with their dogs in a bright apartment bedroom",
+          width: 1200,
+          height: 675,
+        },
+        subsections: [
+          {
+            id: "federal-fair-housing-act",
+            title: "Understanding the federal Fair Housing Act",
+            paragraphs: [
+              "The Fair Housing Act treats refusing a reasonable accommodation as discrimination when that accommodation may be necessary for a person with a disability to have an equal opportunity to use and enjoy a home. That language is still in force. The Act also allows private lawsuits, generally within two years, and courts are not bound by HUD's memo. Read more in our guide to [ESA housing rights](/rights/fair-housing-act/).",
+            ],
+          },
+          {
+            id: "texas-fair-housing-act",
+            title: "What the Texas Fair Housing Act says about reasonable accommodations",
+            paragraphs: [
+              "Texas has its own Fair Housing Act in [Chapter 301 of the Texas Property Code](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.301.htm). Section 301.025(c)(2) says discrimination includes refusing a reasonable accommodation in rules, policies, practices, or services if it may be necessary to give a person with a disability an equal opportunity to use and enjoy a dwelling. The statute does not mention emotional support animals by name, so how it applies to an ESA depends on interpretation and facts.",
+            ],
+          },
+          {
+            id: "state-law-and-hud-policy",
+            title: "How Texas renters should understand state law and HUD enforcement policy",
+            paragraphs: [
+              "The Texas Workforce Commission (TWC) receives and investigates complaints under the state law. HUD's memo directs HUD staff and does not amend Chapter 301. Still, state rules are meant to track federal fair housing regulations, and it is not settled how Texas agencies and courts will treat untrained ESAs after the memo. The Texas Department of Housing and Community Affairs has published [an FAQ on the memo](https://www.tdhca.texas.gov/sites/default/files/fair-housing/docs/FH-TrainorMemo-FAQ_0.pdf) for the properties it monitors.",
+            ],
+          },
+          {
+            id: "are-all-rentals-covered",
+            title: "Are all Texas rental properties covered?",
+            paragraphs: [
+              "No. Section 301.041 exempts some rentals from the accommodation rule. One exemption covers certain single-family houses rented by an owner with no more than three such houses, without a broker or agent and without discriminatory advertising. Another covers buildings with living quarters for up to four families when the owner lives in one of the units. The details matter, so check them before assuming you are covered or excluded.",
+            ],
+          },
+        ],
+        showCta: true,
+      },
+      {
+        id: "can-landlords-reject-an-esa",
+        title: "Can Texas Landlords Reject an Emotional Support Animal in 2026?",
+        paragraphs: [
+          "A landlord can evaluate whether a request is reasonable, and some requests can lawfully be denied. The memo makes HUD action less likely when an untrained ESA is refused. It does not declare every refusal lawful.",
+        ],
+        subsections: [
+          {
+            id: "no-pets-policy",
+            title: "Can a landlord enforce a no-pets policy?",
+            paragraphs: [
+              "A landlord can have a no-pets policy. A renter with a disability can ask for an exception to it. A covered housing provider should consider that request under the law and the facts, not dismiss it only because the policy exists. See our guide to [ESAs in no-pet apartments](/rights/no-pet-apartments/).",
+            ],
+          },
+          {
+            id: "supporting-documentation",
+            title: "Can a landlord request supporting documentation?",
+            paragraphs: [
+              "Yes, when your disability or your disability-related need for the animal is not apparent. A housing provider may ask for reliable information that explains the need. A letter based on an individualized evaluation can help, but it does not guarantee approval.",
+            ],
+          },
+          {
+            id: "pet-rent-and-deposits",
+            title: "Can landlords charge pet rent or pet deposits?",
+            paragraphs: [
+              "There is no single answer now that HUD's earlier guidance on fees has been withdrawn. Your lease, the law that applies to the property, and the facts of your request all matter. Start with the lease. [Texas REALTORS® has told landlords](https://www.texasrealestate.com/members/posts/hud-changes-rules-on-assistance-animals/) that a lease is binding, so they may not immediately add a pet fee or deposit if the current lease says none is required. If a new charge appears, ask for the reason in writing.",
+            ],
+          },
+          {
+            id: "legitimate-objections",
+            title: "When can a housing provider raise legitimate objections?",
+            paragraphs: [
+              "Texas law does not require a dwelling to be made available when a tenancy would be a direct threat to other people's health or safety, or would cause substantial physical damage to others' property. A provider may also object if there is no disability-related need or if the request is not reasonable. Objections should rest on facts about your situation and your animal, not on assumptions.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "what-renters-should-do",
+        title: "What Should Texas Renters Do If They Have an ESA?",
+        paragraphs: [
+          "If you have an ESA or are thinking about one, these steps can put your request on firmer ground.",
+        ],
+        subsections: [
+          {
+            id: "understand-your-needs",
+            title: "Understand your disability-related housing needs",
+            paragraphs: [
+              "Be ready to explain, in general terms, how the animal helps with a disability and why you need the exception to use your home fully. If your animal has been trained to perform a task, describe that task accurately. Never describe an untrained animal as trained.",
+            ],
+          },
+          {
+            id: "request-in-writing",
+            title: "Request a reasonable accommodation in writing",
+            paragraphs: [
+              "Say that you are asking for a reasonable accommodation because of a disability, name the rule you need changed, and date the message. You do not need to include your full medical history.",
+            ],
+          },
+          {
+            id: "obtain-documentation",
+            title: "Obtain appropriate supporting documentation",
+            paragraphs: [
+              "Documentation should come from an appropriately licensed professional who has evaluated you. Review the [ESA letter requirements](/requirements/) before you send anything.",
+            ],
+          },
+          {
+            id: "keep-copies",
+            title: "Keep copies of landlord communications",
+            paragraphs: [
+              "Save your request, attachments, replies, fee notices, and the lease that was in effect at the time. After a phone call, send a short email confirming what was said.",
+            ],
+          },
+          {
+            id: "if-your-request-is-denied",
+            title: "Seek guidance if your request is denied",
+            paragraphs: [
+              "Ask for the reason in writing, then review [what to do after a landlord denial](/rights/landlord-denials/). A complaint to TWC under Chapter 301 must be filed within one year, and a civil lawsuit under the chapter generally must be filed within two years. You can still contact HUD, but under the memo it is less likely to pursue a case about an untrained ESA. A fair housing organization or a Texas attorney can help you compare your options.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "are-esa-letters-still-useful",
+        title: "Are ESA Letters Still Useful for Texas Renters?",
+        paragraphs: [
+          "They can be. The memo does not automatically invalidate existing letters, and a landlord may still consider one. What has changed is how much HUD enforcement stands behind a request for an untrained ESA.",
+        ],
+        subsections: [
+          {
+            id: "how-an-esa-letter-helps",
+            title: "How an ESA letter supports a housing accommodation request",
+            paragraphs: [
+              "An [ESA letter in Texas](/how-it-works/) can show that a licensed professional evaluated you and supports a disability-related need for the animal. It gives the housing provider something reliable to review. It is not an approval, and it does not turn an ESA into a trained service animal.",
+            ],
+          },
+          {
+            id: "certificates-and-registrations",
+            title: "Why an online certificate or registration is not a substitute for clinical documentation",
+            paragraphs: [
+              "Certificates, ID cards, and registry entries do not show that anyone evaluated you. There is no official ESA registry that creates housing rights. Learn how to spot [fake ESA registries](/rights/fake-registries-warning/) before you pay for one.",
+            ],
+          },
+          {
+            id: "individualized-evaluation",
+            title: "The importance of an individualized evaluation by a licensed mental health professional",
+            paragraphs: [
+              "A real evaluation looks at your symptoms, your daily life, and whether an ESA is appropriate for you. The answer may be no. You can read about [who can write an ESA letter](/about-our-therapists/) and [how to get an ESA letter online](/how-to-get-an-esa-letter-in-texas/) before deciding.",
+            ],
+          },
+        ],
+        showCta: true,
+      },
+      {
+        id: "what-could-happen-next",
+        title: "What Could Happen Next With ESA Housing Rules?",
+        paragraphs: [
+          "The memo is not the final word. More changes may follow, and some questions may be answered by courts or state agencies.",
+        ],
+        image: {
+          src: "/images/hud-esa-memo-2026-infographic.webp",
+          alt: "Infographic: HUD's May 2026 ESA memo and what changed for Texas renters. September 17, 2025: HUD withdraws its 2013 and 2020 guidance. May 22, 2026: HUD issues its enforcement memo. HUD now separates trained assistance animals from untrained ESAs. Texas reasonable-accommodation law, Property Code Section 301.025, remains in place.",
+          width: 1200,
+          height: 1400,
+        },
+        subsections: [
+          {
+            id: "future-rulemaking",
+            title: "HUD's proposed future rulemaking",
+            paragraphs: [
+              "HUD says it intends to write formal rules that bring its assistance-animal standards closer to the ADA. That process normally includes a published proposal and a public comment period. We found no announced timeline when this article was published.",
+            ],
+          },
+          {
+            id: "what-to-monitor",
+            title: "What Texas renters should monitor",
+            paragraphs: [
+              "Watch for a proposed HUD rule in the Federal Register, updates from TWC or the Texas Department of Housing and Community Affairs, court decisions that interpret the Fair Housing Act or Chapter 301, and changes to your own lease at renewal.",
+            ],
+          },
+          {
+            id: "why-current-guidance-matters",
+            title: "Why current legal guidance matters",
+            paragraphs: [
+              "Many articles online still quote HUD's 2020 notice as if it were current. Check the date on anything you rely on, and confirm the present position before you sign a lease, pay a disputed fee, or file a complaint.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "conclusion",
+        title: "Conclusion: Understanding Your ESA Housing Options in Texas",
+        afterFaqs: true,
+        paragraphs: [
+          "HUD changed how it enforces ESA housing complaints. It did not change the Fair Housing Act or the Texas Fair Housing Act. For Texas renters, that means less certainty of HUD support for an untrained ESA, while the federal and state reasonable-accommodation laws still need to be applied to each person's circumstances.",
+          "Look at your own situation first: your disability-related need, your lease, your type of housing, and whether your animal is task-trained. Make requests in writing, keep records, and get legal help if a dispute develops.",
+          "If you are not sure whether an ESA is right for you, an individualized evaluation with a licensed mental health professional is a possible next step. It can help you understand your needs, though it cannot promise a letter or a landlord's approval.",
+        ],
+      },
+    ],
+    faqTitle: "Frequently Asked Questions About HUD's May 2026 ESA Memo",
+    faqs: [
+      {
+        question: "Are ESA letters still valid in Texas in 2026?",
+        answer:
+          "The May 2026 memo does not automatically invalidate existing ESA letters. Their relevance depends on your circumstances and the housing law that applies.",
+      },
+      {
+        question: "Can a Texas landlord reject an emotional support animal?",
+        answer:
+          "A housing provider may evaluate whether an accommodation is reasonable under applicable law, and some requests can be denied. The memo changes HUD's approach to untrained ESAs, but it does not make every denial lawful.",
+      },
+      {
+        question: "Does HUD's May 2026 memo eliminate ESA housing protections?",
+        answer:
+          "No. It changes HUD's enforcement approach, not the text of the Fair Housing Act. It does make HUD less likely to pursue complaints about untrained ESAs.",
+      },
+      {
+        question: "Can Texas landlords charge pet rent for an ESA?",
+        answer:
+          "It depends. HUD's previous categorical guidance on fees was withdrawn, so your lease terms and the applicable legal requirements must be considered.",
+      },
+      {
+        question: "Does an emotional support animal need special training?",
+        answer:
+          "Traditional ESAs are not necessarily trained to perform specific tasks. HUD's new enforcement policy distinguishes individually trained animals from untrained ESAs.",
+      },
+      {
+        question: "Can a landlord ask for an ESA letter?",
+        answer:
+          "A housing provider may seek appropriate information when a disability, or the disability-related need for an accommodation, is not apparent.",
+      },
+      {
+        question: "Does the Fair Housing Act still apply to Texas renters?",
+        answer:
+          "Yes. The Fair Housing Act remains federal law, and Texas also has its own fair housing statute in Chapter 301 of the Property Code. Some properties are exempt.",
+      },
+      {
+        question: "What should I do if my landlord refuses my ESA accommodation request?",
+        answer:
+          "Ask for the reason in writing, keep your records, and review your lease and documentation. You can contact the Texas Workforce Commission, a fair housing organization, or a Texas attorney. State complaints must be filed within one year.",
+      },
+    ],
+  },
 ];
