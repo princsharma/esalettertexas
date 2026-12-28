@@ -3,7 +3,7 @@ import { pageMetadata } from "@/lib/seo";
 import Image from "next/image";
 import Link from "next/link";
 import { BlogCategoryNav } from "@/components/blog/BlogCategoryNav";
-import { BlogPostScroller } from "@/components/blog/BlogPostScroller";
+import { BlogPostCard } from "@/components/blog/BlogPostCard";
 import { Breadcrumbs, CtaBand, Hero } from "@/components/sections";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -83,7 +83,11 @@ export default async function BlogHubPage() {
       <section className="section-py bg-white">
         <Container>
           <SectionHeading title="Recent posts" subhead="Newest articles across all categories." align="center" />
-          <BlogPostScroller posts={posts} />
+          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {posts.map((post) => (
+              <BlogPostCard key={post.href} post={post} />
+            ))}
+          </div>
         </Container>
       </section>
 
