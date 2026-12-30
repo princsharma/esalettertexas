@@ -89,24 +89,19 @@ function DesktopNavDropdown({
 
   return (
     <div ref={ref} className="relative">
-      <div className="relative flex items-center whitespace-nowrap">
-        <Link href={item.href} onClick={onClose} className={NAV_LINK_CLASS}>
-          {item.label}
-        </Link>
-        <button
-          type="button"
-          onClick={onToggle}
-          aria-expanded={isOpen}
-          aria-label={`${item.label} submenu`}
-          className="rounded-lg p-1 text-neutral-500 transition-colors hover:bg-brand-50 hover:text-brand-600"
-        >
-          <Chevron open={isOpen} />
-        </button>
+      <button
+        type="button"
+        onClick={onToggle}
+        aria-expanded={isOpen}
+        className={`relative flex items-center gap-0.5 ${NAV_LINK_CLASS}`}
+      >
+        {item.label}
+        <Chevron open={isOpen} />
         <span
           aria-hidden="true"
-          className={`pointer-events-none absolute inset-x-1 -bottom-0.5 h-0.5 origin-left rounded-full bg-brand-600 transition-transform duration-300 ${isOpen ? "scale-x-100" : "scale-x-0"}`}
+          className={`absolute inset-x-2.5 -bottom-0.5 h-0.5 origin-left rounded-full bg-brand-600 transition-transform duration-300 ${isOpen ? "scale-x-100" : "scale-x-0"}`}
         />
-      </div>
+      </button>
 
       <div
         className={`absolute left-1/2 top-full w-72 -translate-x-1/2 pt-4 transition-all duration-200 ${isOpen ? "visible translate-y-0 opacity-100" : "invisible -translate-y-1.5 opacity-0"}`}
@@ -337,26 +332,24 @@ export function Header() {
                   const expanded = mobileExpanded === item.id;
                   return (
                     <div key={item.id}>
-                      <div className="flex items-center gap-1">
-                        <Link
-                          href={item.href}
-                          onClick={() => setOpen(false)}
-                          className="flex-1 rounded-xl px-3.5 py-2.5 font-ui text-base font-semibold text-neutral-800 hover:bg-brand-50 hover:text-brand-600"
-                        >
-                          {item.label}
-                        </Link>
-                        <button
-                          type="button"
-                          aria-expanded={expanded}
-                          aria-label={`${expanded ? "Collapse" : "Expand"} ${item.label} menu`}
-                          onClick={() => setMobileExpanded(expanded ? null : item.id)}
-                          className="rounded-xl p-2.5 text-neutral-500 hover:bg-brand-50"
-                        >
-                          <Chevron open={expanded} />
-                        </button>
-                      </div>
+                      <button
+                        type="button"
+                        aria-expanded={expanded}
+                        onClick={() => setMobileExpanded(expanded ? null : item.id)}
+                        className="flex w-full items-center justify-between rounded-xl px-3.5 py-2.5 text-left font-ui text-base font-semibold text-neutral-800 hover:bg-brand-50 hover:text-brand-600"
+                      >
+                        {item.label}
+                        <Chevron open={expanded} />
+                      </button>
                       {expanded && (
                         <div className="ml-3 border-l border-brand-200 pl-3">
+                          <Link
+                            href={item.href}
+                            onClick={() => setOpen(false)}
+                            className="block rounded-xl px-3 py-2 text-sm font-bold text-brand-600 hover:bg-brand-50"
+                          >
+                            {item.viewAllLabel}
+                          </Link>
                           {item.items.map((link) => (
                             <Link
                               key={link.href}
