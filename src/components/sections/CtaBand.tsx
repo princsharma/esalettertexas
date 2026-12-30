@@ -8,7 +8,7 @@ import { TEXAS_SURVEY_URL } from "@/lib/survey-handoff";
 const DEFAULT_BULLETS = [
   "Signed by a licensed Texas therapist",
   "Delivered as a verifiable PDF, ready to send",
-  "Accepted by landlords, HOAs & property managers",
+  "Written for landlord, HOA & property manager review",
 ];
 
 const DEFAULT_MINI_STEPS = ["Assessment", "Therapist review", "Your letter"];

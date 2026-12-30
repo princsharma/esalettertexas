@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { HudMemoNotice } from "@/components/sections/HudMemoNotice";
 import { BlogPostCard } from "@/components/blog/BlogPostCard";
 import {
   AuthorBox,
@@ -235,6 +236,12 @@ export default async function BlogPostPage({ params }: PageProps) {
           {showToc && (
             <div className="mt-10">
               <TableOfContents items={toc} />
+            </div>
+          )}
+
+          {post.hudMemoNotice && (
+            <div className="not-prose mt-10">
+              <HudMemoNotice />
             </div>
           )}
 

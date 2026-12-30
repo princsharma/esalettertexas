@@ -94,7 +94,11 @@ export function faqPageSchema(items: FaqItem[]) {
 }
 
 export function articleSchema(post: BlogPostRecord, pageUrl: string) {
-  const modified = post.seo?.dateModified ?? post.publishedAt;
+  const modified =
+    post.seo?.dateModified ??
+    (post.updatedDisplay
+      ? new Date(`${post.updatedDisplay} UTC`).toISOString().slice(0, 10)
+      : post.publishedAt);
   return {
     "@context": "https://schema.org",
     "@type": "Article",

@@ -11,7 +11,8 @@ export const BLOG_POSTS: BlogPostRecord[] = [
     categorySlug: "rights-housing",
     publishedAt: "2026-09-02",
     publishedDisplay: "Sep 2, 2026",
-    updatedDisplay: "Dec 11, 2026",
+    updatedDisplay: "Dec 28, 2026",
+    hudMemoNotice: true,
     image: "/images/hd/dog-portrait.jpg",
     siloLink: { label: "ESA vs. service animal guide", href: "/rights/esa-vs-service-animal/" },
     sections: [
@@ -21,7 +22,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
         paragraphs: [
           "Emotional support animals and service animals get lumped together in ads, lease addenda, and social posts. The law treats them differently, and that difference decides where the animal may go. An emotional support animal helps a person with a mental or emotional disability through companionship and presence. The animal is not required to perform a trained task. A service animal, under the Americans with Disabilities Act, is a dog individually trained to do work or perform tasks for a person with a disability. In limited cases a miniature horse can also qualify as a service animal. Task training is what creates broader public-access rules.",
           "Texas renters feel the mix-up most often at the leasing desk. A manager hears ESA and pictures a vest, a registry ID, and permission to enter every store. None of that follows from an ESA letter. The letter documents a disability-related need for the animal in housing. It does not turn the animal into a service dog, and it does not create a right to bring the animal into restaurants, grocery stores, or most public transit under ADA public-access rules.",
-          "A pet is the third category, and it is the one your lease usually describes. Pets can be limited by breed, weight, species, and fees. An assistance animal that a housing provider must consider under the Fair Housing Act is not handled as an ordinary pet, even if the animal looks like one. The label on a website does not decide which category you are in. The clinical need and the legal setting do.",
+          "A pet is the third category, and it is the one your lease usually describes. Pets can be limited by breed, weight, species, and fees. An animal requested as a reasonable accommodation raises a separate legal question, even if the animal looks like a pet. The label on a website does not decide which category you are in. The clinical need and the legal setting do.",
           NOTE,
         ],
       },
@@ -29,8 +30,8 @@ export const BLOG_POSTS: BlogPostRecord[] = [
         id: "housing",
         title: "Housing protections in Texas",
         paragraphs: [
-          "In housing covered by the Fair Housing Act, both service animals and emotional support animals can be assistance animals. HUD's assistance-animal guidance treats them as animals that do work, perform tasks, or provide disability-related support. A landlord who is covered by the Act generally must consider a reasonable accommodation request to waive a no-pet rule when a resident has a disability-related need for the animal.",
-          "That duty is not a blank check. Housing providers may deny a request if the specific animal poses a direct threat to health or safety that cannot be reduced by another accommodation, or if the animal would cause substantial physical damage to property that cannot be reduced. A breed stereotype, by itself, is not the same thing as evidence about the animal in front of them. Fees are different too: pet rent, pet deposits, and pet fees are generally not charged for an assistance animal, while the resident remains responsible for actual damage the animal causes.",
+          "In housing covered by the Fair Housing Act, a resident with a disability can ask for a reasonable accommodation, such as an exception to a no-pet rule, for either kind of animal. HUD used to group both as assistance animals, but it withdrew that guidance in September 2025. Since May 22, 2026, HUD treats requests for task-trained animals as presumptively reasonable and requests for untrained ESAs as not presumptively reasonable.",
+          "A request is not a blank check. Housing providers may deny one if the specific animal poses a direct threat to health or safety that cannot be reduced by another accommodation, or if the animal would cause substantial physical damage to property that cannot be reduced. A breed stereotype, by itself, is not the same thing as evidence about the animal in front of them. Fees are less settled than they were: HUD's guidance against pet rent and deposits for assistance animals was withdrawn, so the lease, the law that applies, and the facts of the request matter. The resident remains responsible for actual damage either way.",
           "Texas House Bill 4164 did not erase those federal housing rules. It tightened expectations around documentation and created state penalties for fraudulent assistance-animal paperwork. A valid letter still comes from a licensed provider who evaluated you. A printable certificate from a registry site is not a substitute, for an ESA or for a service animal.",
           "If you are comparing the two for a lease, start with the housing question: do you need the animal at home because of a disability, and can a licensed clinician support that need? If you need a trained task in public places, you are asking a service-animal question, and an ESA letter will not answer it.",
         ],
@@ -76,7 +77,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
         id: "species-and-number",
         title: "Species, number of animals, and the pet you already have",
         paragraphs: [
-          "Emotional support animals in housing are not limited to dogs. Cats and other common domestic animals can be assistance animals when a clinician documents a disability-related need for that animal. Unusual animals get a harder look. HUD's assistance-animal guidance tells housing providers that animals that are not commonly kept in households may require a showing of a disability-related need for that specific type of animal. A landlord can still consider whether the specific animal poses a direct threat or would cause substantial damage.",
+          "Emotional support animals in housing are not limited to dogs. A renter can make a request for a cat or another common domestic animal when a clinician documents a disability-related need for it. Unusual animals get a harder look, and a housing provider may ask why you need that specific type of animal. A landlord can still consider whether the specific animal poses a direct threat or would cause substantial damage.",
           "More than one animal is possible and is not the default. Each animal should be connected to a disability-related need. Two animals that do the same thing for the same limitation are harder to justify than two animals that address different limits your clinician can explain. Expect a follow-up question. Answer it with the letter or a short addition from the clinician, not with a second registry card.",
           "If you already live with a pet and you are now asking that it be recognized as an assistance animal, the timeline matters. A clinical evaluation can still be legitimate. A letter dated the week after a pet-violation notice, from a site that never met you, looks like a defense to a fee. Be ready to show that a licensed person evaluated your need. The animal's vaccines, waste habits, and noise still matter after approval, because an accommodation is not a waiver of damage or of reasonable health rules such as rabies vaccination for dogs and cats.",
           "Use precise words in the lease file. Emotional support animal, service animal, and pet are three files a manager knows how to sort. Pick the one your documentation supports, attach that documentation, and keep a copy. The comparison guide on this site is the longer chart of access rights if you are still deciding which conversation you are actually in.",
@@ -267,7 +268,8 @@ export const BLOG_POSTS: BlogPostRecord[] = [
     categorySlug: "rights-housing",
     publishedAt: "2026-08-05",
     publishedDisplay: "Aug 5, 2026",
-    updatedDisplay: "Dec 11, 2026",
+    updatedDisplay: "Dec 28, 2026",
+    hudMemoNotice: true,
     image: "/images/fair house_act_2.webp",
     siloLink: { label: "Fair Housing Act guide", href: "/rights/fair-housing-act/" },
     sections: [
@@ -295,8 +297,8 @@ export const BLOG_POSTS: BlogPostRecord[] = [
         title: "What landlords can ask for",
         paragraphs: [
           "If the disability or the need for the animal is not obvious, the housing provider may ask for reliable documentation from a health professional who knows your situation. A letter that shows licensure and a disability-related need is the usual response. They may follow up if the letter is missing a date, a signature, or any sign that an evaluation happened.",
-          "They may not require you to register the animal, buy a vest, or use only their in-house clinic when you already have proper documentation. They may not charge a pet deposit or pet rent for an approved assistance animal. They may charge for damage the animal causes, the same way they would charge any resident for damage beyond ordinary wear.",
-          "They may refuse a specific animal that poses a direct threat or would cause substantial physical damage that cannot be reduced by a reasonable alternative. That decision has to be about the animal's conduct, not a blanket breed ban copied from the pet addendum. If the denial cites breed alone, ask them to evaluate the animal you actually have and put the reason in writing.",
+          "They may not require you to register the animal, buy a vest, or use only their in-house clinic when you already have proper documentation. Pet deposits and pet rent are no longer covered by a blanket HUD rule: check your lease, and ask for a waiver as part of your request. They may charge for damage the animal causes, the same way they would charge any resident for damage beyond ordinary wear.",
+          "They may refuse a specific animal that poses a direct threat or would cause substantial physical damage that cannot be reduced by a reasonable alternative. That objection is strongest when it is about the animal's conduct. For an untrained ESA, HUD also no longer presumes that a request is reasonable, so a provider may question the request itself. If the denial cites breed alone, ask them to evaluate the animal you actually have and put the reason in writing.",
         ],
       },
       {
@@ -329,17 +331,17 @@ export const BLOG_POSTS: BlogPostRecord[] = [
         id: "fees-insurance-damage",
         title: "Fees, insurance, and damage in plain terms",
         paragraphs: [
-          "Pet rent, pet deposits, and one-time pet fees are the charges that generally should come off the ledger once an assistance animal is approved. A charge with the word pet in the name does not become lawful because the invoice calls it a sanitation fee or an animal amenity fee if it is still a pet fee applied because the animal lives there. Ordinary rent, utilities, and deposits that every resident pays are different. Ask the manager to identify, in the approval, which animal charges will not be billed.",
+          "Pet rent, pet deposits, and one-time pet fees are the charges to ask about when an animal is approved. HUD's earlier guidance said they should not be charged for assistance animals, but that guidance was withdrawn effective September 17, 2025. Whether they apply now depends on your lease, the approval, and the law that covers your housing. A sanitation fee or animal amenity fee deserves the same question. Ordinary rent, utilities, and deposits that every resident pays are different. Ask the manager to identify, in the approval, which animal charges will not be billed.",
           "You remain responsible for damage the animal actually causes, beyond ordinary wear. A chewed door, a ruined carpet, or an unpaid flea treatment that the lease would charge any resident can still be your bill. Document the unit's condition at move-in with photos. If a deduction appears later, ask for the invoice and the date. An accommodation is not a promise that the property eats every cost connected to the animal.",
-          "Insurance is the reason managers give when they want a blanket breed ban to survive the request. A policy preference is not, by itself, proof that this animal is a direct threat. The housing provider has to look at the animal's conduct and at whether another reasonable accommodation would reduce a real risk. Ask for the denial to explain the conduct, not only the breed label copied from the pet addendum. If they claim an insurer forbids all dogs, ask whether they asked the insurer about an assistance animal required as an accommodation. Put that question in the email.",
-          "Weight limits and species lists in the pet addendum work the same way. They describe pets. An approved assistance animal is not processed as a pet, which is why those caps usually cannot be the whole answer. Health rules that apply for a real reason, such as rabies vaccination for dogs and cats under Texas law, can still apply. Vaccines are not pet rent. Keep the certificate with the letter so a reasonable rule does not get confused with an unlawful fee.",
+          "Insurance is the reason managers give when they want a blanket breed ban to survive the request. A policy preference is not, by itself, proof that this animal is a direct threat. You can ask the housing provider to look at the animal's conduct and at whether another accommodation would reduce a real risk. Ask for the denial to explain the conduct, not only the breed label copied from the pet addendum. If they claim an insurer forbids all dogs, ask whether they asked the insurer about an assistance animal required as an accommodation. Put that question in the email.",
+          "Weight limits and species lists in the pet addendum work the same way. You can ask for an exception to them as a reasonable accommodation, but HUD no longer presumes that exception is reasonable for an untrained ESA. Health rules that apply for a real reason, such as rabies vaccination for dogs and cats under Texas law, can still apply. Vaccines are not pet rent. Keep the certificate with the letter so a health rule does not get confused with a fee dispute.",
         ],
       },
       {
         id: "if-you-complain",
         title: "If you need a complaint, start from the file",
         paragraphs: [
-          "HUD accepts housing discrimination complaints, and the Texas Workforce Commission's civil rights division is the state agency renters are often pointed toward for fair housing. Filing windows are measured in months, not in years of frustration, and a common federal window is one year from the discriminatory act. Confirm the current deadline on the agency's own page before you rely on a blog. Missing it because you were drafting the perfect narrative is a costly way to be right.",
+          "HUD accepts housing discrimination complaints, and the Texas Workforce Commission's civil rights division is the state agency renters are often pointed toward for fair housing. Filing windows are measured in months, not in years of frustration, and a common federal window is one year from the discriminatory act. Confirm the current deadline on the agency's own page before you rely on a blog. Know too that under its May 2026 memo, HUD will find reasonable cause in animal cases only when the animal is individually trained, so ask a fair housing organization or attorney which route fits an untrained ESA. Missing a deadline because you were drafting the perfect narrative is a costly way to be right.",
           "The complaint is stronger when the attachments are boring: the written request, the letter with the license visible, the pet clause, the denial or the proof of silence, and your follow-ups. Opinions about the manager's tone matter less than dates. Do not attach your full therapy record unless an advisor tells you the case needs it. You can describe a disability-related need without posting your chart to a government portal on day one.",
           "Retaliation for asserting fair housing rights is its own problem. A sudden non-renewal, a selective inspection, or a new fee that appears only after the request should be written down with dates. Do not refuse to pay lawful rent as a protest. Nonpayment is a lease default a court understands quickly. A discrimination complaint is a separate track.",
           "This article cannot tell you whether your building is exempt or whether your facts win. The Fair Housing Act guide is the map of covered housing, reasonable accommodation, and enforcement. Use it beside your folder, then talk with a fair housing agency or a housing attorney if the denial is already in writing.",
@@ -528,7 +530,8 @@ export const BLOG_POSTS: BlogPostRecord[] = [
     categorySlug: "qualifying-conditions",
     publishedAt: "2026-08-28",
     publishedDisplay: "Aug 28, 2026",
-    updatedDisplay: "Dec 11, 2026",
+    updatedDisplay: "Dec 28, 2026",
+    hudMemoNotice: true,
     image: "/images/hd/cat-ginger.jpg",
     siloLink: { label: "ADHD & ESA guide", href: "/conditions/adhd/" },
     sections: [
@@ -574,7 +577,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
         title: "Shortcuts that do not help",
         paragraphs: [
           "Do not pay for a letter that says ADHD because you selected it from a dropdown. Those files are the ones HB 4164 and ordinary landlord training are built to catch. A real no is cheaper than a fake yes that fails at renewal.",
-          "Do not describe your pet as a service animal to skip a pet fee if no one trained the animal to perform a task. Fee waivers for assistance animals are a fair housing topic. Mislabeling is how a workable request becomes a credibility problem.",
+          "Do not describe your pet as a service animal to skip a pet fee if no one trained the animal to perform a task. Whether a fee is waived is a separate question for your accommodation request. Mislabeling is how a workable request becomes a credibility problem.",
           "If you are unsure you qualify, that uncertainty is a reason to be evaluated, not a reason to shop for a guaranteed PDF. The clinician's job includes the possibility that an animal is a poor fit for how your ADHD shows up.",
         ],
       },
@@ -617,7 +620,8 @@ export const BLOG_POSTS: BlogPostRecord[] = [
     categorySlug: "qualifying-conditions",
     publishedAt: "2026-08-20",
     publishedDisplay: "Aug 20, 2026",
-    updatedDisplay: "Dec 11, 2026",
+    updatedDisplay: "Dec 28, 2026",
+    hudMemoNotice: true,
     image: "/images/hd/cat-bandana.jpg",
     siloLink: { label: "Autism spectrum guide", href: "/conditions/autism-spectrum/" },
     sections: [
@@ -645,7 +649,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
         title: "Making the housing request",
         paragraphs: [
           "Covered housing providers consider reasonable accommodations for autistic residents the same way they do for other disabilities. Send a written request, attach the letter, and keep the thread. You do not owe the leasing agent a tutorial on autism. You owe them the documentation the law allows them to seek when the need is not obvious.",
-          "Breed and size rules sometimes get aimed at autistic households unfairly, as if the animal were a preference. If the animal is an assistance animal, pet-policy limits generally should not decide the request. Conduct can still matter. If a specific animal has harmed someone, expect a direct-threat conversation that is about that animal.",
+          "Breed and size rules sometimes get aimed at autistic households unfairly, as if the animal were a preference. You can ask for an exception to pet-policy limits as a reasonable accommodation, though approval is not guaranteed for an untrained ESA. Conduct can still matter. If a specific animal has harmed someone, expect a direct-threat conversation that is about that animal.",
           "University housing, family housing, and private leases use different forms and the same basic duty when the Fair Housing Act applies. Read the portal instructions so your file is not rejected for a missing date. Then resist extra uploads of full diagnostic reports unless a qualified advisor tells you they are necessary. The autism spectrum guide outlines the clinical and lease questions in one place.",
         ],
       },
@@ -704,7 +708,8 @@ export const BLOG_POSTS: BlogPostRecord[] = [
     categorySlug: "texas-cities",
     publishedAt: "2026-09-12",
     publishedDisplay: "Sep 12, 2026",
-    updatedDisplay: "Dec 11, 2026",
+    updatedDisplay: "Dec 28, 2026",
+    hudMemoNotice: true,
     image: "/images/residential_lease_keys.webp",
     siloLink: { label: "Houston city guide", href: "/locations/houston/" },
     sections: [
@@ -712,7 +717,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
         id: "houston-market",
         title: "How Houston rentals handle paperwork",
         paragraphs: [
-          "Houston renters deal with large apartment portfolios, scattered single-family rentals, and a long list of HOA-managed communities from the Energy Corridor to the suburbs. The legal standard does not change by neighborhood. A covered housing provider still has to consider a reasonable accommodation for an assistance animal. What changes is the bureaucracy: a downtown high-rise may route you through a regional accommodations team, while a bungalow lease may be one owner with a strong opinion and a slow email habit.",
+          "Houston renters deal with large apartment portfolios, scattered single-family rentals, and a long list of HOA-managed communities from the Energy Corridor to the suburbs. The legal standard does not change by neighborhood. A covered housing provider should still consider a reasonable accommodation request on its facts, although HUD no longer presumes that requests for untrained ESAs are reasonable. What changes is the bureaucracy: a downtown high-rise may route you through a regional accommodations team, while a bungalow lease may be one owner with a strong opinion and a slow email habit.",
           "Leasing season around mid-year and the end of the year moves fast. Units do not sit while a missing license number is debated. If you are touring in the Medical Center, Montrose, EaDo, or the suburbs along 290, bring a current letter to the application instead of promising to send it after approval. Speed in Houston is a file that is complete the first time.",
           "None of that local pace creates a Houston-only ESA permit. The city does not issue one. Your documentation is still a letter from a licensed clinician, read against the Fair Housing Act and Texas HB 4164.",
           NOTE,
@@ -732,7 +737,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
         title: "Sending the request without a scavenger hunt",
         paragraphs: [
           "Use a subject line a coordinator can file: reasonable accommodation request, your name, and the property. Attach the letter as a PDF. In the body, identify the rule you need waived, usually a no-pet clause or pet fees. Offer a phone number. Ask for a written decision. That is the whole tone: specific, dated, and short.",
-          "If the portal demands a pet screening profile for an assistance animal, write in the notes that the animal is not a pet and that the clinical letter is attached. Complete any fields that are truly about identifying the animal, such as vaccines if the building asks all animals for rabies documentation. Resist uploading therapy notes to a consumer pet-screening site. Ask the manager what they still need that the letter does not already say.",
+          "If the portal demands a pet screening profile for an assistance animal, write in the notes that you are requesting a reasonable accommodation and that the clinical letter is attached. Complete any fields that are truly about identifying the animal, such as vaccines if the building asks all animals for rabies documentation. Resist uploading therapy notes to a consumer pet-screening site. Ask the manager what they still need that the letter does not already say.",
           "Keep a folder with the application, the letter, and every reply. Houston properties change management companies. The next company will ask you to prove what the last one approved. Your folder is that proof.",
         ],
       },
@@ -791,7 +796,8 @@ export const BLOG_POSTS: BlogPostRecord[] = [
     categorySlug: "texas-cities",
     publishedAt: "2026-09-05",
     publishedDisplay: "Sep 5, 2026",
-    updatedDisplay: "Dec 11, 2026",
+    updatedDisplay: "Dec 28, 2026",
+    hudMemoNotice: true,
     image: "/images/hd/home-keys.jpg",
     siloLink: { label: "Austin city guide", href: "/locations/austin/" },
     sections: [
@@ -799,7 +805,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
         id: "austin-market",
         title: "Why Austin leases feel different",
         paragraphs: [
-          "Austin's rental market mixes student corridors, new mid-rise buildings, and older houses cut into rooms. West Campus, North Campus, Riverside, and the Domain do not share a leasing style, but they share a habit of tight timelines. A no-pet building can still have a duty to consider an assistance animal. The duty does not slow the rest of the applicant pool. If your letter is incomplete, someone else's file gets the unit.",
+          "Austin's rental market mixes student corridors, new mid-rise buildings, and older houses cut into rooms. West Campus, North Campus, Riverside, and the Domain do not share a leasing style, but they share a habit of tight timelines. A no-pet building can still have a duty to consider an accommodation request. The duty does not slow the rest of the applicant pool. If your letter is incomplete, someone else's file gets the unit.",
           "New construction often advertises luxury pet amenities and, in other buildings, strict no-pet rules aimed at keeping common areas quiet. Neither brochure decides your rights. The accommodation request does. Send it when you apply, especially if you are competing near the University of Texas at Austin at the start of a semester.",
           "Austin does not issue a municipal ESA license that replaces a clinician. City animal rules about rabies vaccines and leashes can still apply to how you handle the animal in public. Those rules are not a housing denial.",
           NOTE,
@@ -827,7 +833,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
         id: "pushback",
         title: "What leasing agents in Austin say",
         paragraphs: [
-          "You will hear that the building's insurance bans dogs, that the weight limit is absolute, or that only service animals are legal in Texas. Insurance and house weight caps do not automatically defeat a reasonable accommodation. Service animals and ESAs are different, and both can be assistance animals in housing. Ask for the refusal in writing if the tour script will not move.",
+          "You will hear that the building's insurance bans dogs, that the weight limit is absolute, or that only service animals are legal in Texas. Insurance and house weight caps do not automatically settle an accommodation request. Texas law does not ban ESAs in housing, but HUD's 2026 memo does treat task-trained animals more favorably than untrained ESAs. Ask for the refusal in writing if the tour script will not move.",
           "You will also hear a request for a clearer letter. If the license number is missing, get a corrected letter from the clinician. Do not photoshop one. Austin properties share screening vendors. Edited PDFs are a known pattern, and HB 4164 is the state backdrop for that suspicion.",
           "Neighborhood pages are a poor source of law. A post that says ESAs were banned downtown is not a statute. Use the Austin city guide for local context and the rights pillar when the dispute is about the Act itself.",
         ],
@@ -967,7 +973,8 @@ export const BLOG_POSTS: BlogPostRecord[] = [
     categorySlug: "landlord-tenant-guides",
     publishedAt: "2026-07-10",
     publishedDisplay: "Jul 10, 2026",
-    updatedDisplay: "Dec 11, 2026",
+    updatedDisplay: "Dec 28, 2026",
+    hudMemoNotice: true,
     image: "/images/woman_document_rounded.webp",
     siloLink: { label: "If a landlord denies your ESA", href: "/rights/landlord-denials/" },
     sections: [
@@ -1003,7 +1010,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
         id: "denial",
         title: "If the extra paperwork was a prelude to a no",
         paragraphs: [
-          "Get the denial in writing with the reason. Compare it to the usual unlawful scripts: ESAs are banned in Texas, all animals must pay pet rent, the breed list is absolute, or they only accept one internet registry. Those reasons are worth a written rebuttal that points back to your letter and your request.",
+          "Get the denial in writing with the reason. Some reasons are simply wrong, such as a claim that ESAs are banned in Texas or that you must join an internet registry. Others, such as pet rent or a breed list, are now less clear for an untrained ESA because HUD withdrew its guidance on them. Reply in writing, point back to your letter and your request, and ask which lease term or law they rely on.",
           "Some denials are about the specific animal's conduct or about a letter that truly does not show a licensed evaluation. Fix what is real. Challenge what is not. The landlord-denial guide lays out response steps and complaint options, including HUD and Texas fair housing channels. Deadlines are short enough that you should calendar them the day the no arrives.",
           "Do not submit a second purchased letter from a mill to overwhelm them. Two bad documents are not better than one. If your original letter was the problem, get a real evaluation and send that, with a short explanation that you have replaced inadequate documentation.",
         ],
@@ -1023,7 +1030,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
         paragraphs: [
           "Start with the date of your original request and the date of their follow-up. Say that you are still requesting a reasonable accommodation. If you are sending a corrected letter, say the attached PDF adds the missing license number or date and that the clinical content is unchanged. If you are declining notes or a registry card, say that the signed letter already addresses disability-related need and that you are not able to provide psychotherapy notes or a third-party certificate. Ask them to list any remaining gap in one email. Close with your name and phone number.",
           "Do not add new diagnoses, photos of the animal in a vest, or a threat to sue in the first reply. Do not cc a large group. One manager and, if needed, one accommodations address are enough until someone refuses in writing. Match their formality. Short sentences are easier to defend than a page of argument you wrote while angry.",
-          "If they answer with a real gap, fill it once. If they repeat an unlawful demand, do not start a new theory. Restate the prior paragraph and ask for a written decision. Then use the denial guide if the decision is no, including the complaint clocks at HUD and in Texas. The point of this reply is to be the document you can hand someone later without explaining your tone.",
+          "If they answer with a real gap, fill it once. If they repeat a demand you dispute, do not start a new theory. Restate the prior paragraph and ask for a written decision. Then use the denial guide if the decision is no, including the complaint clocks at HUD and in Texas. The point of this reply is to be the document you can hand someone later without explaining your tone.",
           "If a roommate or guarantor is copied on the thread, remember they will see whatever you write. Keep medical detail inside the clinician's letter, not in the email body. You can be fully cooperative about the accommodation and still refuse to narrate symptoms to everyone on the lease. That boundary is part of a clean file, not a lack of respect for the manager.",
         ],
       },
@@ -1042,7 +1049,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
         title: "After you send the reply",
         paragraphs: [
           "Ask for a decision date if they did not give one. There is no single Texas statute that gives every landlord ten days, so a date you both can see is more useful than a guess. If the date passes, send one follow-up that lists the request date, the letter date, and the reply date. Then stop adding new medical detail. A complete file plus silence is the record. A new paragraph every morning is not.",
-          "If they call, write down who called, when, and what they asked, and send a short email confirming your understanding. Phone calls disappear. If they approve, ask the approval to state that pet rent and pet deposits will not be charged and save it with the lease. If they approve only with conditions, read the conditions. A rule about waste and leashes can be reasonable. A condition that you buy a certificate from their vendor is a fresh demand, not a yes.",
+          "If they call, write down who called, when, and what they asked, and send a short email confirming your understanding. Phone calls disappear. If they approve, ask the approval to state whether pet rent and pet deposits will be charged and save it with the lease. If they approve only with conditions, read the conditions. A rule about waste and leashes can be reasonable. A condition that you buy a certificate from their vendor is a fresh demand, not a yes.",
           "If they deny, the next document is the reason, not a longer autobiography. Compare the reason with the denial guide: missing documentation you can fix, a claimed exemption, a breed ban, a fee they refuse to drop, or conduct they say is a direct threat. Fix the first. Challenge the others with the file you already built, and check complaint deadlines at HUD and the Texas Workforce Commission while the reason is still fresh.",
           "Do not post the letter to shame the property, and do not pay a new letter mill to out-paperwork them. Two weak PDFs are not a stronger request. If the original letter was the problem, replace it through a real evaluation and send that once, with a sentence that says you have replaced inadequate documentation. The denial guide is the page to keep open while you decide whether the next step is a clarification or a complaint.",
         ],
@@ -1056,7 +1063,8 @@ export const BLOG_POSTS: BlogPostRecord[] = [
     categorySlug: "news-policy-updates",
     publishedAt: "2026-06-22",
     publishedDisplay: "Jun 22, 2026",
-    updatedDisplay: "Dec 11, 2026",
+    updatedDisplay: "Dec 28, 2026",
+    hudMemoNotice: true,
     image: "/images/woman_document_rounded.webp",
     siloLink: { label: "Texas HB 4164 explained", href: "/rights/hb-4164-explained/" },
     sections: [
@@ -1064,8 +1072,8 @@ export const BLOG_POSTS: BlogPostRecord[] = [
         id: "roundup",
         title: "The 2026 picture for Texas renters",
         paragraphs: [
-          "The policy story in 2026 is not a secret new ban on emotional support animals. Leasing offices across Texas are slower to accept a pretty PDF and faster to check whether a licensed clinician evaluated the tenant. That habit tracks HUD guidance on reliable disability-related documentation. It is not a paperwork code written into Texas HB 4164, which is a misdemeanor for misrepresenting a trained assistance or service animal.",
-          "Federal fair housing duties did not expire. Covered landlords still consider reasonable accommodation requests, still should not charge pet rent for an approved assistance animal, and still cannot treat a breed label as if it were proof a particular animal is dangerous. What changed in day-to-day life is the number of managers who have seen the same scam template and now ask sharper questions of everyone, including people with legitimate needs.",
+          "The policy story in 2026 is not a secret new ban on emotional support animals. Leasing offices across Texas are slower to accept a pretty PDF and faster to check whether a licensed clinician evaluated the tenant. The larger change came from HUD: on May 22, 2026, it told its staff to find reasonable cause in animal complaints only when the animal is individually trained for disability-related tasks. Closer document checks are not a paperwork code written into Texas HB 4164, which is a misdemeanor for misrepresenting a trained assistance or service animal.",
+          "The Fair Housing Act did not expire. Covered landlords should still consider reasonable accommodation requests. But HUD no longer presumes that requests for untrained ESAs are reasonable, and its earlier guidance on pet fees and breed limits was withdrawn effective September 17, 2025. Those questions now turn on the lease, the facts, and how courts and Texas agencies apply the law. Another change in day-to-day life is the number of managers who have seen the same scam template and now ask sharper questions of everyone, including people with legitimate needs.",
           "This roundup is informational. It is not a prediction that a specific bill will pass, and it is not advice on an open dispute. If a headline conflicts with your denial letter, read the rights pillar and talk with a qualified advisor.",
           NOTE,
         ],
@@ -1119,7 +1127,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
         id: "rules-still-in-force",
         title: "Federal rules renters still mix up in 2026",
         paragraphs: [
-          "Three federal frameworks still get collapsed into the phrase ESA law. The Fair Housing Act is the housing statute, and HUD's assistance-animal guidance from 2020 remains the document leasing trainers quote when they talk about reliable documentation, pet fees, and direct threat. The ADA is the public-access and employment statute. It is why a task-trained service dog can enter places an ESA cannot. The Air Carrier Access Act, as revised by the U.S. Department of Transportation, is why airlines have not had to recognize emotional support animals the way they recognize service dogs. A 2026 lease dispute in Texas is usually the first statute, not all three.",
+          "Three federal frameworks still get collapsed into the phrase ESA law. The Fair Housing Act is the housing statute, and HUD's assistance-animal guidance from 2020, which leasing trainers quoted for years, has been withdrawn. HUD's May 22, 2026 memo now describes how it handles animal complaints. The ADA is the public-access and employment statute. It is why a task-trained service dog can enter places an ESA cannot. The Air Carrier Access Act, as revised by the U.S. Department of Transportation, is why airlines have not had to recognize emotional support animals the way they recognize service dogs. A 2026 lease dispute in Texas is usually the first statute, not all three.",
           "Nothing in that stack created a government registry. Nothing in it requires a vest. Nothing in it lets a tenant edit a clinician's date. HB 4164 did not repeal the Fair Housing Act, and the Fair Housing Act did not require Texas to ignore fraudulent letters. If a headline treats those ideas as one new crackdown, separate them before you change your paperwork. Your letter either shows a verifiable license and a real evaluation, or it does not. A news cycle does not repair a missing license number.",
           "State legislatures, including Texas, have spent several sessions on assistance-animal fraud, pet fees, and landlord documentation limits. When you hear that a bill passed, read the enrolled text or an official summary before you tell a manager the law changed last week. Proposed bills are not statutes. A property company's new portal is not a statute either. The rights pillar, and the HB 4164 guide in particular, is where this site keeps the Texas housing explanation current. This category is the plain-language margin, not the code.",
           "Complaint paths did not move onto social media. HUD and the Texas Workforce Commission's civil rights process still expect dates and documents. A one-year federal filing window is a common figure renters repeat, and you should confirm the current window on the agency site if you are close to it. Policy mood at a leasing conference does not extend your deadline.",
@@ -1130,7 +1138,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
         title: "What to update in your own file this year",
         paragraphs: [
           "Look at the date on your letter. If it is older than about a year, or your clinician told you to reassess sooner, book the visit before a renewal notice does it for you. Look at the license line. If you cannot find the provider on the relevant Texas board site, do not wait for a manager to fail the lookup in front of you. Replace the document through a real evaluation. Look at the request email. If you never sent one and you have been relying on a vest, send the request now, with the current letter attached.",
-          "Look at fees on your ledger. Pet rent that survived an approval is worth a written question, not a silent payment through the next twelve drafts. Look at vaccine records for a dog or cat, because Texas rabies rules are separate from fair housing and a missing certificate gives a suspicious office an easy delay. Look at who else needed the file: an HOA, a roommate on the lease, a campus housing office. Send the approval to anyone who can still enforce a pet rule you thought was waived.",
+          "Look at fees on your ledger. Pet rent that a written approval said would stop is worth a written question, not a silent payment through the next twelve drafts. Look at vaccine records for a dog or cat, because Texas rabies rules are separate from fair housing and a missing certificate gives a suspicious office an easy delay. Look at who else needed the file: an HOA, a roommate on the lease, a campus housing office. Send the approval to anyone who can still enforce a pet rule you thought was waived.",
           "Ignore products that say 2026 compliance kits, updated certificates, or mandatory state registration. Compliance is a clinician's license, an individualized evaluation, and a housing request you can prove you sent. A kit is a shopping cart. If a property demands the kit, ask them to identify the statute that requires that vendor. Keep their answer next to your letter.",
           "If your situation is already a denial, stop at the headline and open the denial guide the same day. Trends are context. Your clock is the document in your inbox. We will update this category when a rule actually changes. Until then, the accurate move is a current letter you did not edit and a file a stranger can follow without calling you to translate it.",
         ],
@@ -1145,7 +1153,8 @@ export const BLOG_POSTS: BlogPostRecord[] = [
     categorySlug: "landlord-tenant-guides",
     publishedAt: "2026-12-17",
     publishedDisplay: "Dec 17, 2026",
-    updatedDisplay: "Dec 17, 2026",
+    updatedDisplay: "Dec 28, 2026",
+    hudMemoNotice: true,
     image: "/images/cozy_living_room_pets.webp",
     siloLink: { label: "ESAs in no-pet apartments", href: "/rights/no-pet-apartments/" },
     assessmentHref:
@@ -1154,7 +1163,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
       metaTitle: "When to Submit an ESA Request for a Texas Lease",
       metaDescription:
         "Texas renters can request an ESA accommodation before applying, during review, or after signing. See what to send and a sample email.",
-      dateModified: "2026-12-17",
+      dateModified: "2026-12-28",
       robots: { index: true, follow: true },
       openGraph: {
         type: "article",
@@ -1223,7 +1232,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
           "Yes. Signing a lease does not automatically prevent you from requesting an ESA accommodation.",
           "Under the Fair Housing Act, eligible tenants can request reasonable accommodations during an existing tenancy.",
           "For example, if you move into an apartment and later receive an evaluation from a licensed mental health professional establishing a disability-related need for an emotional support animal, you can submit an accommodation request to your landlord.",
-          "A property's standard no-pets policy does not automatically prohibit assistance animals.",
+          "A property's standard no-pets policy does not stop you from asking for an exception. Since May 2026, HUD no longer presumes that such an exception is reasonable for an untrained ESA.",
           "However, housing providers may deny requests in certain legally recognized circumstances, such as an individualized finding that an animal poses a direct threat that cannot be reduced through reasonable measures.",
         ],
       },
@@ -1234,9 +1243,9 @@ export const BLOG_POSTS: BlogPostRecord[] = [
           "Texas renters are generally protected by the federal Fair Housing Act and applicable state fair housing requirements.",
           "The FHA requires covered housing providers to consider reasonable accommodation requests when necessary to provide individuals with disabilities an equal opportunity to use and enjoy their homes.",
           "Importantly, the law does not establish a specific deadline for submitting an ESA request.",
-          "Eligible housing accommodations may include:",
+          "Accommodations you can request may include:",
           "Exceptions to no-pets policies.",
-          "Waiver of pet deposits and pet rent for approved assistance animals.",
+          "Waiver of pet deposits and pet rent. HUD's blanket guidance on these fees was withdrawn, so this is not automatic.",
           "Consideration of appropriate documentation without requiring unnecessary medical information.",
           "Individualized consideration rather than automatic rejection based on general breed or size restrictions.",
           "Tenants remain responsible for actual property damage caused by their animals.",
@@ -1327,7 +1336,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
       {
         question: "Can a landlord charge pet rent for an ESA?",
         answer:
-          "Generally, no. Covered housing providers cannot charge pet rent or pet deposits for an approved assistance animal. Tenants may still be responsible for actual damage.",
+          "It depends. HUD withdrew its blanket guidance against pet fees for assistance animals, so your lease, applicable law, and the facts of your request matter. Tenants may still be responsible for actual damage.",
       },
       {
         question: "Does an ESA letter guarantee landlord approval?",

@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { ComparisonTable } from "@/components/sections";
+import { HudMemoNotice } from "@/components/sections/HudMemoNotice";
 import { SiloClusterPage } from "@/components/templates/SiloClusterPage";
 import { ESA_VS_SERVICE_COMPARISON, RIGHTS_REVIEWER } from "@/data/silos/rights";
 import {
@@ -58,6 +59,7 @@ export default async function RightsClusterPage({ params }: PageProps) {
       tocImage={cluster.tocImage}
       related={getClusterRelated(cluster.relatedSlugs)}
       author={RIGHTS_REVIEWER}
+      notice={<HudMemoNotice />}
       sections={cluster.sections}
       sectionExtras={sectionExtras}
       legalCallout={cluster.legalCallout}

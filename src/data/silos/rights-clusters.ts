@@ -64,9 +64,9 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
       "How the federal Fair Housing Act protects ESA owners in Texas: reasonable accommodation, covered housing, exemptions, and HUD complaints.",
     heroTitle: "The Fair Housing Act and Your ESA",
     heroSubhead:
-      "Federal housing law requires most landlords to consider reasonable accommodation requests for emotional support animals.",
+      "Federal housing law covers reasonable accommodations for people with disabilities. HUD changed how it handles ESA complaints in May 2026.",
     quickAnswer:
-      "Under the Fair Housing Act, most rental housing must allow a reasonable accommodation for an emotional support animal when a tenant has a disability-related need and reliable documentation from a licensed provider. Landlords cannot deny an ESA solely because of a no-pets policy.",
+      "The Fair Housing Act requires covered housing to make reasonable accommodations that may be necessary for a person with a disability. You can still ask for one for an emotional support animal. But since May 22, 2026, HUD no longer presumes requests for untrained ESAs are reasonable, so approval depends on your facts, your documentation, and how courts and state agencies apply the law.",
     toc: [
       { id: "what-fha-covers", label: "What the FHA covers" },
       { id: "reasonable-accommodation", label: "Reasonable accommodation" },
@@ -80,15 +80,15 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
         title: "What the FHA Covers",
         paragraphs: [
           "The Fair Housing Act (FHA) prohibits discrimination in housing based on disability, among other protected classes. For ESA owners, the practical protection is the duty to provide reasonable accommodations that allow equal use and enjoyment of a dwelling.",
-          "Assistance animals - including emotional support animals - are not treated as pets under the FHA. That distinction matters for fees, breed rules, and no-pet clauses in leases.",
+          "The Act itself does not mention emotional support animals. HUD's 2013 and 2020 notices treated them as assistance animals rather than pets, but HUD withdrew both notices effective September 17, 2025. HUD now separates animals individually trained for disability-related tasks from untrained ESAs, which matters for fees, breed rules, and no-pet clauses.",
         ],
       },
       {
         id: "reasonable-accommodation",
         title: "Reasonable Accommodation",
         paragraphs: [
-          "A reasonable accommodation is a change in rules, policies, or practices so a person with a disability can live in the home. Waiving a no-pets rule for a documented ESA is a classic example.",
-          "You typically submit a request with a letter from a licensed healthcare provider confirming your disability-related need for the animal. Landlords may ask for reliable documentation but cannot demand unlimited medical records or use only their own forms as a gatekeeping tactic.",
+          "A reasonable accommodation is a change in rules, policies, or practices so a person with a disability can live in the home. An exception to a no-pets rule is one example a renter may ask for.",
+          "You typically submit a request with a letter from a licensed healthcare provider confirming your disability-related need for the animal. Landlords may ask for reliable information when the disability or the need is not apparent. You generally should not have to hand over your full medical records.",
         ],
       },
       {
@@ -96,14 +96,14 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
         title: "Covered vs Exempt Housing",
         paragraphs: [
           "Most apartments, condos, and single-family rentals managed by a company or investor are covered. Small owner-occupied buildings with four or fewer units, some single-family homes rented without a broker, and certain religious or private clubs may be exempt.",
-          "If you are unsure whether your building is covered, treat the accommodation request the same way and consult HUD guidance or a fair housing attorney for edge cases.",
+          "If you are unsure whether your building is covered, send the accommodation request the same way and ask a fair housing organization or attorney about edge cases.",
         ],
       },
       {
         id: "enforcement",
         title: "Enforcement and HUD Complaints",
         paragraphs: [
-          "If a landlord unlawfully denies accommodation or retaliates, you can file a complaint with HUD within one year. Texas renters may also contact the Texas Workforce Commission Civil Rights Division.",
+          "If a landlord unlawfully denies accommodation or retaliates, you can file a complaint with HUD within one year. Under its May 2026 memo, HUD will find reasonable cause in animal cases only when the animal is individually trained for disability-related tasks, so an untrained-ESA complaint is less likely to move forward there. Texas renters may also file with the Texas Workforce Commission Civil Rights Division within one year, or bring a private lawsuit, generally within two years.",
           "Keep copies of your request, the ESA letter, landlord responses, and any fees charged. Clear records strengthen an administrative complaint or later legal review.",
         ],
       },
@@ -111,18 +111,18 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
     legalCallout: {
       title: "Legal basis",
       tone: "info",
-      body: "Fair Housing Act, 42 U.S.C. § 3604 et seq.; HUD guidance on assistance animals (FHEO-2020-01). This page is general information, not legal advice.",
+      body: "Fair Housing Act, 42 U.S.C. § 3604 et seq.; Texas Property Code § 301.025; HUD enforcement memorandum of May 22, 2026. HUD's earlier notices (FHEO-2013-01 and FHEO 2020-01) were withdrawn effective September 17, 2025. This page is general information, not legal advice.",
     },
     faqs: [
       {
         question: "Does the FHA apply to college dorms?",
         answer:
-          "University-owned housing is generally subject to the FHA. On-campus accommodation processes still apply, but a no-pets dorm policy usually cannot block a valid ESA request.",
+          "University-owned housing is generally subject to the FHA. On-campus accommodation processes still apply, and schools may have separate duties under Section 504, which HUD's May 2026 memo does not address.",
       },
       {
         question: "Can a landlord ask why I need an ESA?",
         answer:
-          "They can request reliable documentation of disability-related need. They should not demand detailed diagnosis or full medical records when a compliant provider letter is supplied.",
+          "They can request reliable documentation of disability-related need. A letter from a licensed provider can explain the need without your full medical records.",
       },
       {
         question: "Which Texas housing is covered by the FHA?",
@@ -137,7 +137,7 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
       {
         question: "Can I be charged for damage my ESA causes?",
         answer:
-          "Yes. An accommodation waives pet fees. It does not waive charges for actual damage beyond ordinary wear.",
+          "Yes. Even when a landlord agrees to waive pet fees, you can still be charged for actual damage beyond ordinary wear.",
       },
       {
         question: "Does the FHA apply if I already live in the unit?",
@@ -187,7 +187,7 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
         title: "What It Does Not Change",
         paragraphs: [
           "Housing accommodations for emotional support animals still come from the federal Fair Housing Act, not from HB 4164. A housing letter is still a document from a licensed clinician who evaluated you. License number, date, and signature are what a property can check. HB 4164 does not create those requirements and does not cap them.",
-          "The bill also does not ban emotional support animals, create a state registry, or authorize a landlord to ignore a Fair Housing Act request.",
+          "The bill also does not ban emotional support animals, create a state registry, or change the Fair Housing Act.",
         ],
       },
       {
@@ -245,7 +245,7 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
       "Legal definitions, housing and public access rights, and a side-by-side comparison of ESAs and service animals in Texas.",
     heroTitle: "ESA vs. Service Animal",
     heroSubhead:
-      "Both can be assistance animals, but the law treats them differently outside of housing.",
+      "Training is the key difference, and since May 2026 it also matters in how HUD handles housing complaints.",
     quickAnswer:
       "An emotional support animal provides disability-related support through companionship and does not require task training. A service animal is individually trained to perform tasks for a person with a disability and has broader public access rights under the ADA.",
     toc: [
@@ -262,14 +262,14 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
         title: "Legal Definitions",
         paragraphs: [
           "Under the ADA, a service animal is a dog (or miniature horse in limited cases) trained to perform work or tasks for a person with a disability. ESAs are not service animals under the ADA.",
-          "Under the FHA, both ESAs and service animals can be assistance animals entitled to reasonable accommodation in housing when disability-related need is documented.",
+          "The FHA requires reasonable accommodations but does not define either type of animal. Under HUD's May 2026 memo, requests for animals individually trained for disability-related tasks are presumptively reasonable. Requests for untrained ESAs are not, and depend on the facts.",
         ],
       },
       {
         id: "comparison",
         title: "Side-by-Side Comparison",
         paragraphs: [
-          "Use the table below when explaining your situation to a landlord or roommate. Housing rights for ESAs come from the FHA, not from ADA public-access rules.",
+          "Use the table below when explaining your situation to a landlord or roommate. Housing requests for ESAs rest on the FHA and Texas fair housing law, not on ADA public-access rules.",
         ],
       },
       {
@@ -277,7 +277,7 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
         title: "Access Rights",
         paragraphs: [
           "Service animals generally may accompany handlers in public businesses and government spaces where pets are banned. ESAs do not have that automatic public access.",
-          "In housing, a valid ESA letter can waive pet restrictions and fees. Airlines currently treat ESAs as pets under DOT rules, while trained service dogs retain air-travel protections.",
+          "In housing, an ESA letter can support a request for an exception to pet restrictions or fees, but it does not waive them by itself. Airlines currently treat ESAs as pets under DOT rules, while trained service dogs retain air-travel protections.",
         ],
       },
       {
@@ -285,24 +285,24 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
         title: "Common Confusion",
         paragraphs: [
           "Registry websites often blur these categories by selling ID cards for both. Neither federal housing nor ADA law requires a registry ID.",
-          "Landlords sometimes wrongly demand service-animal training for an ESA. For FHA purposes, training is not the test - disability-related need and reliable documentation are.",
+          "Training used to be irrelevant to HUD's housing guidance. That changed in May 2026: HUD now pursues animal complaints only when the animal is individually trained. The Fair Housing Act's text has not changed, so an untrained ESA request can still be made and assessed on its facts.",
         ],
       },
     ],
     legalCallout: {
       title: "Legal basis",
       tone: "info",
-      body: "ADA 28 C.F.R. § 35.104 (service animal definition); FHA assistance-animal guidance. Air travel: 14 C.F.R. Part 382 (service animals only).",
+      body: "ADA 28 C.F.R. § 35.104 (service animal definition); HUD enforcement memorandum of May 22, 2026. Air travel: 14 C.F.R. Part 382 (service animals only).",
     },
     faqs: [
       {
         question: "Can my landlord require my ESA to be task-trained?",
-        answer: "Under the FHA, they cannot impose service-animal training standards on an emotional support animal.",
+        answer: "The Fair Housing Act does not contain a training rule, and a landlord may still approve an untrained ESA. But HUD's May 2026 memo looks for individual training, so HUD is less likely to act if an untrained ESA is refused. Never describe an untrained animal as trained.",
       },
       {
         question: "Is a psychiatric service dog the same as an ESA?",
         answer:
-          "A psychiatric service dog is task-trained and protected under the ADA in public places. An ESA is not task-trained and relies on FHA housing protections.",
+          "A psychiatric service dog is task-trained and protected under the ADA in public places. An ESA is not task-trained, and its place in housing depends on a reasonable accommodation request.",
       },
       {
         question: "Can I call my ESA a service dog at a store?",
@@ -314,7 +314,7 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
       },
       {
         question: "Are ESAs limited to dogs?",
-        answer: "In housing, no. Cats and other common household animals can be assistance animals when a clinician documents the need. Unusual species get a closer look.",
+        answer: "No. An ESA can be a cat or another common household animal. In housing, each request is assessed on its facts, and unusual species get a closer look.",
       },
       {
         question: "Does a vest make an ESA a service animal?",
@@ -328,23 +328,23 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
     slug: "no-pet-apartments",
     metaTitle: "ESAs in No-Pet Apartments | ESA Letter Texas",
     metaDescription:
-      "Why no-pet policies do not block ESAs, how to request accommodation, and documentation Texas landlords may review.",
+      "How no-pet policies apply to ESAs, how to request accommodation, and documentation Texas landlords may review.",
     heroTitle: "ESAs in No-Pet Apartments",
-    heroSubhead: "A no-pets lease clause does not automatically ban a documented emotional support animal.",
+    heroSubhead: "A no-pets lease clause does not stop you from asking for an exception, but approval is not automatic.",
     quickAnswer:
-      "If you have a disability-related need and a valid ESA letter, landlords must consider waiving a no-pets policy as a reasonable accommodation under the FHA. They cannot refuse solely because pets are prohibited in the lease.",
+      "If you have a disability-related need and a valid ESA letter, you can ask a covered landlord for an exception to a no-pets policy as a reasonable accommodation. The landlord should assess the request on its facts. HUD no longer presumes that requests for untrained ESAs are reasonable, so approval is not guaranteed.",
     toc: [
-      { id: "why-no-pet-doesnt-apply", label: "Why no-pet policies don't apply" },
+      { id: "why-no-pet-doesnt-apply", label: "How no-pet policies apply" },
       { id: "request-process", label: "How to request accommodation" },
       { id: "documentation", label: "Documentation to provide" },
     ],
     sections: [
       {
         id: "why-no-pet-doesnt-apply",
-        title: "Why No-Pet Policies Don't Apply",
+        title: "How No-Pet Policies Apply",
         paragraphs: [
-          "Pet policies govern optional companions. Assistance animals are not pets under fair housing rules when tied to a disability-related need.",
-          "That means breed bans, pet counts, and no-animal rules must yield unless the landlord has a valid, individualized reason to deny - such as a direct threat or substantial property damage that cannot be reduced another way.",
+          "A no-pets clause is a housing rule, and a renter with a disability can ask for an exception to it. The Fair Housing Act and Texas Property Code § 301.025 both treat refusing a reasonable accommodation as discrimination when it may be necessary for equal use of the home.",
+          "Whether an exception is reasonable for an untrained ESA now depends more on the facts, because HUD withdrew the guidance that favored those requests. A landlord may also object when an animal is a direct threat or would cause substantial property damage.",
         ],
       },
       {
@@ -367,7 +367,7 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
     legalCallout: {
       title: "Fair housing reminder",
       tone: "info",
-      body: "HUD FHEO guidance: landlords must evaluate accommodation requests even when leases prohibit pets. 42 U.S.C. § 3604(f)(3)(B).",
+      body: "The reasonable-accommodation rule is in 42 U.S.C. § 3604(f)(3)(B) and Texas Property Code § 301.025(c)(2). HUD's May 22, 2026 memo changed HUD's enforcement approach, not those statutes.",
     },
     faqs: [
       {
@@ -380,7 +380,7 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
       },
       {
         question: "Does a no-pet clause void my request?",
-        answer: "No. The clause is the rule you are asking them to adjust. Covered housing still has to consider a documented disability-related need.",
+        answer: "No. The clause is the rule you are asking them to adjust. A covered landlord should consider the request on its facts, though approval is not guaranteed.",
       },
       {
         question: "When should I send the letter?",
@@ -388,11 +388,11 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
       },
       {
         question: "Can they charge pet rent until they approve the request?",
-        answer: "If you pay a fee while the request is pending, label it in writing as paid under protest. An approved assistance animal should not keep a pet fee on the ledger.",
+        answer: "If you pay a fee while the request is pending, label it in writing as paid under protest. Whether the fee must come off depends on your lease, the approval, and the law that applies. HUD's earlier guidance against these fees was withdrawn.",
       },
       {
         question: "What if the building says insurance bans all dogs?",
-        answer: "Ask them to put that in writing and to say whether they asked the insurer about an assistance animal. An insurance preference is not automatically a lawful denial.",
+        answer: "Ask them to put that in writing and to say whether they asked the insurer about an animal needed because of a disability. An insurance preference does not automatically settle the question.",
       },
     ],
     relatedSlugs: ["fair-housing-act", "landlord-denials", "pet-deposits-and-fees"],
@@ -406,7 +406,7 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
     heroTitle: "HOAs and Emotional Support Animals",
     heroSubhead: "Homeowners associations must follow fair housing rules when enforcing pet restrictions.",
     quickAnswer:
-      "When an HOA controls rental or ownership rules that affect housing, the FHA generally requires it to grant reasonable accommodations for ESAs with valid documentation, even if bylaws ban pets or certain breeds.",
+      "When an HOA controls rental or ownership rules that affect housing, the FHA generally requires it to consider reasonable accommodation requests, even if bylaws ban pets or certain breeds. HUD no longer presumes that requests for untrained ESAs are reasonable, so the outcome depends on the facts.",
     toc: [
       { id: "hoa-authority", label: "HOA authority limits" },
       { id: "requesting-accommodation", label: "Requesting accommodation" },
@@ -417,8 +417,8 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
         id: "hoa-authority",
         title: "HOA Authority Limits",
         paragraphs: [
-          "HOAs can enforce community rules, but they cannot use those rules to discriminate against residents with disabilities. Pet caps, weight limits, and breed lists must give way to a reasonable ESA accommodation unless a specific exception applies.",
-          "Condo boards sometimes confuse HOA policy with landlord policy. The same FHA analysis applies: assistance animals are not pets for fee and restriction purposes.",
+          "HOAs can enforce community rules, but they cannot use those rules to discriminate against residents with disabilities. A resident with a disability can ask for an exception to pet caps, weight limits, or breed lists, and the board should assess that request on its facts.",
+          "Condo boards sometimes confuse HOA policy with landlord policy. The same reasonable-accommodation question applies to both. HUD's withdrawn guidance is no longer a basis for saying fees and restrictions never apply to an untrained ESA.",
         ],
       },
       {
@@ -426,7 +426,7 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
         title: "Requesting Accommodation",
         paragraphs: [
           "Submit your request to the HOA board or management company in writing, mirroring what you would send a landlord. Include your provider letter and reference your right to reasonable accommodation.",
-          "Ask for written approval to keep the animal and to waive any pet fees tied to the accommodation.",
+          "Ask for written approval to keep the animal, and ask the board to state whether any pet fees will be waived.",
         ],
       },
       {
@@ -441,7 +441,7 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
     legalCallout: {
       title: "Legal basis",
       tone: "info",
-      body: "FHA applies to associations that qualify as housing providers. See HUD/DOJ joint statements on reasonable accommodations under the FHA.",
+      body: "FHA applies to associations that qualify as housing providers. See 42 U.S.C. § 3604(f)(3)(B) and Texas Property Code § 301.025. HUD's May 22, 2026 memo limits which animal complaints HUD will pursue.",
     },
     faqs: [
       {
@@ -450,7 +450,7 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
       },
       {
         question: "Can an HOA enforce its breed or weight rule against an ESA?",
-        answer: "Pet-policy limits generally should not decide a valid assistance-animal request. Conduct of the specific animal can still matter.",
+        answer: "It may try. You can ask for an exception as a reasonable accommodation, and the request should be assessed on its facts. For an untrained ESA, HUD no longer presumes that exception is reasonable.",
       },
       {
         question: "What if the HOA never answers?",
@@ -458,7 +458,7 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
       },
       {
         question: "Can the HOA charge a pet deposit to the owner?",
-        answer: "Pet deposits and pet fees generally should not be charged for an approved assistance animal. Actual damage can still be billed.",
+        answer: "It depends on the governing documents, any written approval, and the law that applies. HUD withdrew its guidance against such fees. Actual damage can still be billed.",
       },
       {
         question: "Do I have to attend an HOA hearing about my diagnosis?",
@@ -472,30 +472,30 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
     slug: "breed-and-size-restrictions",
     metaTitle: "Breed and Size Restrictions for ESAs | ESA Letter Texas",
     metaDescription:
-      "Why breed and weight limits usually do not apply to ESAs, direct-threat exceptions, and handling landlord pushback.",
+      "How breed and weight limits apply to ESA requests, direct-threat objections, and handling landlord pushback.",
     heroTitle: "Breed and Size Restrictions",
-    heroSubhead: "Insurance breed lists and weight caps cannot automatically block a reasonable ESA accommodation.",
+    heroSubhead: "You can ask for an exception to breed lists and weight caps, but HUD no longer presumes it for untrained ESAs.",
     quickAnswer:
-      "Landlords and HOAs cannot apply breed or size restrictions to an emotional support animal unless they prove the specific animal poses a direct threat or would cause substantial physical damage that cannot be mitigated.",
+      "A renter with a disability can ask for an exception to breed or size limits as a reasonable accommodation. HUD's guidance that such limits do not apply to assistance animals was withdrawn, so for an untrained ESA the answer depends on the facts, the lease, and applicable law.",
     toc: [
-      { id: "why-overridden", label: "Why restrictions are overridden" },
+      { id: "why-overridden", label: "Asking for an exception" },
       { id: "direct-threat", label: "Exceptions: direct threat" },
       { id: "handling-pushback", label: "Handling pushback" },
     ],
     sections: [
       {
         id: "why-overridden",
-        title: "Why Restrictions Are Overridden",
+        title: "Asking for an Exception",
         paragraphs: [
-          "Blanket breed bans (often aimed at pit-bull-type dogs) are policy rules, not individualized safety findings. The FHA expects landlords to assess the actual animal's conduct.",
-          "Size and weight limits serve similar pet-policy goals. Assistance animals are exempt from those caps when accommodation is granted.",
+          "Blanket breed bans (often aimed at pit-bull-type dogs) are policy rules, not individualized safety findings. You can ask the landlord to look at your actual animal's conduct instead.",
+          "Size and weight limits serve similar pet-policy goals. If the landlord grants an exception, get it in writing with the animal and the waived limit named.",
         ],
       },
       {
         id: "direct-threat",
         title: "Exceptions: Direct Threat",
         paragraphs: [
-          "A denial must rely on objective evidence that the particular animal threatened harm or caused serious damage. Fear of a breed alone is not enough.",
+          "Texas law does not require housing to be made available when a tenancy would be a direct threat to others or cause substantial damage to their property. Evidence about the particular animal is a stronger basis for that objection than fear of a breed.",
           "Landlords may require vaccination, licensing, or leash rules that apply equally to all residents as long as they do not frustrate the accommodation.",
         ],
       },
@@ -503,21 +503,21 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
         id: "handling-pushback",
         title: "Handling Pushback",
         paragraphs: [
-          "If denied based on breed, reply in writing requesting the specific, individualized reason and citing HUD guidance on breed restrictions.",
+          "If denied based on breed, reply in writing requesting the specific reason and asking the landlord to consider your actual animal. Do not cite HUD's 2020 notice, which has been withdrawn.",
           "Offer references, training records, or a meet-and-greet if you choose - but you are not required to prove breed innocence beyond normal pet behavior expectations.",
         ],
       },
     ],
     legalCallout: {
-      title: "HUD guidance",
+      title: "HUD guidance withdrawn",
       tone: "warning",
-      body: "HUD has stated that breed, size, and weight restrictions cannot be applied to assistance animals in lieu of an individualized assessment. Document any breed-based denial.",
+      body: "HUD's 2013 and 2020 notices said breed, size, and weight limits should not be applied to assistance animals. HUD withdrew both effective September 17, 2025. Document any breed-based denial and get advice on how current law applies.",
     },
     faqs: [
       {
         question: "Can insurance excuses deny my ESA?",
         answer:
-          "Increased insurance cost alone is rarely a successful undue-burden defense. Landlords must explore reasonable alternatives before denying.",
+          "A landlord may raise insurance as a concern. Ask for the insurer's position in writing and whether an exception or alternative was considered. Whether it justifies a denial depends on the facts.",
       },
       {
         question: "Can they deny my dog because of breed alone?",
@@ -525,11 +525,11 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
       },
       {
         question: "Do weight limits still apply?",
-        answer: "Weight caps in a pet policy usually cannot be the whole answer for an assistance animal. The request is to waive that pet rule.",
+        answer: "They can, unless the landlord grants an exception. You can ask for one as a reasonable accommodation, but HUD no longer presumes it is reasonable for an untrained ESA.",
       },
       {
         question: "When can they refuse a specific animal?",
-        answer: "When that animal poses a direct threat or would cause substantial physical damage that cannot be reduced by another reasonable accommodation.",
+        answer: "Direct threat and substantial damage to others' property are recognized grounds. A landlord may also object that there is no disability-related need or that the request is not reasonable.",
       },
       {
         question: "Should I send vaccine records with the breed discussion?",
@@ -545,9 +545,9 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
     metaDescription:
       "Valid vs invalid denial reasons, response steps, filing HUD or TWC complaints, and a sample reply template.",
     heroTitle: "What to Do If a Landlord Denies Your ESA",
-    heroSubhead: "Push back with clear records when a denial ignores fair housing rules.",
+    heroSubhead: "Get the reason in writing, keep clear records, and understand which options remain after HUD's May 2026 memo.",
     quickAnswer:
-      "If a landlord denies your ESA without an individualized reason - such as direct threat, undue burden, or unreliable documentation - respond in writing, cite the FHA, and consider a HUD or Texas Workforce Commission complaint while keeping all correspondence.",
+      "If a landlord denies your ESA, ask for the reason in writing, fix any real gap in your documentation, and keep all correspondence. You can still file with the Texas Workforce Commission or HUD, or speak with an attorney about a lawsuit. HUD is now less likely to pursue a complaint about an untrained ESA.",
     toc: [
       { id: "valid-invalid-denials", label: "Valid vs invalid denial reasons" },
       { id: "response-steps", label: "Response steps" },
@@ -559,8 +559,8 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
         id: "valid-invalid-denials",
         title: "Valid vs Invalid Denial Reasons",
         paragraphs: [
-          "Invalid: no pets allowed, breed ban, deposit not paid, registry ID missing, or letter from online mill without evaluation.",
-          "Potentially valid: specific animal caused damage or threats that cannot be mitigated, or documentation is clearly not from a licensed provider. Even then, landlords should allow you to cure deficient paperwork.",
+          "Weak on their own: a no-pets rule cited without considering your request, or a missing registry ID. A letter from a site that never evaluated you is a real documentation problem.",
+          "Potentially valid: specific animal caused damage or threats that cannot be mitigated, or documentation is clearly not from a licensed provider. Since May 2026, a landlord may also point to HUD's position that untrained ESA requests are not presumptively reasonable. That is not a rule that every request must be denied. If paperwork is the problem, ask for a chance to correct it.",
         ],
       },
       {
@@ -568,14 +568,14 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
         title: "Response Steps",
         paragraphs: [
           "Reply within a few days. Restate your request, attach a compliant letter, and ask the landlord to identify the legal basis for denial in writing.",
-          "Avoid emotional arguments; stick to dates, attachments, and FHA/HB 4164 citations. Copy any property management supervisor.",
+          "Avoid emotional arguments; stick to dates, attachments, and the Fair Housing Act and Texas Property Code Chapter 301. HB 4164 does not govern housing requests. Copy any property management supervisor.",
         ],
       },
       {
         id: "filing-complaint",
         title: "Filing a HUD or TWC Complaint",
         paragraphs: [
-          "HUD accepts housing discrimination complaints online or by mail, generally within one year. TWC Civil Rights Division handles state fair housing claims in parallel for many cases.",
+          "HUD accepts housing discrimination complaints, generally within one year. Under its May 2026 memo it will find reasonable cause in animal cases only when the animal is individually trained. The TWC Civil Rights Division investigates complaints under the Texas Fair Housing Act, also within one year. It is not settled how Texas agencies and courts will treat untrained ESAs. A private lawsuit generally must be filed within two years.",
           "Include your lease, accommodation request, letter, denial notice, and any retaliatory threats (eviction notices, fee assessments).",
         ],
       },
@@ -584,14 +584,14 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
         title: "Sample Response Template",
         paragraphs: [
           "Subject: Re: Reasonable accommodation request for emotional support animal",
-          "Dear [Manager], I am responding to your denial dated [date]. Under the Fair Housing Act and Texas law, I requested a reasonable accommodation for my emotional support animal related to a disability. I have attached a letter from [Provider], [license type] #[number], licensed in [state]. Please identify the specific, individualized reason for denial as required by HUD guidance, or confirm approval and waiver of pet fees. Sincerely, [Name] [Contact]",
+          "Dear [Manager], I am responding to your denial dated [date]. Under the Fair Housing Act and Texas law, I requested a reasonable accommodation for my emotional support animal related to a disability. I have attached a letter from [Provider], [license type] #[number], licensed in [state]. Please reconsider my request, or tell me in writing the specific reason for the denial and whether any alternative is available. Sincerely, [Name] [Contact]",
         ],
       },
     ],
     legalCallout: {
       title: "Enforcement",
       tone: "info",
-      body: "HUD complaint portal: hud.gov/fairhousing. Texas Workforce Commission Civil Rights Division accepts housing discrimination filings. Deadlines apply - act promptly.",
+      body: "HUD complaint portal: hud.gov/fairhousing. Texas Workforce Commission Civil Rights Division accepts housing discrimination filings. HUD's May 2026 memo limits which animal complaints it will pursue. Deadlines apply - act promptly.",
     },
     faqs: [
       {
@@ -623,23 +623,23 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
     slug: "pet-deposits-and-fees",
     metaTitle: "Pet Deposits and Fees for ESAs | ESA Letter Texas",
     metaDescription:
-      "What landlords cannot charge for ESAs, allowable damage charges, and recovering wrongly charged pet fees.",
+      "How pet rent and deposits apply to ESAs after HUD's 2026 memo, damage charges, and disputing a fee.",
     heroTitle: "Pet Deposits and Fees",
-    heroSubhead: "Assistance animals are not pets for fee purposes under federal fair housing rules.",
+    heroSubhead: "HUD withdrew its blanket guidance against pet fees for assistance animals. Your lease and your facts now matter more.",
     quickAnswer:
-      "Landlords may not charge pet rent, pet deposits, or breed-based fees for a recognized emotional support animal. They may charge for actual damage the animal causes, the same as any tenant property damage.",
+      "There is no longer a blanket HUD rule against pet rent or deposits for an untrained ESA. Whether a landlord may charge them depends on your lease, applicable law, and the facts of your accommodation request. You can still ask for a fee waiver. Landlords may charge for actual damage in any case.",
     toc: [
-      { id: "cannot-charge", label: "What cannot be charged" },
+      { id: "cannot-charge", label: "Pet rent and deposits now" },
       { id: "can-charge", label: "What can be charged (damages)" },
-      { id: "recovering-fees", label: "Recovering wrongly charged fees" },
+      { id: "recovering-fees", label: "Disputing a fee" },
     ],
     sections: [
       {
         id: "cannot-charge",
-        title: "What Cannot Be Charged",
+        title: "Pet Rent and Deposits Now",
         paragraphs: [
-          "Pet deposits, monthly pet rent, non-refundable pet fees, and cleaning fees applied only because an animal is present are not allowed for ESAs.",
-          "If your lease auto-adds pet fees at move-in, send your accommodation letter before signing or request a lease amendment removing those charges.",
+          "HUD's 2013 and 2020 notices said housing providers should not charge pet fees for assistance animals, including ESAs. Those notices were withdrawn, and HUD's May 2026 memo says providers are not expected to waive fees automatically for untrained ESAs. That does not mean every landlord may add a fee at any time.",
+          "Start with the lease. Texas REALTORS® has told landlords that a lease is binding, so they may not immediately add a pet fee or deposit if the current lease says none is required. If a new lease adds pet fees, ask for a waiver as part of your accommodation request before you sign.",
         ],
       },
       {
@@ -647,39 +647,39 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
         title: "What Can Be Charged (Damages)",
         paragraphs: [
           "Landlords may deduct for chew damage, stains, or other harm beyond normal wear, provided they document costs the same way as for any tenant without an ESA.",
-          "General 'deep clean' surcharges applied to every pet owner may not be applied to assistance animals unless tied to proven extra damage.",
+          "If you are billed a general 'deep clean' surcharge, ask which lease term allows it and whether it reflects actual damage.",
         ],
       },
       {
         id: "recovering-fees",
-        title: "Recovering Wrongly Charged Fees",
+        title: "Disputing a Fee",
         paragraphs: [
-          "Request a written refund citing the FHA. If fees were taken from your deposit, dispute itemized deductions in writing within any lease deadline.",
-          "Preserve lease addenda and payment records for a HUD or small-claims action if the landlord refuses repayment.",
+          "If a fee conflicts with your lease or a written approval, request a refund in writing and quote that document. If fees were taken from your deposit, dispute itemized deductions in writing within any lease deadline.",
+          "Preserve lease addenda and payment records. If the landlord refuses, a fair housing organization or attorney can tell you whether a state complaint, small claims, or another route fits.",
         ],
       },
     ],
     legalCallout: {
-      title: "Fair housing fees rule",
+      title: "Where the law stands",
       tone: "info",
-      body: "HUD guidance: housing providers may not charge fees or deposits for assistance animals as pets. 42 U.S.C. § 3604(f)(3)(B).",
+      body: "The reasonable-accommodation rule in 42 U.S.C. § 3604(f)(3)(B) and Texas Property Code § 301.025(c)(2) is unchanged and does not mention pet fees. HUD's earlier guidance on fees was withdrawn effective September 17, 2025.",
     },
     faqs: [
       {
         question: "Can they charge a one-time sanitation fee?",
-        answer: "Flat pet sanitation fees tied to animal status - not proven damage - are generally inconsistent with FHA treatment of assistance animals.",
+        answer: "It depends on your lease and the facts of your request. Ask which lease term allows the fee, and ask for it to be waived as part of your accommodation if you need that.",
       },
       {
         question: "What fees should come off after approval?",
-        answer: "Pet rent, pet deposits, and one-time pet fees. Ordinary rent and deposits charged to every resident are different. Ask the approval email to name which animal charges stop.",
+        answer: "Only those the landlord agrees to waive or the law requires in your situation. Ask the approval email to name each charge, such as pet rent, a pet deposit, or a one-time fee, and say whether it stops.",
       },
       {
         question: "Can they keep my pet deposit from before the letter?",
-        answer: "Ask in writing for a pet deposit tied only to animal status to be returned once the accommodation is approved. Keep the ledger and the approval together.",
+        answer: "You can ask in writing for it to be returned once an accommodation is approved, but a refund is not automatic. Check the lease and the approval. Keep the ledger and the approval together.",
       },
       {
         question: "Are monthly 'animal amenity' fees allowed?",
-        answer: "If the fee exists only because the animal lives there, it is still a pet fee under another name. A fee for actual damage is different.",
+        answer: "Treat it like any other pet fee: check the lease, and ask whether it is waived under your accommodation. A fee for actual damage is different.",
       },
       {
         question: "Who pays if the animal ruins the carpet?",
@@ -695,9 +695,9 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
     metaDescription:
       "Transferring ESA housing rights, new lease paperwork, and a timing checklist for Texas moves.",
     heroTitle: "Moving With an ESA",
-    heroSubhead: "Your accommodation rights travel with you - plan paperwork before boxes ship.",
+    heroSubhead: "Each new landlord makes a new decision - plan paperwork before boxes ship.",
     quickAnswer:
-      "When you move, submit a new reasonable accommodation request and current ESA letter to the next landlord before move-in. Federal protections follow you to covered housing; timing and documentation prevent last-minute denials.",
+      "When you move, submit a new reasonable accommodation request and current ESA letter to the next landlord before move-in. An earlier approval does not carry over, and approval is not guaranteed, so get a written decision before you commit.",
     toc: [
       { id: "transferring-rights", label: "Transferring rights" },
       { id: "new-lease-paperwork", label: "New lease paperwork" },
@@ -716,8 +716,8 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
         id: "new-lease-paperwork",
         title: "New Lease Paperwork",
         paragraphs: [
-          "Send the letter and request to leasing staff, not just the showing agent. Ask for written confirmation that pet restrictions and fees are waived.",
-          "Review the lease for hidden pet addenda and remove conflicting language before signing.",
+          "Send the letter and request to leasing staff, not just the showing agent. Ask for written confirmation of which pet restrictions and fees, if any, are waived.",
+          "Review the lease for hidden pet addenda and ask for conflicting language to be changed before signing.",
         ],
       },
       {
@@ -778,7 +778,7 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
         id: "university-housing-fha",
         title: "University Housing Under the FHA",
         paragraphs: [
-          "Courts and HUD have treated on-campus residence halls as dwellings subject to reasonable accommodation duties. Roommate assignments and shared spaces are handled through the school's process, not by ignoring the request.",
+          "On-campus residence halls have been treated as dwellings subject to reasonable accommodation duties. Schools that receive federal funds also have duties under Section 504, which HUD's May 2026 memo does not address. Roommate assignments and shared spaces are handled through the school's process, not by ignoring the request.",
           "Off-campus private apartments leased directly from a landlord follow the same FHA rules as any rental.",
         ],
       },
@@ -787,7 +787,7 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
         title: "Request Process",
         paragraphs: [
           "Contact disability services early - ideally after admission and before housing assignments lock. Provide your provider letter and complete any housing forms the school requires.",
-          "Schools may consider roommates' allergies in balancing accommodations, but they cannot deny without an interactive process.",
+          "Schools may consider roommates' allergies in balancing accommodations, and should discuss options with you before deciding.",
         ],
       },
       {
@@ -802,12 +802,12 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
     legalCallout: {
       title: "Campus policies",
       tone: "info",
-      body: "School-specific rules must still comply with the FHA. If a public university denies without process, federal complaint options may apply in addition to internal appeals.",
+      body: "School-specific rules must still comply with the FHA. If a school denies without a clear process, outside complaint options may apply in addition to internal appeals.",
     },
     faqs: [
       {
         question: "Can a dorm ban all animals including ESAs?",
-        answer: "Blanket bans conflicting with confirmed disability-related need are generally inconsistent with FHA reasonable accommodation requirements.",
+        answer: "A blanket rule does not remove the school's duty to consider accommodation requests. Ask disability services how it reviews ESAs now, because policies may change after HUD's 2026 memo.",
       },
       {
         question: "Is a private apartment near campus the same as a dorm?",
@@ -851,7 +851,7 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
         title: "Scam Warning",
         paragraphs: [
           "Registry sites often mimic government portals. They sell lists, certificates, and gear that imply legal status without a clinical evaluation.",
-          "Using fraudulent documentation can violate Texas HB 4164 and destroy credibility with legitimate landlords.",
+          "Using fraudulent documentation can destroy credibility with legitimate landlords.",
         ],
       },
       {
@@ -887,7 +887,7 @@ export const RIGHTS_CLUSTERS: Record<RightsClusterSlug, RightsCluster> = {
     faqs: [
       {
         question: "My landlord asked for registry proof - what do I send?",
-        answer: "Send your compliant provider letter and cite HUD guidance that registries are not required. Offer license verification instead.",
+        answer: "Explain that no government registry exists, send your provider letter, and offer license verification instead.",
       },
       {
         question: "Is there a government ESA database?",

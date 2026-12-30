@@ -5,6 +5,39 @@
  */
 export const SITEMAP_XML_LASTMOD = "2026-10-26";
 
+/** Pages changed after the export above, with their own lastmod. */
+export const SITEMAP_XML_LASTMOD_OVERRIDES: Readonly<Record<string, string>> = {
+  "/": "2026-12-28",
+  "/what-is-an-esa-letter/": "2026-12-28",
+  "/rights/": "2026-12-28",
+  "/locations/": "2026-12-28",
+  "/rights/fair-housing-act/": "2026-12-28",
+  "/rights/hb-4164-explained/": "2026-12-28",
+  "/rights/esa-vs-service-animal/": "2026-12-28",
+  "/rights/no-pet-apartments/": "2026-12-28",
+  "/rights/hoa-rules/": "2026-12-28",
+  "/rights/breed-and-size-restrictions/": "2026-12-28",
+  "/rights/landlord-denials/": "2026-12-28",
+  "/rights/pet-deposits-and-fees/": "2026-12-28",
+  "/rights/moving-with-an-esa/": "2026-12-28",
+  "/rights/college-dorm-esa/": "2026-12-28",
+  "/rights/fake-registries-warning/": "2026-12-28",
+  "/conditions/anxiety/": "2026-12-28",
+  "/conditions/depression/": "2026-12-28",
+  "/conditions/ptsd/": "2026-12-28",
+  "/conditions/bipolar-disorder/": "2026-12-28",
+  "/conditions/panic-disorder/": "2026-12-28",
+  "/conditions/social-anxiety/": "2026-12-28",
+  "/conditions/ocd/": "2026-12-28",
+  "/conditions/adhd/": "2026-12-28",
+  "/conditions/autism-spectrum/": "2026-12-28",
+  "/conditions/eating-disorders/": "2026-12-28",
+  "/locations/houston/": "2026-12-28",
+  "/locations/dallas/": "2026-12-28",
+  "/locations/fort-worth/": "2026-12-28",
+  "/faq/": "2026-12-28",
+};
+
 export const SITEMAP_XML_PATHS: readonly string[] = [
   "/",
   "/what-is-an-esa-letter/",

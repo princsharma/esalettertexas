@@ -52,8 +52,9 @@ export function SiloClusterPage({
   faqTitle,
   sidebarStickToColumn,
   heroBackgroundImage,
+  notice,
   inlineCta = {
-    title: "Need a Letter Landlords Accept?",
+    title: "Need an ESA Letter for a Housing Request?",
     subhead: "Reviewed and signed by a therapist licensed to practice in Texas.",
     ctaLabel: "Start Your Assessment",
     ctaHref: TEXAS_SURVEY_URL,
@@ -78,6 +79,8 @@ export function SiloClusterPage({
   faqTitle?: string;
   sidebarStickToColumn?: boolean;
   heroBackgroundImage?: string;
+  /** Shown above the first section (e.g. a dated policy notice). */
+  notice?: ReactNode;
   inlineCta?: {
     title: string;
     subhead: string;
@@ -109,6 +112,8 @@ export function SiloClusterPage({
         quickAnswer={quickAnswer}
         sidebarStickToColumn={sidebarStickToColumn ?? true}
       >
+        {notice && <div className="not-prose">{notice}</div>}
+
         {sections.map((section, index) => (
           <ArticleSection key={section.id} id={section.id} index={index + 1} title={section.title}>
             {section.paragraphs.map((p, pi) => (

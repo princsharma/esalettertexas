@@ -95,7 +95,7 @@ export const FAQS: FaqItem[] = [
   },
   {
     question: "Can My Landlord Deny My ESA?",
-    answer: "Landlords can only deny an ESA in limited cases, such as a direct threat to safety or an undue financial burden. They can't deny it simply because of a no-pets policy."
+    answer: "Some requests can be denied. A covered landlord should consider your request on its facts, but HUD's May 2026 memo no longer presumes that requests for untrained ESAs are reasonable. An ESA letter supports your request and does not guarantee approval."
   },
   {
     question: "What Pets Can Qualify as an ESA?",

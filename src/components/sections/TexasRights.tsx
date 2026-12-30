@@ -21,7 +21,7 @@ const RIGHTS_CARDS = [
     label: "Fair Housing Act",
     eyebrow: "Federal Accommodation",
     description:
-      "Federal protections requiring landlords and HOAs to make reasonable ESA accommodations without pet deposits or pet rent.",
+      "The federal reasonable-accommodation rule, and what HUD's May 2026 memo changed for emotional support animal requests.",
     image: "/images/fair house_act_2.webp",
   },
   {
@@ -57,7 +57,7 @@ export default function TexasRights() {
           <SectionHeading
             eyebrow="Know Your Rights"
             title="Your ESA Housing Rights in Texas"
-            subhead="Housing accommodations for emotional support animals come from the federal Fair Housing Act. Texas HB 4164 is a separate misdemeanor about misrepresenting a trained assistance or service animal."
+            subhead="Housing accommodations for emotional support animals are requested under the federal Fair Housing Act and the Texas Fair Housing Act. Texas HB 4164 is a separate misdemeanor about misrepresenting a trained assistance or service animal."
             align="center"
             tone="light"
           />

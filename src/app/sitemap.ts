@@ -1,7 +1,11 @@
 import type { MetadataRoute } from "next";
 import { BLOG_POSTS } from "@/data/blog/posts";
 import type { BlogPostRecord } from "@/data/blog/types";
-import { SITEMAP_XML_LASTMOD, SITEMAP_XML_PATHS } from "@/data/sitemap-xml-urls";
+import {
+  SITEMAP_XML_LASTMOD,
+  SITEMAP_XML_LASTMOD_OVERRIDES,
+  SITEMAP_XML_PATHS,
+} from "@/data/sitemap-xml-urls";
 import { getSitemapRowMeta } from "@/lib/sitemap-meta";
 import { absoluteUrl } from "@/lib/seo";
 
@@ -25,7 +29,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const entries = [
     ...SITEMAP_XML_PATHS.map((path) => ({
       path,
-      lastModified: path === "/blog/" ? newestPost : lastModified,
+      lastModified: path === "/blog/"
+          ? newestPost
+          : SITEMAP_XML_LASTMOD_OVERRIDES[path]
+            ? new Date(SITEMAP_XML_LASTMOD_OVERRIDES[path])
+            : lastModified,
     })),
     ...posts,
   ];

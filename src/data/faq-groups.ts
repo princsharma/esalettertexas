@@ -94,12 +94,12 @@ export const FAQ_GROUPS: FaqGroup[] = [
       {
         question: "Can my landlord deny my ESA?",
         answer:
-          "Landlords can only deny in limited cases, such as a direct threat to safety or undue burden. A no-pets policy alone is not a valid reason to deny a recognized assistance animal.",
+          "Some requests can be denied. A covered landlord should consider a reasonable accommodation request on its facts, but HUD's May 2026 memo no longer presumes that requests for untrained ESAs are reasonable. A letter supports your request and does not guarantee approval.",
       },
       {
         question: "Can landlords charge pet rent for an ESA?",
         answer:
-          "Generally no - pet fees and breed restrictions tied to pets should not apply to a documented assistance animal.",
+          "It depends. HUD withdrew its blanket guidance against pet fees for assistance animals. Your lease, applicable law, and the facts of your request all matter, and you can ask for a waiver.",
       },
       {
         question: "Does an ESA letter let my animal into stores and restaurants?",
@@ -119,7 +119,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
       {
         question: "What if my landlord still says no?",
         answer:
-          "Ask for the reason in writing. A no-pet rule alone is not a valid denial. You can contact HUD or the Texas Workforce Commission Civil Rights Division, usually within one year of the act. Confirm the current deadline on the agency's site.",
+          "Ask for the reason in writing. You can contact the Texas Workforce Commission Civil Rights Division or HUD, usually within one year of the act. HUD is now less likely to pursue complaints about untrained ESAs, so consider a fair housing organization or attorney too. Confirm the current deadline on the agency's site.",
       },
     ],
   },

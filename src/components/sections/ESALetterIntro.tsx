@@ -24,7 +24,7 @@ export default function ESALetterIntro() {
             {[
               "Signed by a licensed Texas mental health professional",
               "Legally recognized under the Fair Housing Act & HB 4164",
-              "Accepted by landlords, HOAs, and property managers",
+              "Written for landlord, HOA, and property manager review",
             ].map((item) => (
               <li
                 key={item}

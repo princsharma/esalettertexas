@@ -56,8 +56,8 @@ function tocFromSections(sections: ClusterSection[]): TocItem[] {
 }
 
 const SHARED_QUALIFY = [
-  "Federal fair housing law protects renters who need reasonable accommodations for disability-related assistance animals, including emotional support animals, when documentation supports the need.",
-  "Texas does not publish a list of approved diagnoses. HB 4164 focuses on legitimate letters - not on excluding specific conditions. Eligibility turns on whether your symptoms substantially limit major life activities and whether an ESA is part of your care.",
+  "Federal and Texas fair housing laws require reasonable accommodations that may be necessary for a person with a disability. An ESA letter can support a request, but since May 2026 HUD no longer presumes that requests for untrained ESAs are reasonable.",
+  "Texas does not publish a list of approved diagnoses. HB 4164 is about misrepresenting trained animals and does not exclude any condition. Eligibility turns on whether your symptoms substantially limit major life activities and whether an ESA is part of your care.",
 ];
 
 const SHARED_THERAPIST = [
@@ -175,7 +175,7 @@ export const CONDITION_CLUSTERS: Record<ConditionClusterSlug, ConditionCluster> 
     "Depression",
     "ESA letters for depression in Texas: clinical criteria, therapist questions, and fair housing documentation.",
     "Depression that limits daily functioning may be evaluated for an emotional support animal recommendation.",
-    "Depression may support an ESA letter when a licensed provider determines it limits major life activities and that an emotional support animal helps your treatment plan. Valid letters unlock FHA reasonable accommodation in most Texas rentals.",
+    "Depression may support an ESA letter when a licensed provider determines it limits major life activities and that an emotional support animal helps your treatment plan. A valid letter can support a reasonable accommodation request but does not guarantee approval.",
     [
       "Major depressive disorder and persistent depressive symptoms are frequently evaluated for ESA suitability.",
       "Therapists look for functional impact - motivation, sleep, isolation - not just a diagnosis on paper.",
@@ -214,7 +214,7 @@ export const CONDITION_CLUSTERS: Record<ConditionClusterSlug, ConditionCluster> 
     "PTSD",
     "PTSD and ESA letters in Texas: qualification, therapist evaluation, and housing accommodation.",
     "Post-traumatic stress symptoms that affect housing and daily life may be evaluated for ESA support.",
-    "PTSD can qualify for an ESA letter when a licensed clinician documents disability-related need and that an emotional support animal supports your care. Federal fair housing rules may require landlords to grant reasonable accommodation with reliable documentation.",
+    "PTSD can qualify for an ESA letter when a licensed clinician documents disability-related need and that an emotional support animal supports your care. A letter can support a reasonable accommodation request, which is assessed on its facts.",
     [
       "PTSD symptoms such as hypervigilance, sleep disruption, and avoidance can be discussed during a confidential evaluation.",
       "Service dogs and ESAs serve different roles; ESAs do not require task training but rely on provider letters for housing.",
@@ -292,7 +292,7 @@ export const CONDITION_CLUSTERS: Record<ConditionClusterSlug, ConditionCluster> 
     "Social Anxiety",
     "Social anxiety disorder and ESA letters: Texas qualification, housing law, and clinical evaluation.",
     "Social anxiety that impairs home life and relationships may be evaluated for ESA support.",
-    "Social anxiety disorder can support an ESA letter when a licensed provider confirms disability-related need and that an emotional support animal aids your care plan. Valid documentation triggers reasonable accommodation rights in most Texas rental housing.",
+    "Social anxiety disorder can support an ESA letter when a licensed provider confirms disability-related need and that an emotional support animal aids your care plan. A valid letter can support a reasonable accommodation request, though approval is not guaranteed.",
     [
       "Fear of judgment, avoidance of gatherings, and isolation at home are common themes in evaluations.",
       "The focus is whether an animal helps you function at home - not whether it fixes every social situation.",
@@ -331,7 +331,7 @@ export const CONDITION_CLUSTERS: Record<ConditionClusterSlug, ConditionCluster> 
     "ADHD",
     "ADHD and ESA letters in Texas: when clinicians approve, legal context, and housing documentation.",
     "ADHD symptoms that disrupt daily routines may be considered during an ESA evaluation.",
-    "ADHD may qualify for an ESA letter when a licensed clinician finds related symptoms substantially limit daily activities and that an emotional support animal supports your treatment. Texas housing providers must consider reasonable accommodation with compliant documentation.",
+    "ADHD may qualify for an ESA letter when a licensed clinician finds related symptoms substantially limit daily activities and that an emotional support animal supports your treatment. A letter can support a reasonable accommodation request to a Texas housing provider, though approval is not guaranteed.",
     [
       "Inattention, impulsivity, and executive-function strain can affect maintaining a stable home.",
       "Not every ADHD diagnosis leads to an ESA; the therapist weighs whether an animal meaningfully supports your plan.",
@@ -461,7 +461,7 @@ export const CONDITION_CLUSTERS: Record<ConditionClusterSlug, ConditionCluster> 
     "Autism Spectrum Disorder",
     "Autism spectrum and ESA letters in Texas: sensory support, evaluations, and housing.",
     "Sensory and social support at home may be evaluated for ESA documentation.",
-    "Autism spectrum disorder may support an ESA letter when a licensed provider confirms disability-related need and that an emotional support animal helps your care plan. Texas landlords must review reasonable accommodation requests with reliable documentation.",
+    "Autism spectrum disorder may support an ESA letter when a licensed provider confirms disability-related need and that an emotional support animal helps your care plan. A letter can support a reasonable accommodation request to a Texas landlord, though approval is not guaranteed.",
     [
       "Adults and youth evaluations consider sensory overload, communication needs, and meltdown recovery - not stereotypes.",
       "Service dogs and ESAs differ; many autistic adults seek ESAs primarily for housing with a provider letter.",
@@ -505,7 +505,7 @@ export const CONDITION_CLUSTERS: Record<ConditionClusterSlug, ConditionCluster> 
     "Eating Disorders",
     "Eating disorders and ESA letters: clinical safety, Texas law, and housing documentation.",
     "Providers weigh clinical stability when eating disorders and ESA requests intersect.",
-    "Eating disorders may qualify for an ESA letter only when a licensed clinician finds disability-related need, clinical stability, and that an emotional support animal supports care. Housing accommodation follows with valid documentation under the FHA.",
+    "Eating disorders may qualify for an ESA letter only when a licensed clinician finds disability-related need, clinical stability, and that an emotional support animal supports care. A letter can support a housing accommodation request, though approval is not guaranteed.",
     [
       "Active medical instability may pause ESA approval until your treatment team agrees an animal is safe and helpful.",
       "Coordination with dietitians, physicians, or psychiatrists is common before letters issue.",

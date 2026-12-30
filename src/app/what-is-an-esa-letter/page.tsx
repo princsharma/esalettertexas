@@ -1,6 +1,7 @@
 import { PAGE_HERO } from "@/data/page-heroes";
 import { pageMetadata } from "@/lib/seo";
 import Image from "next/image";
+import Link from "next/link";
 import {
   Hero,
   ArticleLayout,
@@ -32,7 +33,7 @@ const COMPARISON_ROWS: ComparisonRow[] = [
   { label: "Requires specialized task training", values: [false, true] },
   { label: "Issued by a licensed mental health professional", values: [true, false] },
   { label: "Any species (with reasonable limits)", values: [true, false] },
-  { label: "Protected in no-pets housing (FHA)", values: [true, true] },
+  { label: "HUD presumes a housing request is reasonable (May 2026)", values: [false, true] },
   { label: "Guaranteed public access (restaurants, stores)", values: [false, true] },
 ];
 
@@ -121,18 +122,25 @@ export default function WhatIsAnEsaLetterPage() {
 
         <ArticleSection id="legal-basis" index={2} title="Legal Basis: The Fair Housing Act">
           <p>
-            ESA letters draw their legal weight from the federal{" "}
-            <strong>Fair Housing Act (FHA)</strong>, which requires housing providers to make
-            reasonable accommodations for people with disabilities, including waiving a
-            no pets : policy for a legitimate emotional support animal. This applies
-            to most rental housing in Texas, including apartments, condos, and HOA-governed
-            communities.
+            An ESA letter supports a request under the federal{" "}
+            <strong>Fair Housing Act (FHA)</strong>, which requires covered housing providers to
+            make reasonable accommodations that may be necessary for a person with a disability.
+            An exception to a no-pets policy is one example. The Act covers most rental housing in
+            Texas, but approval is not automatic. Since May 2026, HUD no longer presumes that
+            requests for untrained ESAs are reasonable. Read{" "}
+            <Link
+              href="/blog/hud-may-2026-esa-memo-texas-renters/"
+              className="font-semibold text-brand-700 hover:text-brand-800"
+            >
+              what HUD&apos;s memo means for Texas renters
+            </Link>
+            .
           </p>
           <p>
-            In Texas, <strong>HB 4164</strong> works alongside the FHA at the state level. It
-            limits what documentation a landlord can demand from a tenant and creates real
-            penalties for people who submit fraudulent assistance-animal paperwork, which is
-            part of why a professionally issued letter matters.
+            Texas has its own reasonable-accommodation rule in the Texas Fair Housing Act,
+            Chapter 301 of the Property Code. <strong>HB 4164</strong> is a separate law. It
+            penalizes misrepresenting an animal as a trained assistance or service animal, and it
+            does not set rules for ESA letters.
           </p>
           <div className="relative mt-2 aspect-[16/7] w-full overflow-hidden rounded-card shadow-card">
             <Image
