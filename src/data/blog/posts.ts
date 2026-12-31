@@ -1058,7 +1058,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
   },
   {
     slug: "texas-esa-policy-roundup-2026",
-    title: "Texas ESA Policy Roundup: 2026",
+    title: "Texas ESA Policy Roundup: 2027",
     excerpt: "What renters should watch in enforcement and documentation trends.",
     categorySlug: "news-policy-updates",
     publishedAt: "2026-06-22",
@@ -1070,9 +1070,9 @@ export const BLOG_POSTS: BlogPostRecord[] = [
     sections: [
       {
         id: "roundup",
-        title: "The 2026 picture for Texas renters",
+        title: "The 2027 picture for Texas renters",
         paragraphs: [
-          "The policy story in 2026 is not a secret new ban on emotional support animals. Leasing offices across Texas are slower to accept a pretty PDF and faster to check whether a licensed clinician evaluated the tenant. The larger change came from HUD: on May 22, 2026, it told its staff to find reasonable cause in animal complaints only when the animal is individually trained for disability-related tasks. Closer document checks are not a paperwork code written into Texas HB 4164, which is a misdemeanor for misrepresenting a trained assistance or service animal.",
+          "The policy story in 2027 is not a secret new ban on emotional support animals. Leasing offices across Texas are slower to accept a pretty PDF and faster to check whether a licensed clinician evaluated the tenant. The larger change came from HUD: on May 22, 2026, it told its staff to find reasonable cause in animal complaints only when the animal is individually trained for disability-related tasks. Closer document checks are not a paperwork code written into Texas HB 4164, which is a misdemeanor for misrepresenting a trained assistance or service animal.",
           "The Fair Housing Act did not expire. Covered landlords should still consider reasonable accommodation requests. But HUD no longer presumes that requests for untrained ESAs are reasonable, and its earlier guidance on pet fees and breed limits was withdrawn effective September 17, 2025. Those questions now turn on the lease, the facts, and how courts and Texas agencies apply the law. Another change in day-to-day life is the number of managers who have seen the same scam template and now ask sharper questions of everyone, including people with legitimate needs.",
           "This roundup is informational. It is not a prediction that a specific bill will pass, and it is not advice on an open dispute. If a headline conflicts with your denial letter, read the rights pillar and talk with a qualified advisor.",
           NOTE,
@@ -1082,7 +1082,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
         id: "documentation-trend",
         title: "Documentation trends at the leasing desk",
         paragraphs: [
-          "The letters that move are dated, signed, and traceable to a license a staffer can look up. The letters that stall are undated, anonymous, or issued by a brand that also sells ID cards. In 2026, third-party pet-screening portals are common in large Texas portfolios. Tenants should still refuse to dump therapy notes into those portals. They should still identify the animal and provide the clinical letter through a channel they can archive.",
+          "The letters that move are dated, signed, and traceable to a license a staffer can look up. The letters that stall are undated, anonymous, or issued by a brand that also sells ID cards. In 2027, third-party pet-screening portals are common in large Texas portfolios. Tenants should still refuse to dump therapy notes into those portals. They should still identify the animal and provide the clinical letter through a channel they can archive.",
           "Annual refresh is the other trend. Properties ask for a letter from roughly the last year at renewal, even when the resident's condition is stable. Treat that as a scheduling problem. Book the reassessment before the renewal notice, and ask your clinician to update the letter only if they still support the need. Do not alter an old PDF yourself to change the year.",
           "Providers who hide their names until payment are having a harder time, because tenants now know to search the license first. That is a healthy market correction. It does not mean every online evaluation is illegitimate. It means the evaluation has to be real, and the clinician has to be verifiable in Texas.",
         ],
@@ -1102,14 +1102,14 @@ export const BLOG_POSTS: BlogPostRecord[] = [
         paragraphs: [
           "ESAs did not become service animals. Public stores and restaurants still follow ADA service-animal rules, which look for task training, not a housing letter. Airlines are a separate federal scheme; do not plan travel from a housing blog. College dorms and HOAs remain frequent conflict points, and both are covered in the rights silo because the Act still reaches dwellings there when it applies.",
           "Direct-threat and substantial-damage limits still exist. A policy roundup is not permission to ignore a bite history. Individual facts still decide those denials. Exemptions for certain small owner-occupied buildings still exist and are still narrower than casual conversation suggests.",
-          "Clinical standards did not become a coupon. Anxiety, PTSD, ADHD, autism, and other conditions still require an individualized look at disability-related need. A 2026 date on a template does not modernize a fake evaluation.",
+          "Clinical standards did not become a coupon. Anxiety, PTSD, ADHD, autism, and other conditions still require an individualized look at disability-related need. A 2027 date on a template does not modernize a fake evaluation.",
         ],
       },
       {
         id: "what-to-do",
         title: "What to do with this roundup",
         paragraphs: [
-          "If your letter is more than a year old, schedule a reassessment. If you cannot find your clinician on a state license lookup, replace the letter through a real visit before you apply. If your file is already solid, keep the approval email and do not buy add-on certificates because a neighbor said 2026 requires them.",
+          "If your letter is more than a year old, schedule a reassessment. If you cannot find your clinician on a state license lookup, replace the letter through a real visit before you apply. If your file is already solid, keep the approval email and do not buy add-on certificates because a neighbor said 2027 requires them.",
           "If you are denied, get the reason in writing the same week and use the HB 4164 and landlord-denial guides rather than a comment section. Policy mood is not the same thing as your timeline to complain.",
           "We will keep this category for plain-language updates when guidance actually changes. Until then, the durable move is unchanged: a licensed Texas evaluation, a letter you did not edit, and a written accommodation request you can find later.",
         ],
@@ -1120,14 +1120,14 @@ export const BLOG_POSTS: BlogPostRecord[] = [
         paragraphs: [
           "When a story says Texas cracked down on emotional support animals, look for the verb. A crackdown on fraudulent letters is not a repeal of reasonable accommodations. When a story says a new form is mandatory, look for who published it. A property manager's portal is not the Legislature. When a story quotes a fine, read the enrolled bill or an official summary before you repeat the number. Secondhand amounts travel farther than corrections.",
           "Ask three questions before you change your own paperwork. Did a statute or a housing agency actually change the rule, or did a company change its checkout page? Does the change affect housing, public access, or travel? Those are different systems. Does your current letter already show a Texas license, a signature, and a recent date? If it does, a headline is not a reason to buy a laminate. If it does not, a headline is a reason to book a real reassessment, which you needed anyway.",
-          "Keep policy posts in their lane. They are context for the rights pillar, especially the HB 4164 guide, not a personal legal opinion. If your denial arrived this week, the deadline on a complaint matters more than the trend piece. Save the denial, read the guide, and talk with someone who can apply the rule to your lease. The 2026 climate rewards boring, verifiable files. It does not reward anyone who edits a PDF to look current.",
+          "Keep policy posts in their lane. They are context for the rights pillar, especially the HB 4164 guide, not a personal legal opinion. If your denial arrived this week, the deadline on a complaint matters more than the trend piece. Save the denial, read the guide, and talk with someone who can apply the rule to your lease. The 2027 climate rewards boring, verifiable files. It does not reward anyone who edits a PDF to look current.",
         ],
       },
       {
         id: "rules-still-in-force",
-        title: "Federal rules renters still mix up in 2026",
+        title: "Federal rules renters still mix up in 2027",
         paragraphs: [
-          "Three federal frameworks still get collapsed into the phrase ESA law. The Fair Housing Act is the housing statute, and HUD's assistance-animal guidance from 2020, which leasing trainers quoted for years, has been withdrawn. HUD's May 22, 2026 memo now describes how it handles animal complaints. The ADA is the public-access and employment statute. It is why a task-trained service dog can enter places an ESA cannot. The Air Carrier Access Act, as revised by the U.S. Department of Transportation, is why airlines have not had to recognize emotional support animals the way they recognize service dogs. A 2026 lease dispute in Texas is usually the first statute, not all three.",
+          "Three federal frameworks still get collapsed into the phrase ESA law. The Fair Housing Act is the housing statute, and HUD's assistance-animal guidance from 2020, which leasing trainers quoted for years, has been withdrawn. HUD's May 22, 2026 memo now describes how it handles animal complaints. The ADA is the public-access and employment statute. It is why a task-trained service dog can enter places an ESA cannot. The Air Carrier Access Act, as revised by the U.S. Department of Transportation, is why airlines have not had to recognize emotional support animals the way they recognize service dogs. A 2027 lease dispute in Texas is usually the first statute, not all three.",
           "Nothing in that stack created a government registry. Nothing in it requires a vest. Nothing in it lets a tenant edit a clinician's date. HB 4164 did not repeal the Fair Housing Act, and the Fair Housing Act did not require Texas to ignore fraudulent letters. If a headline treats those ideas as one new crackdown, separate them before you change your paperwork. Your letter either shows a verifiable license and a real evaluation, or it does not. A news cycle does not repair a missing license number.",
           "State legislatures, including Texas, have spent several sessions on assistance-animal fraud, pet fees, and landlord documentation limits. When you hear that a bill passed, read the enrolled text or an official summary before you tell a manager the law changed last week. Proposed bills are not statutes. A property company's new portal is not a statute either. The rights pillar, and the HB 4164 guide in particular, is where this site keeps the Texas housing explanation current. This category is the plain-language margin, not the code.",
           "Complaint paths did not move onto social media. HUD and the Texas Workforce Commission's civil rights process still expect dates and documents. A one-year federal filing window is a common figure renters repeat, and you should confirm the current window on the agency site if you are close to it. Policy mood at a leasing conference does not extend your deadline.",
@@ -1139,7 +1139,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
         paragraphs: [
           "Look at the date on your letter. If it is older than about a year, or your clinician told you to reassess sooner, book the visit before a renewal notice does it for you. Look at the license line. If you cannot find the provider on the relevant Texas board site, do not wait for a manager to fail the lookup in front of you. Replace the document through a real evaluation. Look at the request email. If you never sent one and you have been relying on a vest, send the request now, with the current letter attached.",
           "Look at fees on your ledger. Pet rent that a written approval said would stop is worth a written question, not a silent payment through the next twelve drafts. Look at vaccine records for a dog or cat, because Texas rabies rules are separate from fair housing and a missing certificate gives a suspicious office an easy delay. Look at who else needed the file: an HOA, a roommate on the lease, a campus housing office. Send the approval to anyone who can still enforce a pet rule you thought was waived.",
-          "Ignore products that say 2026 compliance kits, updated certificates, or mandatory state registration. Compliance is a clinician's license, an individualized evaluation, and a housing request you can prove you sent. A kit is a shopping cart. If a property demands the kit, ask them to identify the statute that requires that vendor. Keep their answer next to your letter.",
+          "Ignore products that say 2027 compliance kits, updated certificates, or mandatory state registration. Compliance is a clinician's license, an individualized evaluation, and a housing request you can prove you sent. A kit is a shopping cart. If a property demands the kit, ask them to identify the statute that requires that vendor. Keep their answer next to your letter.",
           "If your situation is already a denial, stop at the headline and open the denial guide the same day. Trends are context. Your clock is the document in your inbox. We will update this category when a rule actually changes. Until then, the accurate move is a current letter you did not edit and a file a stranger can follow without calling you to translate it.",
         ],
       },
@@ -1532,7 +1532,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
       },
       {
         id: "can-landlords-reject-an-esa",
-        title: "Can Texas Landlords Reject an Emotional Support Animal in 2026?",
+        title: "Can Texas Landlords Reject an Emotional Support Animal in 2027?",
         paragraphs: [
           "A landlord can evaluate whether a request is reasonable, and some requests can lawfully be denied. The memo makes HUD action less likely when an untrained ESA is refused. It does not declare every refusal lawful.",
         ],
@@ -1692,7 +1692,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
     faqTitle: "Frequently Asked Questions About HUD's May 2026 ESA Memo",
     faqs: [
       {
-        question: "Are ESA letters still valid in Texas in 2026?",
+        question: "Are ESA letters still valid in Texas in 2027?",
         answer:
           "The May 2026 memo does not automatically invalidate existing ESA letters. Their relevance depends on your circumstances and the housing law that applies.",
       },
