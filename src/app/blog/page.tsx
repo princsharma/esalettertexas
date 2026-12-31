@@ -71,7 +71,7 @@ export default async function BlogHubPage() {
           <SectionHeading
             eyebrow="Browse"
             title="Categories"
-            subhead="Six archives mapped to our silo pillars—rights, conditions, and Texas cities."
+            subhead="Browse posts on housing rights, qualifying conditions, Texas cities, and daily life with an ESA."
             align="center"
           />
           <div className="mt-10">

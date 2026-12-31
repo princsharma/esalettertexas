@@ -835,7 +835,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
         paragraphs: [
           "You will hear that the building's insurance bans dogs, that the weight limit is absolute, or that only service animals are legal in Texas. Insurance and house weight caps do not automatically settle an accommodation request. Texas law does not ban ESAs in housing, but HUD's 2026 memo does treat task-trained animals more favorably than untrained ESAs. Ask for the refusal in writing if the tour script will not move.",
           "You will also hear a request for a clearer letter. If the license number is missing, get a corrected letter from the clinician. Do not photoshop one. Austin properties share screening vendors. Edited PDFs are a known pattern, and HB 4164 is the state backdrop for that suspicion.",
-          "Neighborhood pages are a poor source of law. A post that says ESAs were banned downtown is not a statute. Use the Austin city guide for local context and the rights pillar when the dispute is about the Act itself.",
+          "Neighborhood pages are a poor source of law. A post that says ESAs were banned downtown is not a statute. Use the Austin city guide for local context and the rights guide when the dispute is about the Act itself.",
         ],
       },
       {
@@ -895,7 +895,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
         paragraphs: [
           "An emotional support animal helps at home by being a steady presence. That help gets stronger when your day has a few repeatable cues and weaker when the animal's care is improvised at midnight. Routine is not a cure and it is not a housing right. It is how people with anxiety, depression, PTSD, and other conditions make the animal part of a day they can re-enter when symptoms spike.",
           "Pick fewer anchors than a wellness video would suggest. A morning feed, one predictable outing or play session, and a wind-down that means the same thing each night are enough to start. The goal is a signal your body recognizes, not a color-coded schedule you abandon on day three.",
-          "If you do not already have a letter, a routine with a pet is still just life with a pet. Housing accommodations depend on a disability-related need documented by a licensed clinician. This article assumes you are caring for an animal you already live with, and it points you to the who-qualifies pillar if the clinical question is still open.",
+          "If you do not already have a letter, a routine with a pet is still just life with a pet. Housing accommodations depend on a disability-related need documented by a licensed clinician. This article assumes you are caring for an animal you already live with, and it points you to the who-qualifies guide if the clinical question is still open.",
           NOTE,
         ],
       },
@@ -923,7 +923,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
         paragraphs: [
           "Roommates deserve a practical briefing: when the animal is fed, where it sleeps, and what to do if it gets out. They do not automatically deserve your medical history. A sentence that the animal is an assistance animal with paperwork on file is enough for many households. If someone shares the lease, get explicit about allergies and guests before there is a blow-up.",
           "Landlords deserve compliance with reasonable rules: waste, noise, and damage. They do not deserve a daily log of your routine. If a manager approved the accommodation, live within that approval. If a neighbor complains, respond once, factually, and keep a copy. Do not volunteer extra clinical detail to make the complaint go away.",
-          "If the question turns into whether the letter is valid or the fee is legal, leave the lifestyle tips and open the rights guides. A calm morning routine will not answer a denial letter. The conditions pillar is there when the question is whether you should have been evaluated in the first place.",
+          "If the question turns into whether the letter is valid or the fee is legal, leave the lifestyle tips and open the rights guides. A calm morning routine will not answer a denial letter. The conditions guide is there when the question is whether you should have been evaluated in the first place.",
         ],
       },
       {
@@ -941,7 +941,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
         paragraphs: [
           "Day one, pick the hook by the door and the spot for the bowl, and do not reorganize the apartment beyond that. Day two, attach feeding to a meal you already eat. Day three, add one short outing or play session at the same time, even if it is ten minutes. Day four, write the backup person's name on a card with the vet and the food amount. Day five, notice whether the cues made the day easier or just busier. Day six, drop anything that felt ornamental. Day seven, keep the two cues that worked and tell your clinician what changed, in a sentence.",
           "If a day collapses, restart at the bowl and the hook, not at a new plan. Missed days are data. They tell you the routine was too big or that symptoms need a different level of care. They are not a reason to buy a more complicated schedule. The animal does not grade you. The lease still expects basic care, so the backup card matters more than a perfect streak.",
-          "None of this creates documentation. If you still need a letter, the who-qualifies pillar explains the evaluation. If you already have one, this week is only about living with the support you documented. Keep the letter in the lease folder, keep the routine small, and renew the clinical conversation when the date, or your symptoms, say it is time.",
+          "None of this creates documentation. If you still need a letter, the who-qualifies guide explains the evaluation. If you already have one, this week is only about living with the support you documented. Keep the letter in the lease folder, keep the routine small, and renew the clinical conversation when the date, or your symptoms, say it is time.",
         ],
       },
       {
@@ -961,7 +961,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
           "Roommates and partners need the practical version, not your chart. When the animal is fed, where it sleeps, what guests may do, and what happens if it gets out. Allergies are a real constraint. An accommodation binds the housing provider. It does not obligate a roommate to be comfortable, so negotiate before you sign a joint lease rather than after the animal is in the kitchen. Put the agreement in a message you can find.",
           "Guests do not get to quiz you. A sentence that the animal is an assistance animal with paperwork on file is enough. If a guest's animal visits, decide the rule in advance so you are not inventing it at the door while symptomatic. If a guest mistreats the animal, you can ask them to leave. Protecting the animal is part of care, and care is part of why the letter was honest.",
           "Change the routine when the facts change. A new medication, a new shift, a depressive stretch, or a move to a louder building can make yesterday's walk time useless. Shrink to the bowl and the hook, then add one cue back. Tell the clinician what you dropped and what still helps. Do not perform a perfect week in therapy if the apartment looks different.",
-          "If the animal dies, rehomes, or no longer helps, you can update the housing file without turning it into a confession. Support needs change. A routine was never the legal right. The right, if you have one, sits in the clinical letter and the accommodation approval. The who-qualifies pillar is where to go when the question stops being about Tuesday's walk and starts being about whether a letter should exist at all.",
+          "If the animal dies, rehomes, or no longer helps, you can update the housing file without turning it into a confession. Support needs change. A routine was never the legal right. The right, if you have one, sits in the clinical letter and the accommodation approval. The who-qualifies guide is where to go when the question stops being about Tuesday's walk and starts being about whether a letter should exist at all.",
         ],
       },
     ],

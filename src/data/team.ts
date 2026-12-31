@@ -152,6 +152,12 @@ export function getTeamMemberBySlug(slug: string): TeamMember | undefined {
   return TEAM_BY_SLUG[slug];
 }
 
+/** Profile page for a clinician credited on a page, matched by name. */
+export function getProfileHref(name: string): string | undefined {
+  const member = TEAM.find((m) => m.name === name);
+  return member && `/about-our-therapists/${member.slug}/`;
+}
+
 export function getTeamSlugs(): string[] {
   return TEAM.map((m) => m.slug);
 }
