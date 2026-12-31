@@ -11,4 +11,6 @@ export const REDIRECT_MAP: RedirectRule[] = [
   { source: "/apply/", destination: "/how-it-works/" },
   { source: "/get-started", destination: "/how-it-works/" },
   { source: "/get-started/", destination: "/how-it-works/" },
+  { source: "/blog/texas-esa-policy-roundup-2026", destination: "/blog/texas-esa-policy-roundup-2027/" },
+  { source: "/blog/texas-esa-policy-roundup-2026/", destination: "/blog/texas-esa-policy-roundup-2027/" },
 ];

@@ -10,6 +10,8 @@ import {
   Breadcrumbs,
 } from "@/components/sections";
 import type { FaqItem, RelatedLink, TocItem, TocImage } from "@/components/sections";
+import { LegalSources } from "@/components/sections/LegalSources";
+import type { LegalSource } from "@/data/silos/legal-sources";
 import { TEXAS_SURVEY_URL } from "@/lib/survey-handoff";
 
 export type ClusterSection = {
@@ -48,6 +50,7 @@ export function SiloClusterPage({
   sections,
   sectionExtras,
   legalCallout,
+  sources,
   faqs,
   faqTitle,
   sidebarStickToColumn,
@@ -75,6 +78,8 @@ export function SiloClusterPage({
   /** Optional JSX per section id (e.g. comparison table). */
   sectionExtras?: Record<string, ReactNode>;
   legalCallout: LegalCallout;
+  /** Primary legal sources, listed under the callout. */
+  sources?: LegalSource[];
   faqs: FaqItem[];
   faqTitle?: string;
   sidebarStickToColumn?: boolean;
@@ -128,6 +133,12 @@ export function SiloClusterPage({
             {legalCallout.body}
           </CalloutBox>
         </div>
+
+        {sources && (
+          <div className="!mt-0 not-prose">
+            <LegalSources sources={sources} />
+          </div>
+        )}
 
         <div className="!mt-0 not-prose">
           <CtaBand

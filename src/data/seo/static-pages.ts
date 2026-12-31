@@ -6,7 +6,7 @@ import { PAGE_SEO_REGISTRY } from "./seo-registry";
 const UTILITY_PAGE_SEO: Record<string, PageSeoFields> = {
   "/search/": {
     metaTitle: "Search | ESA Letter Texas",
-    metaDescription: "Search ESA Letter Texas guides, blog posts, and silo pages.",
+    metaDescription: "Search ESA Letter Texas guides, blog posts, and pages.",
     canonicalPath: "/search/",
     robots: { index: false, follow: true },
   },

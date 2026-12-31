@@ -2,6 +2,7 @@ import type { BlogPostRecord } from "@/data/blog/types";
 import { CONDITIONS_REVIEWER } from "@/data/silos/conditions";
 import { ESA_LETTER_OFFER } from "@/data/pricing";
 import { CLIENT_RATING, REVIEWS } from "@/data/reviews";
+import { getProfileHref } from "@/data/team";
 import { SITE } from "@/data/site";
 import type { FaqItem } from "@/components/sections";
 import type { ProcessStep } from "@/data/process-steps";
@@ -99,6 +100,7 @@ export function articleSchema(post: BlogPostRecord, pageUrl: string) {
     (post.updatedDisplay
       ? new Date(`${post.updatedDisplay} UTC`).toISOString().slice(0, 10)
       : post.publishedAt);
+  const reviewerHref = getProfileHref(CONDITIONS_REVIEWER.name);
   return {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -113,6 +115,7 @@ export function articleSchema(post: BlogPostRecord, pageUrl: string) {
             "@type": "Person",
             name: CONDITIONS_REVIEWER.name,
             jobTitle: CONDITIONS_REVIEWER.credentials,
+            ...(reviewerHref ? { url: absoluteUrl(reviewerHref) } : {}),
           },
     publisher: { "@id": ORG_ID },
     mainEntityOfPage: pageUrl,

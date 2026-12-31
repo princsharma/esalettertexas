@@ -255,7 +255,7 @@ export function Header() {
             <Logo />
 
             <nav
-              className="hidden min-w-0 flex-1 items-center justify-center lg:flex"
+              className="hidden min-w-0 flex-1 items-center justify-center xl:flex"
               aria-label="Primary"
             >
               <div className="flex flex-nowrap items-center justify-center">
@@ -293,7 +293,7 @@ export function Header() {
                 onClick={() => setOpen((v) => !v)}
                 aria-expanded={open}
                 aria-label={open ? "Close menu" : "Open menu"}
-                className="relative flex h-10 w-10 flex-none items-center justify-center rounded-xl text-neutral-800 transition-colors hover:bg-brand-50 lg:hidden"
+                className="relative flex h-10 w-10 flex-none items-center justify-center rounded-xl text-neutral-800 transition-colors hover:bg-brand-50 xl:hidden"
               >
                 <span className="relative block h-3.5 w-5">
                   <span
@@ -309,7 +309,7 @@ export function Header() {
         </div>
 
         <div
-          className={`grid overflow-hidden rounded-b-[10px] border-t border-brand-200/70 bg-white transition-all duration-300 ease-out lg:hidden ${open ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] border-t-0 opacity-0"}`}
+          className={`grid overflow-hidden rounded-b-[10px] border-t border-brand-200/70 bg-white transition-all duration-300 ease-out xl:hidden ${open ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] border-t-0 opacity-0"}`}
         >
           <div className="flex max-h-[75vh] flex-col overflow-hidden">
             <Container className="flex-1 overflow-y-auto py-4">

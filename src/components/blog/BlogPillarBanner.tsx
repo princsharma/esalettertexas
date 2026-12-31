@@ -5,9 +5,9 @@ import type { BlogCategory } from "@/data/blog/categories";
 export function BlogPillarBanner({ category }: { category: BlogCategory }) {
   return (
     <div className="rounded-card border border-brand-200 bg-brand-50 p-5 shadow-card sm:p-6">
-      <p className="text-sm font-semibold uppercase tracking-wide text-brand-700">Silo guide</p>
+      <p className="text-sm font-semibold uppercase tracking-wide text-brand-700">Full guide</p>
       <p className="mt-2 text-sm leading-relaxed text-neutral-700">
-        Start with our pillar page for full context, then browse category posts below.
+        Start with our main guide for the full picture, then browse the posts below.
       </p>
       <div className="mt-4 flex flex-wrap items-center gap-3">
         <Link

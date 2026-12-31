@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import { ComparisonTable } from "@/components/sections";
 import { HudMemoNotice } from "@/components/sections/HudMemoNotice";
+import { RIGHTS_SOURCES } from "@/data/silos/legal-sources";
 import { SiloClusterPage } from "@/components/templates/SiloClusterPage";
 import { ESA_VS_SERVICE_COMPARISON, RIGHTS_REVIEWER } from "@/data/silos/rights";
 import {
@@ -55,6 +56,7 @@ export default async function RightsClusterPage({ params }: PageProps) {
       heroSecondaryLabel="Back to rights overview"
       heroSecondaryHref="/rights/"
       quickAnswer={cluster.quickAnswer}
+      sources={RIGHTS_SOURCES[cluster.slug]}
       toc={cluster.toc}
       tocImage={cluster.tocImage}
       related={getClusterRelated(cluster.relatedSlugs)}

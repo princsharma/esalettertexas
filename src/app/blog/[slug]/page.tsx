@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { LegalSources } from "@/components/sections/LegalSources";
+import { BLOG_SOURCES } from "@/data/silos/legal-sources";
 import { notFound } from "next/navigation";
 import { HudMemoNotice } from "@/components/sections/HudMemoNotice";
 import { BlogPostCard } from "@/components/blog/BlogPostCard";
@@ -265,6 +267,12 @@ export default async function BlogPostPage({ params }: PageProps) {
             ))}
           </div>
 
+          {BLOG_SOURCES[post.slug] && (
+            <div className="not-prose mt-10">
+              <LegalSources sources={BLOG_SOURCES[post.slug]} />
+            </div>
+          )}
+
           <div className="not-prose mt-10">
             <CtaBand
               title={post.cta?.title ?? "See If You Qualify for an ESA Letter"}
@@ -279,7 +287,7 @@ export default async function BlogPostPage({ params }: PageProps) {
 
           <div className="mt-8 rounded-card border border-brand-200 bg-brand-50 p-5">
             <p className="text-sm font-semibold uppercase tracking-wide text-brand-700">
-              Continue in our silo guide
+              Read the full guide
             </p>
             <Link
               href={silo.href}

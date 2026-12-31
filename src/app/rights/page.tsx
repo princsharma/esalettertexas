@@ -1,3 +1,5 @@
+import { LegalSources } from "@/components/sections/LegalSources";
+import { RIGHTS_PILLAR_SOURCES } from "@/data/silos/legal-sources";
 import { pageMetadata } from "@/lib/seo";
 import {
   Hero,
@@ -138,6 +140,10 @@ export default function RightsPillarPage() {
             for next steps.
           </p>
         </ArticleSection>
+
+        <div className="!mt-0 not-prose">
+          <LegalSources sources={RIGHTS_PILLAR_SOURCES} />
+        </div>
       </ArticleLayout>
 
       <SiloChildGrid

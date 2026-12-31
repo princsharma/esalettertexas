@@ -114,7 +114,7 @@ export default function HowToGetAnEsaLetterPage() {
             ]}
           />
           <p>
-            Meeting these doesnot guarantee approval; a licensed therapist still
+            Meeting these does not guarantee approval; a licensed therapist still
             has to make the clinical determination during your assessment.
           </p>
         </ArticleSection>
