@@ -39,28 +39,30 @@ export function BlogPostCard({ post }: { post: BlogPost }) {
       </div>
 
       <div className="flex flex-1 flex-col p-5">
-        <h3 className="content-card-title text-neutral-900 transition-colors group-hover:text-brand-600">
+        <h3 className="content-card-title line-clamp-4 !text-lg !leading-snug text-neutral-900 transition-colors group-hover:text-brand-600">
           {post.title}
         </h3>
-        <p className="content-card-body mt-2 flex-1">{post.excerpt}</p>
+        <p className="content-card-body mt-2 line-clamp-3 !text-base !leading-relaxed">{post.excerpt}</p>
 
-        <div className="mt-4 flex items-center justify-between border-t border-brand-100 pt-3.5">
-          <time className="text-xs font-medium text-neutral-400">{post.date}</time>
-          <span className="flex items-center gap-1 rounded-full bg-brand-50 px-3 py-1 font-ui text-xs font-semibold text-brand-700 transition-colors duration-300 group-hover:bg-brand-600 group-hover:text-white">
-            Read
-            <svg
-              className="h-3 w-3 transition-transform duration-300 group-hover:translate-x-1"
-              viewBox="0 0 20 20"
-              fill="currentColor"
-              aria-hidden="true"
-            >
-              <path
-                fillRule="evenodd"
-                d="M10.293 3.293a1 1 0 011.414 0l5 5a1 1 0 010 1.414l-5 5a1 1 0 01-1.414-1.414L13.586 10H4a1 1 0 110-2h9.586l-3.293-3.293a1 1 0 010-1.414z"
-                clipRule="evenodd"
-              />
-            </svg>
-          </span>
+        <div className="mt-auto pt-4">
+          <div className="flex items-center justify-between border-t border-brand-100 pt-3.5">
+            <time className="text-xs font-medium text-neutral-400">{post.date}</time>
+            <span className="flex items-center gap-1 rounded-full bg-brand-50 px-3 py-1 font-ui text-xs font-semibold text-brand-700 transition-colors duration-300 group-hover:bg-brand-600 group-hover:text-white">
+              Read
+              <svg
+                className="h-3 w-3 transition-transform duration-300 group-hover:translate-x-1"
+                viewBox="0 0 20 20"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path
+                  fillRule="evenodd"
+                  d="M10.293 3.293a1 1 0 011.414 0l5 5a1 1 0 010 1.414l-5 5a1 1 0 01-1.414-1.414L13.586 10H4a1 1 0 110-2h9.586l-3.293-3.293a1 1 0 010-1.414z"
+                  clipRule="evenodd"
+                />
+              </svg>
+            </span>
+          </div>
         </div>
       </div>
     </Link>
