@@ -1057,7 +1057,7 @@ export const BLOG_POSTS: BlogPostRecord[] = [
     ],
   },
   {
-    slug: "texas-esa-policy-roundup-2026",
+    slug: "texas-esa-policy-roundup-2027",
     title: "Texas ESA Policy Roundup: 2027",
     excerpt: "What renters should watch in enforcement and documentation trends.",
     categorySlug: "news-policy-updates",
