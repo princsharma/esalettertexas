@@ -64,7 +64,7 @@ export function BlogGrid({
           <div
             className={
               posts.length === 4
-                ? "mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4"
+                ? "mt-10 grid gap-6 sm:grid-cols-2 xl:grid-cols-4"
                 : "card-grid mt-10"
             }
           >
